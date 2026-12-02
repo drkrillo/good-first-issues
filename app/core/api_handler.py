@@ -82,25 +82,46 @@ class IssueManager:
     def extract_issues_by_user(user, session, labels="good first issue"):
         """
         Uses GitHub Search API to find open issues with a specified label
-        for a user or organization.
+        for a user or organization, up to GitHub's per-search result limit.
         """
- 
-        search_url = f"https://api.github.com/search/issues?q=user:{user}+label:\"{labels}\"+state:open+is:issue+no:assignee&per_page=100"
+        issues_per_page = 100
+        max_results = 1000
+        search_url = (
+            f'https://api.github.com/search/issues?q=user:{user}+label:"{labels}"'
+            f'+state:open+is:issue+no:assignee&per_page={issues_per_page}'
+        )
 
         logging.info(f"Searching issues with URL: {search_url}")
 
-        resp_json = APIClient().make_request(search_url, session)
+        client = APIClient()
+        resp_json = client.make_request(f"{search_url}&page=1", session)
 
         if not isinstance(resp_json, dict):
             logging.error("Invalid response received from GitHub API")
             return []
 
-        items = resp_json.get('items', [])
+        items = list(resp_json.get('items', []))
         total_count = resp_json.get('total_count', 0)
+        if total_count > max_results:
+            logging.warning(
+                "%s: Search reported %d issues, but GitHub limits each search to %d results",
+                user, total_count, max_results,
+            )
 
-        logging.info(
-            f"{user}: Found {len(items)} issues out of {total_count} total"
+        number_of_pages = Utils.divide_and_round_up(
+            min(total_count, max_results), issues_per_page
         )
+        for page in range(2, number_of_pages + 1):
+            resp_json = client.make_request(f"{search_url}&page={page}", session)
+            if not isinstance(resp_json, dict):
+                logging.error(
+                    "%s: Invalid response from GitHub API for issue search page %d", user, page
+                )
+                break
+            items.extend(resp_json.get('items', []))
+
+
+        logging.info(f"{user}: Found {len(items)} issues out of {total_count} total")
 
         return items
 

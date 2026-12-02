@@ -1,7 +1,7 @@
 import csv
 import requests
 import pytest
-from unittest.mock import patch, MagicMock
+from unittest.mock import patch, MagicMock, call
 
 from app.core.api_handler import (
     APIClient,
@@ -187,6 +187,47 @@ class TestIssueManager:
         assert len(result) == 1
         assert result[0]["title"] == "Test Issue"
         mock_api_instance.make_request.assert_called_once()
+
+    @pytest.mark.parametrize("total_count", [150, 1000, 1001])
+    @patch('app.core.api_handler.APIClient.make_request')
+    def test_extract_issues_by_user_paginates(
+        self, mock_request, mock_session, caplog, total_count
+    ):
+        expected_issues = [{"id": issue_id} for issue_id in range(min(total_count, 1000))]
+        pages = [expected_issues[start:start + 100] for start in range(0, len(expected_issues), 100)]
+        mock_request.side_effect = [
+            {"total_count": total_count, "items": page} for page in pages
+        ]
+
+        result = IssueManager.extract_issues_by_user("test_user", mock_session, labels="help wanted")
+
+        assert result == expected_issues
+        search_url = (
+            'https://api.github.com/search/issues?q=user:test_user+label:"help wanted"'
+            '+state:open+is:issue+no:assignee&per_page=100'
+        )
+        assert mock_request.call_args_list == [
+            call(f"{search_url}&page={page}", mock_session)
+            for page in range(1, len(pages) + 1)
+        ]
+        warnings = [record.message for record in caplog.records if record.levelname == "WARNING"]
+        if total_count > 1000:
+            assert warnings == [
+                "test_user: Search reported 1001 issues, but GitHub limits each search to 1000 results"
+            ]
+        else:
+            assert warnings == []
+
+    @patch('app.core.api_handler.APIClient.make_request')
+    def test_extract_issues_by_user_invalid_later_page(self, mock_request, mock_session, caplog):
+        first_page = [{"id": issue_id} for issue_id in range(100)]
+        mock_request.side_effect = [{"total_count": 250, "items": first_page}, None]
+
+        result = IssueManager.extract_issues_by_user("test_user", mock_session)
+
+        assert result == first_page
+        assert mock_request.call_count == 2
+        assert "test_user: Invalid response from GitHub API for issue search page 2" in caplog.messages
 
     @patch('app.core.api_handler.APIClient')
     def test_extract_issues_by_user_error(self, mock_api_client):
