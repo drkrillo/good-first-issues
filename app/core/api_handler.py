@@ -1,5 +1,6 @@
 import csv
 import math 
+import time
 import requests
 from jinja2 import Environment, FileSystemLoader
 
@@ -240,15 +241,70 @@ class Utils:
         return list_of_lists
     
 class APIClient:
+    MAX_RATE_LIMIT_RETRIES = 3
+
+    @staticmethod
+    def _rate_limit_delay(response):
+        """Return the minimum retry delay, or None for other HTTP errors."""
+        if response.status_code not in (403, 429):
+            return None
+
+        retry_after = response.headers.get("Retry-After")
+        quota_exhausted = response.headers.get("X-RateLimit-Remaining") == "0"
+        if (
+            response.status_code == 403
+            and retry_after is None
+            and not quota_exhausted
+            and "rate limit" not in response.text.lower()
+        ):
+            return None
+
+        if retry_after is not None:
+            try:
+                delay = int(retry_after)
+            except ValueError:
+                pass
+            else:
+                if delay >= 0:
+                    return delay
+
+        if quota_exhausted:
+            try:
+                reset_at = int(response.headers.get("X-RateLimit-Reset", ""))
+            except ValueError:
+                pass
+            else:
+                # Allow for the runner's clock being slightly ahead of GitHub's.
+                return max(reset_at - time.time(), 0) + 1
+
+        return 60
+
     @staticmethod
     def make_request(url, session):
-        try:
-            resp = session.get(url)
-            resp.raise_for_status()
-            return resp.json()
-        except requests.exceptions.HTTPError as error:
-            raise APIError(resp.status_code, resp.text) from error
-        except Exception as error:
-            logging.error(f'Another error occurred: {error}')
-            raise
+        previous_delay = 0
+        for attempt in range(APIClient.MAX_RATE_LIMIT_RETRIES + 1):
+            response = None
+            try:
+                response = session.get(url)
+                response.raise_for_status()
+                return response.json()
+            except requests.exceptions.HTTPError as error:
+                if error.response is not None:
+                    response = error.response
+                if response is None:
+                    raise
+                if attempt == APIClient.MAX_RATE_LIMIT_RETRIES:
+                    raise APIError(response.status_code, response.text) from error
+
+                delay = APIClient._rate_limit_delay(response)
+                if delay is None:
+                    raise APIError(response.status_code, response.text) from error
+                if attempt:
+                    delay = max(delay, 2 * max(previous_delay, 1))
+                logging.warning("GitHub rate limit reached. Retrying in %g seconds", delay)
+                time.sleep(delay)
+                previous_delay = delay
+            except Exception as error:
+                logging.error(f'Another error occurred: {error}')
+                raise
         

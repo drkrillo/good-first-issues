@@ -267,6 +267,15 @@ class TestUtils:
 
 class TestAPIClient:
 
+    @staticmethod
+    def make_response(status, headers=None, text='{"message": "OK"}'):
+        response = requests.Response()
+        response.status_code = status
+        response.url = "https://api.github.com/search/issues"
+        response.headers.update(headers or {})
+        response._content = text.encode("utf-8")
+        return response
+
     def test_apiclient_make_request_success(self, mock_session): 
         url = "http://testurl.com"
         mock_response = mock_session.get.return_value
@@ -301,6 +310,96 @@ class TestAPIClient:
             APIClient.make_request(url, mock_session)
             
         assert str(excinfo.value) == "General error"
+
+    def test_request_http_error_without_response_is_preserved(self, mock_session):
+        request_error = requests.exceptions.HTTPError("Response unavailable")
+        mock_session.get.side_effect = request_error
+
+        with pytest.raises(requests.exceptions.HTTPError) as error:
+            APIClient.make_request("https://api.github.com/search/issues", mock_session)
+
+        assert error.value is request_error
+
+    @pytest.mark.parametrize(
+        "status, headers, text, expected_delay",
+        [
+            (403, {"retry-after": "5", "x-ratelimit-remaining": "0",
+                   "x-ratelimit-reset": "1100"}, "Forbidden", 5),
+            (403, {"x-ratelimit-remaining": "0", "x-ratelimit-reset": "1030"},
+             "Forbidden", 31),
+            (403, {"x-ratelimit-remaining": "0", "x-ratelimit-reset": "999"},
+             "Forbidden", 1),
+            (403, {}, "You have exceeded a secondary RATE LIMIT", 60),
+            (429, {}, "Too Many Requests", 60),
+            (429, {"Retry-After": "0"}, "Too Many Requests", 0),
+            (429, {"Retry-After": "-2"}, "Too Many Requests", 60),
+            (429, {"Retry-After": "invalid", "x-ratelimit-remaining": "0",
+                   "x-ratelimit-reset": "1030"}, "Too Many Requests", 31),
+            (403, {"x-ratelimit-remaining": "0", "x-ratelimit-reset": "invalid"},
+             "Forbidden", 60),
+            (403, {"x-ratelimit-remaining": "0"}, "Forbidden", 60),
+        ],
+    )
+    def test_retries_rate_limited_requests(
+        self, mock_session, mocker, status, headers, text, expected_delay
+    ):
+        sleep = mocker.patch("app.core.api_handler.time.sleep")
+        mocker.patch("app.core.api_handler.time.time", return_value=1000)
+        mock_session.get.side_effect = [
+            self.make_response(status, headers, text), self.make_response(200)
+        ]
+        url = "https://api.github.com/search/issues"
+
+        assert APIClient.make_request(url, mock_session) == {"message": "OK"}
+
+        sleep.assert_called_once_with(expected_delay)
+        assert mock_session.get.call_args_list == [call(url), call(url)]
+
+    def test_rate_limit_retries_back_off_and_raise_final_error(self, mock_session, mocker):
+        sleep = mocker.patch("app.core.api_handler.time.sleep")
+        mock_session.get.side_effect = [
+            self.make_response(429),
+            self.make_response(429),
+            self.make_response(429),
+            self.make_response(429, text="Still rate limited"),
+        ]
+
+        with pytest.raises(APIError) as error:
+            APIClient.make_request("https://api.github.com/search/issues", mock_session)
+
+        assert error.value.status_code == 429
+        assert error.value.message == "Still rate limited"
+        assert mock_session.get.call_count == 4
+        assert sleep.call_args_list == [call(60), call(120), call(240)]
+
+    def test_repeated_retry_after_values_still_back_off(self, mock_session, mocker):
+        sleep = mocker.patch("app.core.api_handler.time.sleep")
+        mock_session.get.side_effect = [
+            self.make_response(429, {"Retry-After": "5"}),
+            self.make_response(429, {"Retry-After": "3"}),
+            self.make_response(429, {"Retry-After": "25"}),
+            self.make_response(200),
+        ]
+
+        assert APIClient.make_request(
+            "https://api.github.com/search/issues", mock_session
+        ) == {"message": "OK"}
+        assert sleep.call_args_list == [call(5), call(10), call(25)]
+
+    @pytest.mark.parametrize("status", [401, 403, 404, 500])
+    def test_non_rate_limit_errors_fail_immediately(self, mock_session, mocker, status):
+        sleep = mocker.patch("app.core.api_handler.time.sleep")
+        mock_session.get.return_value = self.make_response(
+            status, {"X-RateLimit-Remaining": "42", "X-RateLimit-Reset": "1100"},
+            "Request failed",
+        )
+
+        with pytest.raises(APIError) as error:
+            APIClient.make_request("https://api.github.com/search/issues", mock_session)
+
+        assert error.value.status_code == status
+        assert mock_session.get.call_count == 1
+        sleep.assert_not_called()
 
 class TestAPIError:
     def test_api_error_str(self):
