@@ -198,7 +198,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/Microsoft-UI-UIAutomation | C++ | [UiaInt's copy ctor should create a new remote copy too](https://github.com/microsoft/Microsoft-UI-UIAutomation/issues/6) | 0 | 2020-05-12 | 2020-10-14 |
 | microsoft/glTF-SDK | C++ | [BufferBuilder should calculate Min-Max automatically where required by spec](https://github.com/microsoft/glTF-SDK/issues/11) | 0 | 2018-10-12 | 2024-09-04 |
 | microsoft/qdk-chemistry | C++ | [Validate RDM and orbital entropy sizes in wavefunction containers](https://github.com/microsoft/qdk-chemistry/issues/816) | 1 | 2026-11-19 | 2026-11-20 |
-| microsoft/cppgraphqlgen | C++ | [Suggestion:  Clearer schemagen error messages](https://github.com/microsoft/cppgraphqlgen/issues/300) | 1 | 2024-05-28 | 2026-11-24 |
 | microsoft/react-native-windows | C++ | [Add Functional Tests for Touchable Highlight](https://github.com/microsoft/react-native-windows/issues/12465) | 1 | 2023-11-29 | 2025-05-06 |
 | microsoft/react-native-windows | C++ | [Add Functional Tests for Text Component](https://github.com/microsoft/react-native-windows/issues/12464) | 1 | 2023-11-29 | 2025-04-01 |
 | microsoft/react-native-windows | C++ | [Add Functional Tests for Switch Component](https://github.com/microsoft/react-native-windows/issues/12463) | 1 | 2023-11-29 | 2025-04-17 |
@@ -214,6 +213,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/react-native-windows | C++ | [Add E2E Snapshot Tests for Button](https://github.com/microsoft/react-native-windows/issues/11198) | 1 | 2023-02-10 | 2025-05-06 |
 | microsoft/react-native-windows | C++ | [Add Windows as a platform filter to redesigned RNTester](https://github.com/microsoft/react-native-windows/issues/6314) | 1 | 2020-10-23 | 2024-10-04 |
 | microsoft/MSIX-PackageSupportFramework | C++ | [config.json is too generic of a name and results in conflicts with exising software](https://github.com/microsoft/MSIX-PackageSupportFramework/issues/68) | 1 | 2019-06-03 | 2020-08-25 |
+| microsoft/cppgraphqlgen | C++ | [Suggestion:  Clearer schemagen error messages](https://github.com/microsoft/cppgraphqlgen/issues/300) | 2 | 2024-05-28 | 2026-12-03 |
 | microsoft/react-native-windows | C++ | [Add E2E Snapshot Tests for TouchableHighlight](https://github.com/microsoft/react-native-windows/issues/11310) | 2 | 2023-02-27 | 2026-11-16 |
 | microsoft/react-native-windows | C++ | [Support Platform.constants['Release']](https://github.com/microsoft/react-native-windows/issues/11012) | 2 | 2022-12-15 | 2026-01-14 |
 | microsoft/glTF-SDK | C++ | [Missing cmake documentation](https://github.com/microsoft/glTF-SDK/issues/70) | 2 | 2021-01-10 | 2024-09-04 |
@@ -462,7 +462,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/typespec | Java | [JetBrains IDEs Plugin](https://github.com/microsoft/typespec/issues/3304) | 4 | 2024-05-08 | 2025-04-15 |
 | microsoft/gctoolkit | Java | [Remove if("Finished") when we start collecting this information](https://github.com/microsoft/gctoolkit/issues/152) | 9 | 2021-10-25 | 2026-02-26 |
 | microsoft/copilot-for-eclipse | Java | [Unable to use the Java source file corresponding to the class file as context](https://github.com/microsoft/copilot-for-eclipse/issues/117) | 13 | 2026-04-15 | 2026-06-25 |
-| layer5io/layer5 | JavaScript | [[UI] after hover shadow gets clipped off on the card](https://github.com/layer5io/layer5/issues/8629) | 1 | 2026-12-03 | 2026-12-03 |
+| layer5io/layer5 | JavaScript | [[UI/UX] Update outdated Docker branding assets across Layer5 website](https://github.com/layer5io/layer5/issues/8630) | 1 | 2026-12-03 | 2026-12-03 |
 | hashicorp/vault-action | JavaScript | [[BUG] JWT method adds kubernetesTokenPath when using Kubernetes-hosted runner](https://github.com/hashicorp/vault-action/issues/244) | 1 | 2021-08-20 | 2021-10-08 |
 | huggingface/transformers.js | JavaScript | [Is 'aggregation_strategy' parameter available for token classification pipeline?](https://github.com/huggingface/transformers.js/issues/633) | 2 | 2024-03-07 | 2024-06-09 |
 | huggingface/transformers.js | JavaScript | [[Feature request] Return offset mapping using tokenizer](https://github.com/huggingface/transformers.js/issues/425) | 2 | 2023-11-30 | 2024-01-12 |
