@@ -186,7 +186,6 @@ microsoft/go-mssqldb,Go,ColumnType methods panic when unsupported,https://github
 microsoft/ethr,Go,Add support for HTTP latency testing,https://github.com/microsoft/ethr/issues/58,0,,2018-12-28,2018-12-28
 hashicorp/packer-plugin-azure,Go,Option to delete secret when build_key_vault_name is supplied,https://github.com/hashicorp/packer-plugin-azure/issues/506,0,,2025-07-01,2025-07-04
 hashicorp/vault-secrets-operator,Go,Add allowedNamespaces spec to helm chart values.yaml,https://github.com/hashicorp/vault-secrets-operator/issues/426,0,enhancement,2023-10-24,2023-10-25
-hashicorp/pandora,Go,tools/generator-terraform: validation function on lists/sets,https://github.com/hashicorp/pandora/issues/1514,0,bug; tool/generator-terraform,2022-09-16,2022-09-16
 hashicorp/consul-template,Go,Feature: parseInt and parseFloat should handle json.Number,https://github.com/hashicorp/consul-template/issues/1584,0,enhancement,2022-05-25,2022-05-25
 hashicorp/consul-terraform-sync,Go,Output URL of Terraform Cloud run on create task failure,https://github.com/hashicorp/consul-terraform-sync/issues/700,0,enterprise,2022-02-17,2022-05-09
 hashicorp/waypoint-plugin-examples,Go,filepath plugin deploy will remove all file in ./deployment directory after 3 times deploy,https://github.com/hashicorp/waypoint-plugin-examples/issues/21,0,bug,2022-02-17,2022-07-13
@@ -230,6 +229,7 @@ microsoft/sbi,Go,Add Azure Linux 4 GA images to nightly scan,https://github.com/
 hashicorp/packer-plugin-googlecompute,Go,Add disk_attachment labels,https://github.com/hashicorp/packer-plugin-googlecompute/issues/210,1,enhancement,2024-02-28,2026-07-26
 hashicorp/packer-plugin-azure,Go,"Improve error messaging for ""Managed Images not supporting ARM64 images error""",https://github.com/hashicorp/packer-plugin-azure/issues/367,1,sync to jira; builder/arm,2024-01-25,2024-08-28
 hashicorp/waypoint,Go,Show job created time in CLI output,https://github.com/hashicorp/waypoint/issues/4293,1,enhancement; core/cli,2022-12-08,2023-05-24
+hashicorp/pandora,Go,tools/generator-terraform: validation function on lists/sets,https://github.com/hashicorp/pandora/issues/1514,1,bug; tool/generator-terraform,2022-09-16,2026-12-04
 hashicorp/waypoint,Go,Makefile: Add a make target to generate changelog text files,https://github.com/hashicorp/waypoint/issues/3219,1,enhancement,2022-04-13,2022-04-21
 hashicorp/packer-plugin-sdk,Go,Implement DownloadDir for chroot,https://github.com/hashicorp/packer-plugin-sdk/issues/89,1,enhancement; help wanted,2021-11-12,2021-11-17
 hashicorp/terraform-provider-azurerm,Go,Product Description Mandatory Field in azurerm_api_management_product,https://github.com/hashicorp/terraform-provider-azurerm/issues/13856,1,bug; service/api-management; v/2.x (legacy),2021-10-22,2023-07-19
@@ -327,7 +327,6 @@ hashicorp/terraform-provider-aws,Go,"[Docs]: Import existing trail using ARN doe
 hashicorp/terraform-provider-aws,Go,aws_redshiftserverless_namespace restore from snapshot,https://github.com/hashicorp/terraform-provider-aws/issues/35138,5,enhancement; service/redshiftserverless,2024-01-04,2025-01-22
 hashicorp/terraform-provider-aws,Go,[Enhancement]: aws_acm_certificate should guide how to import certificates including transparency logging,https://github.com/hashicorp/terraform-provider-aws/issues/35093,5,enhancement; service/acm,2023-12-29,2024-12-25
 hashicorp/terraform-provider-aws,Go,[Bug]: Resource aws_s3_bucket_versioning can't be created for s3 outpost bucket,https://github.com/hashicorp/terraform-provider-aws/issues/33119,5,enhancement; new-resource; service/s3control,2023-08-21,2024-12-24
-hashicorp/terraform-provider-aws,Go,Improve error message when AMI id was recently deregistered,https://github.com/hashicorp/terraform-provider-aws/issues/26046,5,enhancement; service/ec2; stale,2022-07-29,2026-11-28
 hashicorp/terraform-provider-azurerm,Go,azurerm_role_assignment - role_definition_id read wrong format for custom role definition defined at tenant level,https://github.com/hashicorp/terraform-provider-azurerm/issues/13993,5,documentation; service/roles; v/2.x (legacy),2021-11-02,2024-02-22
 mattermost/mattermost-plugin-mscalendar,Go,Re-implement autorespond feature,https://github.com/mattermost/mattermost-plugin-mscalendar/issues/227,5,Difficulty/1:Easy; Hacktoberfest; Help Wanted; Tech/Go; Up For Grabs; Type/Enhancement,2021-09-13,2023-02-21
 mattermost/mattermost-plugin-confluence,Go,Handle React warnings regarding non-DOM properties,https://github.com/mattermost/mattermost-plugin-confluence/issues/46,5,Help Wanted; Type/Task; Hacktoberfest; Tech/ReactJS; Up For Grabs,2020-04-28,2021-10-02
@@ -335,6 +334,7 @@ microsoft/terraform-provider-azuredevops,Go,Full unit test suite isn't running o
 hashicorp/terraform-provider-aws,Go,Route53 Resolver Endpoint Hash Function Prevents Multiple IPs per Subnet When IP Address is Auto-Assigned,https://github.com/hashicorp/terraform-provider-aws/issues/43724,6,bug; service/route53resolver,2025-08-05,2025-08-20
 hashicorp/terraform-provider-aws,Go,[Bug]: Route 53 Resolver rule resource defines bad defaults for target configuration,https://github.com/hashicorp/terraform-provider-aws/issues/41523,6,bug; service/route53resolver,2025-02-23,2026-10-15
 hashicorp/terraform-provider-aws,Go,"aws_iam_openid_connect_provider rejects valid ""url""s",https://github.com/hashicorp/terraform-provider-aws/issues/26483,6,bug; service/iam,2022-08-25,2025-02-27
+hashicorp/terraform-provider-aws,Go,Improve error message when AMI id was recently deregistered,https://github.com/hashicorp/terraform-provider-aws/issues/26046,6,enhancement; service/ec2,2022-07-29,2026-12-04
 hashicorp/consul,Go,Allow more parameters in topology view `dashboard_url_templates.service`,https://github.com/hashicorp/consul/issues/12401,6,type/enhancement; theme/ui,2022-02-20,2026-07-11
 hashicorp/waypoint,Go,Support more than one service_port for Docker,https://github.com/hashicorp/waypoint/issues/1390,6,enhancement; plugin/docker,2021-04-27,2021-06-23
 hashicorp/terraform-provider-azurerm,Go,r/cosmosdb_table: expose connection strings,https://github.com/hashicorp/terraform-provider-azurerm/issues/9990,6,enhancement; service/cosmosdb; v/2.x (legacy),2020-12-23,2026-09-24
@@ -397,8 +397,8 @@ microsoft/typespec,Java,testing: expectDiagnostics() should provide an option to
 microsoft/typespec,Java,JetBrains IDEs Plugin,https://github.com/microsoft/typespec/issues/3304,4,feature; ide; triaged:core,2024-05-08,2025-04-15
 microsoft/gctoolkit,Java,"Remove if(""Finished"") when we start collecting this information",https://github.com/microsoft/gctoolkit/issues/152,9,enhancement,2021-10-25,2026-02-26
 microsoft/copilot-for-eclipse,Java,Unable to use the Java source file corresponding to the class file as context,https://github.com/microsoft/copilot-for-eclipse/issues/117,13,help wanted,2026-04-15,2026-06-25
-layer5io/layer5,JavaScript,[UI/UX] Update outdated Docker branding assets across Layer5 website,https://github.com/layer5io/layer5/issues/8630,1,help wanted; kind/chore,2026-12-03,2026-12-03
 hashicorp/vault-action,JavaScript,[BUG] JWT method adds kubernetesTokenPath when using Kubernetes-hosted runner,https://github.com/hashicorp/vault-action/issues/244,1,bug,2021-08-20,2021-10-08
+layer5io/layer5,JavaScript,[UI] Open Kanvas Designer and Operator preview images in a lightbox on click,https://github.com/layer5io/layer5/issues/8647,2,kind/bug; help wanted; framework/gatsby,2026-12-04,2026-12-04
 huggingface/transformers.js,JavaScript,Is 'aggregation_strategy' parameter available for token classification pipeline?,https://github.com/huggingface/transformers.js/issues/633,2,help wanted; question,2024-03-07,2024-06-09
 huggingface/transformers.js,JavaScript,[Feature request] Return offset mapping using tokenizer,https://github.com/huggingface/transformers.js/issues/425,2,enhancement,2023-11-30,2024-01-12
 microsoft/react-native-windows-samples,JavaScript,Codegen Does Not Generate Files for .tsx File Type,https://github.com/microsoft/react-native-windows-samples/issues/976,2,bug; documentation; good first issue: easy,2024-09-23,2025-03-28
@@ -408,15 +408,14 @@ microsoft/react-native-windows-samples,JavaScript,Glyph documentation should des
 hashicorp/vault-action,JavaScript,Support retreiving specific version of a secret from the K/V engine,https://github.com/hashicorp/vault-action/issues/13,3,enhancement,2020-02-04,2025-07-31
 freeCodeCamp/100DaysOfCode-twitter-bot,JavaScript,Contributing needs work,https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/112,4,help wanted; documentation,2017-12-02,2018-03-24
 freeCodeCamp/100DaysOfCode-twitter-bot,JavaScript,Welcome bot! Respond to the user when committing to 100DaysOfCode,https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/96,5,enhancement; help wanted,2017-10-03,2026-04-28
-layer5io/docs,JavaScript,Convert Images into Meshery Design.,https://github.com/layer5io/docs/issues/646,6,help wanted; kind/enhancement; language/javascript; language/css; language/html; framework/hugo; issue/remind,2025-07-10,2025-12-25
 layer5io/docs,JavaScript,Screen capture includes Grammarly,https://github.com/layer5io/docs/issues/543,7,help wanted; kind/bug; language/javascript; language/css; framework/hugo,2025-05-06,2026-11-18
 layer5io/layer5,JavaScript,[Screenshots] Chaos Mesh under 'How it Works See It in Action' section,https://github.com/layer5io/layer5/issues/4867,7,kind/enhancement; help wanted; issue/remind; component/ui,2023-09-07,2026-03-22
 decentraland/land,JavaScript,docs needed,https://github.com/decentraland/land/issues/154,8,enhancement; help wanted,2021-04-29,2021-04-30
 huggingface/transformers.js,JavaScript,[Doc request] Add an example guide of how to use it in Svelte (and deploy to HF Spaces),https://github.com/huggingface/transformers.js/issues/171,9,enhancement; help wanted,2023-06-29,2026-11-09
 freeCodeCamp/100DaysOfCode-twitter-bot,JavaScript,Update docs to the KCD README pattern,https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/131,9,enhancement; help wanted; documentation,2018-03-25,2022-08-18
 layer5io/layer5,JavaScript,[Screenshots] Flagger under 'How it Works See It in Action' section,https://github.com/layer5io/layer5/issues/5331,10,kind/enhancement; help wanted,2024-01-23,2026-10-16
-layer5io/layer5,JavaScript,[Screenshots] Containerssh under 'How it Works See It in Action' section,https://github.com/layer5io/layer5/issues/4876,10,help wanted; issue/remind,2023-09-07,2026-03-22
 layer5io/layer5,JavaScript,"Enhance or replace the ""Star the Repo"" button",https://github.com/layer5io/layer5/issues/7859,11,kind/enhancement; help wanted; language/javascript; framework/react; language/css,2026-07-10,2026-11-30
+layer5io/layer5,JavaScript,[Screenshots] Containerssh under 'How it Works See It in Action' section,https://github.com/layer5io/layer5/issues/4876,11,help wanted; issue/remind,2023-09-07,2026-12-04
 layer5io/layer5,JavaScript,[Screenshots] Cert Manager Crds under 'How it Works See It in Action' section,https://github.com/layer5io/layer5/issues/4865,12,help wanted; issue/remind,2023-09-07,2026-12-03
 mattermost/mattermost-plugin-gitlab,JavaScript,Support config variable to disable project access check for incoming webhook event,https://github.com/mattermost/mattermost-plugin-gitlab/issues/463,13,Help Wanted; Up For Grabs; Type/Enhancement,2024-02-17,2024-08-23
 layer5io/layer5,JavaScript,[Screenshots] Cloudevents under 'How it Works See It in Action' section,https://github.com/layer5io/layer5/issues/4869,15,help wanted; issue/remind,2023-09-07,2026-11-28
@@ -629,7 +628,6 @@ microsoft/demikernel,Rust,[build] Support C Format Checking on Windows Build Sys
 microsoft/demikernel,Rust,[inetstack] Support Compile-Time Switch for Prioritizing Wildcard Address Lookup,https://github.com/microsoft/demikernel/issues/184,1,enhancement,2022-08-04,2024-10-02
 microsoft/qdk,Rust,Use M.Q.Convert.DoubleAsStringWithPrecision to trim Doubles printed in the katas,https://github.com/microsoft/qdk/issues/1788,2,katas,2024-07-24,2024-08-23
 microsoft/com-rs,Rust,Add Windows COM Examples,https://github.com/microsoft/com-rs/issues/100,2,enhancement,2019-11-02,2020-07-01
-microsoft/qdk-ec,Rust,OutcomeSpecificSimulation::reserve_outcomes panics when branch-bit capacity exceeds outcome capacity,https://github.com/microsoft/qdk-ec/issues/235,3,bug,2026-10-27,2026-10-28
 microsoft/windows-drivers-rs,Rust,HID hidport.h headers missing for UMDF build,https://github.com/microsoft/windows-drivers-rs/issues/355,3,,2025-05-14,2025-05-14
 microsoft/windows-drivers-rs,Rust,Add `WDF_STRUCTURE_SIZE` macro equivalent,https://github.com/microsoft/windows-drivers-rs/issues/242,3,enhancement,2024-11-07,2024-12-11
 microsoft/aici,Rust,JSON output doesn't conform to pattern,https://github.com/microsoft/aici/issues/74,3,bug,2024-03-14,2024-03-25
@@ -845,4 +843,3 @@ layer5io/sistent,TypeScript,[Feature] Add Support for Table Variants,https://git
 microsoft/vscode-python-debugger,TypeScript,"Unable to debug tests: Invalid message: Found duplicate in ""env"": PATH",https://github.com/microsoft/vscode-python-debugger/issues/261,17,bug; needs PR,2024-03-12,2026-11-28
 freeCodeCamp/chapter,TypeScript,Good first issues,https://github.com/freeCodeCamp/chapter/issues/691,18,,2021-08-18,2025-09-25
 microsoft/vscode-python,TypeScript,Dispose orphaned progress notifications behind when using progress reporting in language servers,https://github.com/microsoft/vscode-python/issues/16750,22,bug; area-intellisense; needs PR,2021-07-21,2025-03-21
-mattermost/mattermost,TypeScript,Increase max height of the Find Channels modal,https://github.com/mattermost/mattermost/issues/21558,25,Hacktoberfest; Help Wanted,2022-10-31,2026-11-25
