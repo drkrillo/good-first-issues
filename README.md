@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-04</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-05</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -463,12 +463,12 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/gctoolkit | Java | [Remove if("Finished") when we start collecting this information](https://github.com/microsoft/gctoolkit/issues/152) | 9 | 2021-10-25 | 2026-02-26 |
 | microsoft/copilot-for-eclipse | Java | [Unable to use the Java source file corresponding to the class file as context](https://github.com/microsoft/copilot-for-eclipse/issues/117) | 13 | 2026-04-15 | 2026-06-25 |
 | hashicorp/vault-action | JavaScript | [[BUG] JWT method adds kubernetesTokenPath when using Kubernetes-hosted runner](https://github.com/hashicorp/vault-action/issues/244) | 1 | 2021-08-20 | 2021-10-08 |
-| layer5io/layer5 | JavaScript | [[UI] Open Kanvas Designer and Operator preview images in a lightbox on click](https://github.com/layer5io/layer5/issues/8647) | 2 | 2026-12-04 | 2026-12-04 |
 | huggingface/transformers.js | JavaScript | [Is 'aggregation_strategy' parameter available for token classification pipeline?](https://github.com/huggingface/transformers.js/issues/633) | 2 | 2024-03-07 | 2024-06-09 |
 | huggingface/transformers.js | JavaScript | [[Feature request] Return offset mapping using tokenizer](https://github.com/huggingface/transformers.js/issues/425) | 2 | 2023-11-30 | 2024-01-12 |
 | microsoft/react-native-windows-samples | JavaScript | [Codegen Does Not Generate Files for .tsx File Type](https://github.com/microsoft/react-native-windows-samples/issues/976) | 2 | 2024-09-23 | 2025-03-28 |
 | microsoft/react-native-windows-samples | JavaScript | [Document node 18 dependecies](https://github.com/microsoft/react-native-windows-samples/issues/861) | 2 | 2023-07-14 | 2026-06-18 |
 | EddieHubCommunity/RepoRater | JavaScript | [[BUG] Update the preview in the readme](https://github.com/EddieHubCommunity/RepoRater/issues/152) | 2 | 2024-08-02 | 2024-09-03 |
+| layer5io/layer5 | JavaScript | [[UI] Open Kanvas Designer and Operator preview images in a lightbox on click](https://github.com/layer5io/layer5/issues/8647) | 3 | 2026-12-04 | 2026-12-05 |
 | microsoft/react-native-windows-samples | JavaScript | [Glyph documentation should describe packaging font file/fontUri requirement](https://github.com/microsoft/react-native-windows-samples/issues/286) | 3 | 2020-10-01 | 2021-09-16 |
 | hashicorp/vault-action | JavaScript | [Support retreiving specific version of a secret from the K/V engine](https://github.com/hashicorp/vault-action/issues/13) | 3 | 2020-02-04 | 2025-07-31 |
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Contributing needs work](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/112) | 4 | 2017-12-02 | 2018-03-24 |
