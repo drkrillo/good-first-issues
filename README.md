@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-05</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-06</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -468,7 +468,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/react-native-windows-samples | JavaScript | [Codegen Does Not Generate Files for .tsx File Type](https://github.com/microsoft/react-native-windows-samples/issues/976) | 2 | 2024-09-23 | 2025-03-28 |
 | microsoft/react-native-windows-samples | JavaScript | [Document node 18 dependecies](https://github.com/microsoft/react-native-windows-samples/issues/861) | 2 | 2023-07-14 | 2026-06-18 |
 | EddieHubCommunity/RepoRater | JavaScript | [[BUG] Update the preview in the readme](https://github.com/EddieHubCommunity/RepoRater/issues/152) | 2 | 2024-08-02 | 2024-09-03 |
-| layer5io/layer5 | JavaScript | [[UI] Open Kanvas Designer and Operator preview images in a lightbox on click](https://github.com/layer5io/layer5/issues/8647) | 3 | 2026-12-04 | 2026-12-05 |
 | microsoft/react-native-windows-samples | JavaScript | [Glyph documentation should describe packaging font file/fontUri requirement](https://github.com/microsoft/react-native-windows-samples/issues/286) | 3 | 2020-10-01 | 2021-09-16 |
 | hashicorp/vault-action | JavaScript | [Support retreiving specific version of a secret from the K/V engine](https://github.com/hashicorp/vault-action/issues/13) | 3 | 2020-02-04 | 2025-07-31 |
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Contributing needs work](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/112) | 4 | 2017-12-02 | 2018-03-24 |
@@ -669,7 +668,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/lighteval | Python | [[EVAL] Add TUMLU benchmark](https://github.com/huggingface/lighteval/issues/577) | 10 | 2025-02-19 | 2025-05-15 |
 | microsoft/markitdown | Python | [Support for .doc extensions](https://github.com/microsoft/markitdown/issues/23) | 16 | 2024-12-14 | 2026-11-29 |
 | microsoft/markitdown | Python | [LLM Integration](https://github.com/microsoft/markitdown/issues/12) | 17 | 2024-12-13 | 2026-06-08 |
-| microsoft/data-formulator | Python | [Create new data loaders to different resources](https://github.com/microsoft/data-formulator/issues/156) | 18 | 2025-05-13 | 2026-11-12 |
+| microsoft/data-formulator | Python | [Create new data loaders to different resources](https://github.com/microsoft/data-formulator/issues/156) | 19 | 2025-05-13 | 2026-12-05 |
 | huggingface/optimum | Python | [Community contribution - `BetterTransformer` integration for more models!](https://github.com/huggingface/optimum/issues/488) | 27 | 2022-11-18 | 2026-09-09 |
 | microsoft/TRELLIS | Python | [Can this be used commercially?](https://github.com/microsoft/TRELLIS/issues/41) | 30 | 2024-12-09 | 2025-10-18 |
 | microsoft/autogen | Python | [Get current message thread from a group chat team.](https://github.com/microsoft/autogen/issues/6085) | 32 | 2025-03-24 | 2026-09-01 |
@@ -813,7 +812,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/devicescript | TypeScript | [Unfinished javascript spec](https://github.com/microsoft/devicescript/issues/683) | 1 | 2024-02-06 | 2024-03-02 |
 | microsoft/use-disposable | TypeScript | [A new freely usable implementation of use-disposable](https://github.com/microsoft/use-disposable/issues/26) | 1 | 2023-12-29 | 2024-01-02 |
 | microsoft/vscode-powerquery-sdk | TypeScript | [Power Query SDK for Visual Studio Code Offline Install](https://github.com/microsoft/vscode-powerquery-sdk/issues/287) | 1 | 2023-09-22 | 2024-01-26 |
-| microsoft/vscode-containers | TypeScript | [Allow compose pause/unpause containers](https://github.com/microsoft/vscode-containers/issues/110) | 1 | 2023-07-28 | 2025-06-03 |
 | microsoft/devicescript | TypeScript | [flex-box layout + rendering engine](https://github.com/microsoft/devicescript/issues/567) | 1 | 2023-07-20 | 2023-07-20 |
 | microsoft/azuredatastudio | TypeScript | [Use async/await in accountManagementService APIs](https://github.com/microsoft/azuredatastudio/issues/21502) | 1 | 2023-01-03 | 2023-01-04 |
 | microsoft/live-share-sdk | TypeScript | [[Feature Request]: Double arrow stroke arrow support](https://github.com/microsoft/live-share-sdk/issues/227) | 1 | 2022-12-02 | 2026-05-02 |
@@ -856,6 +854,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/Agent365-nodejs | TypeScript | [Convert "test-agents" into E2E tests](https://github.com/microsoft/Agent365-nodejs/issues/15) | 2 | 2025-10-29 | 2026-11-10 |
 | microsoft/vscode-python-debugger | TypeScript | [Add a `debugpy.sh` for the no-config debugging](https://github.com/microsoft/vscode-python-debugger/issues/651) | 2 | 2025-03-05 | 2026-11-17 |
 | microsoft/devicescript | TypeScript | [decodeURIComponent](https://github.com/microsoft/devicescript/issues/600) | 2 | 2023-08-05 | 2024-02-26 |
+| microsoft/vscode-containers | TypeScript | [Allow compose pause/unpause containers](https://github.com/microsoft/vscode-containers/issues/110) | 2 | 2023-07-28 | 2026-12-05 |
 | microsoft/quantum-viz.js | TypeScript | [Invisible gate for idles/no-ops](https://github.com/microsoft/quantum-viz.js/issues/66) | 2 | 2022-06-02 | 2022-06-10 |
 | microsoft/SandDance | TypeScript | [i18n Support](https://github.com/microsoft/SandDance/issues/402) | 2 | 2022-01-24 | 2023-02-08 |
 | microsoft/SandDance | TypeScript | [Search Option for dropdowns.](https://github.com/microsoft/SandDance/issues/398) | 2 | 2022-01-15 | 2022-01-19 |
