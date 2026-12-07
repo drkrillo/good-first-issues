@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-06</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-07</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -179,10 +179,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/vs-streamjsonrpc | C# | [Feature request: option\setting to prevent\disallow duplicate methods in targets](https://github.com/microsoft/vs-streamjsonrpc/issues/547) | 6 | 2020-09-10 | 2020-10-12 |
 | microsoft/python-language-server | C# | ["python.autoComplete.addBrackets": true adds brackets to imported functions](https://github.com/microsoft/python-language-server/issues/573) | 6 | 2019-01-31 | 2020-09-19 |
 | microsoft/Partner-Center-DotNet-Samples | C# | [Partner Consent App Does not Redirect with ADFS](https://github.com/microsoft/Partner-Center-DotNet-Samples/issues/9) | 7 | 2018-12-12 | 2019-05-19 |
-| microsoft/aspire | C# | [AzureProvisioner output saves connection strings to user secrets even if it did nothing](https://github.com/microsoft/aspire/issues/3298) | 9 | 2024-03-30 | 2026-10-07 |
 | microsoft/qsharp-compiler | C# | [Disable deprecation warnings in deprecated callables and types](https://github.com/microsoft/qsharp-compiler/issues/618) | 10 | 2020-09-11 | 2020-11-03 |
 | microsoft/Power-Fx | C# | [Improve recalc engine algorithm ](https://github.com/microsoft/Power-Fx/issues/308) | 12 | 2022-04-14 | 2022-04-19 |
-| microsoft/aspire | C# | [Improve Exception Message for Missing Project Metadata Annotation in ResourceContainerImageBuilder.cs](https://github.com/microsoft/aspire/issues/11299) | 15 | 2025-09-09 | 2026-11-04 |
 | microsoft/qsharp-compiler | C# | [Code completion doesn't recognize attributes](https://github.com/microsoft/qsharp-compiler/issues/659) | 15 | 2020-10-01 | 2021-09-14 |
 | microsoft/qsharp-compiler | C# | [Use consistent tags in documentation comments](https://github.com/microsoft/qsharp-compiler/issues/699) | 21 | 2020-10-22 | 2022-02-14 |
 | microsoft/snmalloc | C++ | [Implement accurate size storage for Windows `_msize` and `_recalloc`](https://github.com/microsoft/snmalloc/issues/786) | 0 | 2025-07-02 | 2025-07-02 |
