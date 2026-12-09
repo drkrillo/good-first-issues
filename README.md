@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-08</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-09</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -476,8 +476,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/transformers.js | JavaScript | [[Doc request] Add an example guide of how to use it in Svelte (and deploy to HF Spaces)](https://github.com/huggingface/transformers.js/issues/171) | 9 | 2023-06-29 | 2026-11-09 |
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Update docs to the KCD README pattern](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/131) | 9 | 2018-03-25 | 2022-08-18 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Flagger under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/5331) | 10 | 2024-01-23 | 2026-10-16 |
-| layer5io/layer5 | JavaScript | [Enhance or replace the "Star the Repo" button](https://github.com/layer5io/layer5/issues/7859) | 11 | 2026-07-10 | 2026-11-30 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Containerssh under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4876) | 11 | 2023-09-07 | 2026-12-04 |
+| layer5io/layer5 | JavaScript | [Enhance or replace the "Star the Repo" button](https://github.com/layer5io/layer5/issues/7859) | 12 | 2026-07-10 | 2026-12-08 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Cert Manager Crds under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4865) | 12 | 2023-09-07 | 2026-12-03 |
 | mattermost/mattermost-plugin-gitlab | JavaScript | [Support config variable to disable project access check for incoming webhook event](https://github.com/mattermost/mattermost-plugin-gitlab/issues/463) | 13 | 2024-02-17 | 2024-08-23 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Cloudevents under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4869) | 15 | 2023-09-07 | 2026-11-28 |
@@ -598,7 +598,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/dataset-viewer | Python | [Use `revision_exists` (hfh)](https://github.com/huggingface/dataset-viewer/issues/2562) | 1 | 2024-03-08 | 2025-07-01 |
 | huggingface/nanotron | Python | [[Feature] Refactor `ParallelContext.world_rank_matrix`](https://github.com/huggingface/nanotron/issues/77) | 1 | 2024-02-19 | 2026-08-25 |
 | huggingface/nanotron | Python | [[Feature Request] Add simple communications benchmarks to the repo](https://github.com/huggingface/nanotron/issues/43) | 1 | 2024-01-25 | 2024-01-25 |
-| microsoft/PyRIT | Python | [FEAT: Add `adaptive_attack` jailbreak template (rule-based prompt from simple adaptive attacks, via garak)](https://github.com/microsoft/PyRIT/issues/5038) | 1 | 2026-12-08 | 2026-12-08 |
 | microsoft/mssql-django | Python | [JSON-null key lookups use OPENJSON, which requires database compatibility level 130 (fails on down-leveled 2016-2019 databases)](https://github.com/microsoft/mssql-django/issues/592) | 1 | 2026-09-08 | 2026-09-10 |
 | microsoft/mssql-django | Python | [JSONField key isnull=True over-matches JSON null values on SQL Server (also causes wrong iexact=None on Django < 6.1)](https://github.com/microsoft/mssql-django/issues/591) | 1 | 2026-09-08 | 2026-09-08 |
 | microsoft/teams-agent-accelerator-libs-py | Python | [Provide cleaner api for building citations for memories](https://github.com/microsoft/teams-agent-accelerator-libs-py/issues/72) | 1 | 2024-12-19 | 2025-11-17 |
@@ -704,6 +703,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/hyperspace | Scala | [Throw proper error messages when the previous version's meta-data can no longer be read.](https://github.com/microsoft/hyperspace/issues/262) | 0 | 2020-11-19 | 2020-11-23 |
 | microsoft/hyperspace | Scala | [[FEATURE REQUEST]: Minor clean ups in IndexLogEntry](https://github.com/microsoft/hyperspace/issues/181) | 0 | 2020-10-05 | 2020-10-10 |
 | microsoft/hyperspace | Scala | [Inconsistent behavior in python's hyperspace.explain after df.explain from scala version of hyperspace.explain](https://github.com/microsoft/hyperspace/issues/37) | 0 | 2020-06-24 | 2020-07-08 |
+| microsoft/SynapseML | Scala | [[BUG] Python string_to_response always fails with Py4JError](https://github.com/microsoft/SynapseML/issues/2931) | 1 | 2026-12-09 | 2026-12-09 |
+| microsoft/SynapseML | Scala | [[BUG] VowpalWabbitPythonBase.setInitialModel is unreachable, returns None, and expects a model instead of bytes](https://github.com/microsoft/SynapseML/issues/2922) | 1 | 2026-12-09 | 2026-12-09 |
 | microsoft/hyperspace | Scala | [[Bug] Hyperspace.explain does not display "Indexes used" if indexes are incrementally refreshed](https://github.com/microsoft/hyperspace/issues/432) | 1 | 2021-04-26 | 2022-02-04 |
 | microsoft/hyperspace | Scala | [Update explain api to not display index data version folder in "Index Selected" output](https://github.com/microsoft/hyperspace/issues/251) | 1 | 2020-11-11 | 2022-01-24 |
 | microsoft/hyperspace | Scala | [Update azure-pipelines.yml to build C#/Scala example apps](https://github.com/microsoft/hyperspace/issues/96) | 1 | 2020-07-23 | 2021-06-30 |
@@ -887,7 +888,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/SandDance | TypeScript | [VsCode Feature request : Add a "reload data" button](https://github.com/microsoft/SandDance/issues/114) | 5 | 2019-10-14 | 2020-05-21 |
 | hashicorp/terraform-cdk | TypeScript | [Provide Common Temporary Directory ](https://github.com/hashicorp/terraform-cdk/issues/824) | 5 | 2021-07-08 | 2023-02-28 |
 | cncf/techdocs | TypeScript | [Complete gRPC.io domain ownership transfer to LF](https://github.com/cncf/techdocs/issues/151) | 5 | 2022-11-01 | 2026-11-18 |
-| microsoft/vscode-python-debugger | TypeScript | [Add more activation events for the python debugger extension](https://github.com/microsoft/vscode-python-debugger/issues/203) | 6 | 2024-02-07 | 2026-11-10 |
 | microsoft/devicescript | TypeScript | [string.toFixed](https://github.com/microsoft/devicescript/issues/273) | 6 | 2023-03-25 | 2023-11-01 |
 | microsoft/SandDance | TypeScript | [Limit zoom level](https://github.com/microsoft/SandDance/issues/268) | 6 | 2020-08-07 | 2020-08-14 |
 | microsoft/webperftoolbar | TypeScript | [aXe violation: "Content should be contained in a landmark region"](https://github.com/microsoft/webperftoolbar/issues/23) | 6 | 2018-06-25 | 2018-10-14 |
