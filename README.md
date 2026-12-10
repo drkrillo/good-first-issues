@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-09</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-10</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -88,8 +88,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/cpp_client_telemetry | C | [IOfflineStorage bindings to support LevelDB](https://github.com/microsoft/cpp_client_telemetry/issues/432) | 1 | 2020-06-10 | 2020-06-13 |
 | microsoft/msquic | C | [Support in-memory certificate stores](https://github.com/microsoft/msquic/issues/4951) | 2 | 2025-03-27 | 2026-05-26 |
 | microsoft/ntttcp | C | [ERROR: WaitForWorkerThreads failed: WaitForMultipleObjects returned an unexpected value](https://github.com/microsoft/ntttcp/issues/2) | 2 | 2021-07-27 | 2026-02-25 |
-| microsoft/ebpf-for-windows | C | [_ebpf_result_to_ntstatus should be exported from ebpf_platform](https://github.com/microsoft/ebpf-for-windows/issues/267) | 2 | 2021-06-10 | 2021-08-28 |
 | microsoft/PowerToys | C | [[PT Run] [Time and Date plugin] Add friendly date/time format](https://github.com/microsoft/PowerToys/issues/16809) | 3 | 2022-03-05 | 2026-07-03 |
+| microsoft/ebpf-for-windows | C | [_ebpf_result_to_ntstatus should be exported from ebpf_platform](https://github.com/microsoft/ebpf-for-windows/issues/267) | 3 | 2021-06-10 | 2026-12-10 |
 | microsoft/PowerToys | C | [.opus support for Peek](https://github.com/microsoft/PowerToys/issues/42576) | 4 | 2025-10-18 | 2026-06-28 |
 | microsoft/msquic | C | [unable to recreate published binaries from published assets ](https://github.com/microsoft/msquic/issues/3395) | 4 | 2023-02-03 | 2026-01-14 |
 | microsoft/msquic | C | [Support for multiple server certificates](https://github.com/microsoft/msquic/issues/3141) | 5 | 2022-10-12 | 2025-01-30 |
@@ -477,7 +477,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Update docs to the KCD README pattern](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/131) | 9 | 2018-03-25 | 2022-08-18 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Flagger under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/5331) | 10 | 2024-01-23 | 2026-10-16 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Containerssh under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4876) | 11 | 2023-09-07 | 2026-12-04 |
-| layer5io/layer5 | JavaScript | [Enhance or replace the "Star the Repo" button](https://github.com/layer5io/layer5/issues/7859) | 12 | 2026-07-10 | 2026-12-08 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Cert Manager Crds under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4865) | 12 | 2023-09-07 | 2026-12-03 |
 | mattermost/mattermost-plugin-gitlab | JavaScript | [Support config variable to disable project access check for incoming webhook event](https://github.com/mattermost/mattermost-plugin-gitlab/issues/463) | 13 | 2024-02-17 | 2024-08-23 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Cloudevents under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4869) | 15 | 2023-09-07 | 2026-11-28 |
@@ -703,8 +702,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/hyperspace | Scala | [Throw proper error messages when the previous version's meta-data can no longer be read.](https://github.com/microsoft/hyperspace/issues/262) | 0 | 2020-11-19 | 2020-11-23 |
 | microsoft/hyperspace | Scala | [[FEATURE REQUEST]: Minor clean ups in IndexLogEntry](https://github.com/microsoft/hyperspace/issues/181) | 0 | 2020-10-05 | 2020-10-10 |
 | microsoft/hyperspace | Scala | [Inconsistent behavior in python's hyperspace.explain after df.explain from scala version of hyperspace.explain](https://github.com/microsoft/hyperspace/issues/37) | 0 | 2020-06-24 | 2020-07-08 |
-| microsoft/SynapseML | Scala | [[BUG] Python string_to_response always fails with Py4JError](https://github.com/microsoft/SynapseML/issues/2931) | 1 | 2026-12-09 | 2026-12-09 |
-| microsoft/SynapseML | Scala | [[BUG] VowpalWabbitPythonBase.setInitialModel is unreachable, returns None, and expects a model instead of bytes](https://github.com/microsoft/SynapseML/issues/2922) | 1 | 2026-12-09 | 2026-12-09 |
 | microsoft/hyperspace | Scala | [[Bug] Hyperspace.explain does not display "Indexes used" if indexes are incrementally refreshed](https://github.com/microsoft/hyperspace/issues/432) | 1 | 2021-04-26 | 2022-02-04 |
 | microsoft/hyperspace | Scala | [Update explain api to not display index data version folder in "Index Selected" output](https://github.com/microsoft/hyperspace/issues/251) | 1 | 2020-11-11 | 2022-01-24 |
 | microsoft/hyperspace | Scala | [Update azure-pipelines.yml to build C#/Scala example apps](https://github.com/microsoft/hyperspace/issues/96) | 1 | 2020-07-23 | 2021-06-30 |
@@ -825,7 +822,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/SandDance | TypeScript | [How to find the radial view chart?](https://github.com/microsoft/SandDance/issues/253) | 1 | 2020-07-11 | 2020-07-13 |
 | microsoft/react-native-dualscreen | TypeScript | [Confirm TwoPaneView gracefully falls back to one pane on non-dual-screen devices](https://github.com/microsoft/react-native-dualscreen/issues/29) | 1 | 2020-05-05 | 2021-03-31 |
 | microsoft/azuredatastudio | TypeScript | [Dacpac wizard hangs indefinitely when given invalid path for Deploy](https://github.com/microsoft/azuredatastudio/issues/6983) | 1 | 2019-08-27 | 2022-12-06 |
-| microsoft/MHA | TypeScript | [Rule: Alert when From and Reply-To are different](https://github.com/microsoft/MHA/issues/21) | 1 | 2017-12-12 | 2018-09-04 |
 | hashicorp/terraform-cdk | TypeScript | [CLI UX: Nicer output for `cdktf synth` if there are no stacks in an app](https://github.com/hashicorp/terraform-cdk/issues/2793) | 1 | 2023-04-12 | 2023-05-28 |
 | hashicorp/terraform-cdk | TypeScript | [Support `local-exec` `quiet` attribute](https://github.com/hashicorp/terraform-cdk/issues/2702) | 1 | 2023-03-09 | 2023-06-01 |
 | hashicorp/terraform-cdk | TypeScript | [Additional-python-google-resources-examples](https://github.com/hashicorp/terraform-cdk/issues/1211) | 1 | 2021-10-25 | 2023-06-02 |
