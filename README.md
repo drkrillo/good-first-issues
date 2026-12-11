@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-10</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-11</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -327,7 +327,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | hashicorp/terraform-provider-vault | Go | [jwt_validation_pubkeys detects a whitespace diff when key hasn't changed](https://github.com/hashicorp/terraform-provider-vault/issues/1055) | 2 | 2021-05-19 | 2023-07-10 |
 | hashicorp/terraform-provider-azurerm | Go | [New Data Source: `azurerm_cdn_endpoint`](https://github.com/hashicorp/terraform-provider-azurerm/issues/8243) | 2 | 2020-08-25 | 2026-04-16 |
 | hashicorp/packer | Go | [Add a "Building Windows Images with AWS Session Manager" guide](https://github.com/hashicorp/packer/issues/9464) | 2 | 2020-06-22 | 2025-10-04 |
-| hashicorp/terraform-provider-azurerm | Go | [Add dividePerInstance to Autoscale Metric Trigger](https://github.com/hashicorp/terraform-provider-azurerm/issues/6327) | 2 | 2020-04-01 | 2021-08-10 |
 | hashicorp/terraform-provider-azurerm | Go | [Changes are planned unnecessarily due to whitespace diffs when using file() function](https://github.com/hashicorp/terraform-provider-azurerm/issues/5500) | 2 | 2020-01-23 | 2024-02-08 |
 | mattermost/mattermost-plugin-github | Go | [Show author of PR/issue in link tooltip](https://github.com/mattermost/mattermost-plugin-github/issues/439) | 2 | 2021-04-22 | 2024-11-26 |
 | mattermost/mattermost-plugin-github | Go | [Support filtering of repositories in RHS](https://github.com/mattermost/mattermost-plugin-github/issues/265) | 2 | 2020-05-13 | 2026-02-17 |
@@ -361,6 +360,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | hashicorp/terraform-provider-azurerm | Go | [Support for azurerm_api_management_api_operation missing Tag parameter](https://github.com/hashicorp/terraform-provider-azurerm/issues/12580) | 3 | 2021-07-13 | 2021-08-27 |
 | hashicorp/packer-plugin-sdk | Go | [Whenever bootstrap files hosted in the http_directory are accessed, it should show in the logs](https://github.com/hashicorp/packer-plugin-sdk/issues/50) | 3 | 2021-04-05 | 2023-06-22 |
 | hashicorp/terraform-provider-azurerm | Go | [Support for Azure Data Factory Linked Service for HTTP](https://github.com/hashicorp/terraform-provider-azurerm/issues/8005) | 3 | 2020-08-04 | 2024-06-12 |
+| hashicorp/terraform-provider-azurerm | Go | [Add dividePerInstance to Autoscale Metric Trigger](https://github.com/hashicorp/terraform-provider-azurerm/issues/6327) | 3 | 2020-04-01 | 2026-12-11 |
 | hashicorp/consul-template | Go | [Support log-level as an environment variable](https://github.com/hashicorp/consul-template/issues/1328) | 3 | 2019-12-18 | 2021-04-27 |
 | mattermost/mattermost-plugin-servicenow | Go | [Only allow user to select channels to add subscriptions to in which they are channel admins](https://github.com/mattermost/mattermost-plugin-servicenow/issues/188) | 3 | 2023-06-14 | 2026-04-08 |
 | mattermost/mattermost-plugin-nps | Go | [JS error when telling Surveybot to disable the survey on old post](https://github.com/mattermost/mattermost-plugin-nps/issues/81) | 3 | 2020-11-29 | 2021-10-02 |
@@ -596,9 +596,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/nanotron | Python | [FEAT: Support 1.58-bit LLMs training](https://github.com/huggingface/nanotron/issues/114) | 1 | 2024-03-21 | 2024-04-03 |
 | huggingface/dataset-viewer | Python | [Use `revision_exists` (hfh)](https://github.com/huggingface/dataset-viewer/issues/2562) | 1 | 2024-03-08 | 2025-07-01 |
 | huggingface/nanotron | Python | [[Feature] Refactor `ParallelContext.world_rank_matrix`](https://github.com/huggingface/nanotron/issues/77) | 1 | 2024-02-19 | 2026-08-25 |
-| huggingface/nanotron | Python | [[Feature Request] Add simple communications benchmarks to the repo](https://github.com/huggingface/nanotron/issues/43) | 1 | 2024-01-25 | 2024-01-25 |
 | microsoft/mssql-django | Python | [JSON-null key lookups use OPENJSON, which requires database compatibility level 130 (fails on down-leveled 2016-2019 databases)](https://github.com/microsoft/mssql-django/issues/592) | 1 | 2026-09-08 | 2026-09-10 |
-| microsoft/mssql-django | Python | [JSONField key isnull=True over-matches JSON null values on SQL Server (also causes wrong iexact=None on Django < 6.1)](https://github.com/microsoft/mssql-django/issues/591) | 1 | 2026-09-08 | 2026-09-08 |
 | microsoft/teams-agent-accelerator-libs-py | Python | [Provide cleaner api for building citations for memories](https://github.com/microsoft/teams-agent-accelerator-libs-py/issues/72) | 1 | 2024-12-19 | 2025-11-17 |
 | microsoft/hummingbird | Python | [Need to update setup.py description](https://github.com/microsoft/hummingbird/issues/766) | 1 | 2024-03-08 | 2026-12-01 |
 | microsoft/restler-fuzzer | Python | ["create_once" causes not 100% coverage for all APIs](https://github.com/microsoft/restler-fuzzer/issues/830) | 1 | 2023-11-03 | 2023-11-04 |
@@ -607,13 +605,14 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/InnerEye-DeepLearning | Python | [Make updates to avoid lightning deprecation warnings](https://github.com/microsoft/InnerEye-DeepLearning/issues/751) | 1 | 2022-06-22 | 2023-05-21 |
 | microsoft/restler-fuzzer | Python | [add headers to examples checker](https://github.com/microsoft/restler-fuzzer/issues/457) | 1 | 2022-02-03 | 2023-10-28 |
 | microsoft/qlib | Python | [Upgrading lightGBM API usage](https://github.com/microsoft/qlib/issues/904) | 1 | 2022-01-31 | 2023-03-19 |
-| microsoft/AzureTRE | Python | [Add test-coverage to test/lint pipeline](https://github.com/microsoft/AzureTRE/issues/194) | 1 | 2021-06-07 | 2025-06-27 |
 | microsoft/praxxis | Python | [add display for deleting parameter](https://github.com/microsoft/praxxis/issues/24) | 1 | 2019-07-31 | 2020-01-04 |
 | microsoft/praxxis | Python | [add custom editor support](https://github.com/microsoft/praxxis/issues/16) | 1 | 2019-07-30 | 2020-01-04 |
 | huggingface/lighteval | Python | [Call for contributions: Translate lighteval's doc into Chinese](https://github.com/huggingface/lighteval/issues/716) | 2 | 2025-05-14 | 2025-05-19 |
 | huggingface/nanotron | Python | [[Feature] Asyncronous Serialization](https://github.com/huggingface/nanotron/issues/87) | 2 | 2024-03-02 | 2025-02-20 |
 | huggingface/dataset-viewer | Python | [Use "Sign-In with HF" instead of token in admin-UI](https://github.com/huggingface/dataset-viewer/issues/2373) | 2 | 2024-02-01 | 2025-07-03 |
 | huggingface/nanotron | Python | [[Feature Request] Support Data Streaming for faster training of large models](https://github.com/huggingface/nanotron/issues/45) | 2 | 2024-01-26 | 2024-03-03 |
+| huggingface/nanotron | Python | [[Feature Request] Add simple communications benchmarks to the repo](https://github.com/huggingface/nanotron/issues/43) | 2 | 2024-01-25 | 2026-12-11 |
+| microsoft/mssql-django | Python | [JSONField key isnull=True over-matches JSON null values on SQL Server (also causes wrong iexact=None on Django < 6.1)](https://github.com/microsoft/mssql-django/issues/591) | 2 | 2026-09-08 | 2026-12-11 |
 | microsoft/mssql-django | Python | [[Django 6.1] JSONField key iexact=None lookup returns wrong results on SQL Server](https://github.com/microsoft/mssql-django/issues/574) | 2 | 2026-08-07 | 2026-08-11 |
 | microsoft/vscode-black-formatter | Python | [black is using cached pyproject.toml instead of the actual one](https://github.com/microsoft/vscode-black-formatter/issues/569) | 2 | 2025-04-18 | 2025-04-28 |
 | microsoft/AutoPodcaster | Python | [Add devcontainer](https://github.com/microsoft/AutoPodcaster/issues/9) | 2 | 2025-01-09 | 2026-09-23 |
@@ -635,6 +634,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/vasim | Python | [Reading in CSVs with glob](https://github.com/microsoft/vasim/issues/18) | 3 | 2024-08-30 | 2026-08-28 |
 | microsoft/hummingbird | Python | [MissingConverter: Unable to find converter <class 'sklearn.preprocessing._encoders.OrdinalEncoder'>](https://github.com/microsoft/hummingbird/issues/671) | 3 | 2023-01-06 | 2023-01-10 |
 | microsoft/esvit | Python | [args used for first table in README](https://github.com/microsoft/esvit/issues/10) | 3 | 2021-09-29 | 2021-10-25 |
+| microsoft/AzureTRE | Python | [Add test-coverage to test/lint pipeline](https://github.com/microsoft/AzureTRE/issues/194) | 3 | 2021-06-07 | 2026-12-10 |
 | microsoft/cvbp | Python | [Update TAG to identify all objects in an image](https://github.com/microsoft/cvbp/issues/2) | 3 | 2019-09-16 | 2019-09-18 |
 | godotengine/godot-blender-exporter | Python | [Blender object with negative scale](https://github.com/godotengine/godot-blender-exporter/issues/24) | 3 | 2018-05-11 | 2020-10-09 |
 | huggingface/lighteval | Python | [[EVAL]: Add more African Benchmarks](https://github.com/huggingface/lighteval/issues/373) | 4 | 2024-10-24 | 2024-11-08 |
