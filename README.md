@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-12</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-13</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -830,7 +830,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | mattermost/mattermost-test-management | TypeScript | [Display Errors and Files name in which they occurr](https://github.com/mattermost/mattermost-test-management/issues/20) | 1 | 2022-11-23 | 2022-11-24 |
 | mattermost/mattermost-plugin-google-calendar | TypeScript | [Improve error handling in `completeCalendar` to avoid panic](https://github.com/mattermost/mattermost-plugin-google-calendar/issues/8) | 1 | 2020-04-23 | 2021-10-02 |
 | freeCodeCamp/chapter | TypeScript | [Updating Different Users section in contribution guide](https://github.com/freeCodeCamp/chapter/issues/1914) | 1 | 2022-11-17 | 2022-11-20 |
-| cncf/techdocs | TypeScript | [[Analytics] Document alternative analytics platforms available to projects, and offer guidelines](https://github.com/cncf/techdocs/issues/283) | 1 | 2024-12-16 | 2026-11-24 |
+| cncf/techdocs | TypeScript | [[Analytics] Document alternative analytics platforms available to projects, and offer guidelines](https://github.com/cncf/techdocs/issues/283) | 1 | 2024-12-16 | 2026-12-12 |
 | decentraland/builder | TypeScript | [Add a search bar to NAMEs list](https://github.com/decentraland/builder/issues/3330) | 1 | 2025-12-26 | 2025-12-27 |
 | decentraland/auth | TypeScript | [Migrate getAnalytics to useAnalytics Hook](https://github.com/decentraland/auth/issues/198) | 1 | 2025-10-02 | 2026-09-16 |
 | decentraland/marketplace | TypeScript | [Capitalize land filter words](https://github.com/decentraland/marketplace/issues/1395) | 1 | 2023-02-07 | 2023-05-23 |
@@ -861,7 +861,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/beachball | TypeScript | [Feature: show a nice summary of the bumped state after `bumpInPlace`](https://github.com/microsoft/beachball/issues/238) | 2 | 2020-01-15 | 2020-01-15 |
 | microsoft/SandDance | TypeScript | [Feature request : import/export configuration from/to json](https://github.com/microsoft/SandDance/issues/115) | 2 | 2019-10-14 | 2023-01-04 |
 | hashicorp/terraform-cdk | TypeScript | [Typo in Tokenizer code?](https://github.com/hashicorp/terraform-cdk/issues/2709) | 2 | 2023-03-09 | 2023-06-02 |
-| cncf/techdocs | TypeScript | [GDPR](https://github.com/cncf/techdocs/issues/134) | 2 | 2022-08-19 | 2026-11-24 |
+| cncf/techdocs | TypeScript | [GDPR](https://github.com/cncf/techdocs/issues/134) | 2 | 2022-08-19 | 2026-12-12 |
 | decentraland/marketplace | TypeScript | [It's hard to detect when the kebab menu of the ListCard is clickable](https://github.com/decentraland/marketplace/issues/1866) | 2 | 2023-06-22 | 2023-07-31 |
 | decentraland/marketplace | TypeScript | [Show full name when hovering over Lands and Wearables](https://github.com/decentraland/marketplace/issues/590) | 2 | 2022-02-07 | 2024-08-23 |
 | huggingface/chat-ui | TypeScript | [Load past conversations using the most recent leaf to determine the visible conversation tree.](https://github.com/huggingface/chat-ui/issues/1208) | 3 | 2024-05-28 | 2024-07-06 |
@@ -869,7 +869,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/azure-pipelines-terraform | TypeScript | [Terraform tool installer does not allow to specify specific download url](https://github.com/microsoft/azure-pipelines-terraform/issues/28) | 3 | 2021-02-04 | 2024-10-15 |
 | hashicorp/terraform-cdk | TypeScript | [Support kubernetes backend](https://github.com/hashicorp/terraform-cdk/issues/1628) | 3 | 2022-03-19 | 2023-06-01 |
 | hashicorp/terraform-cdk | TypeScript | [API docs: Add docs to Terraform backends](https://github.com/hashicorp/terraform-cdk/issues/1268) | 3 | 2021-11-08 | 2023-06-28 |
-| cncf/techdocs | TypeScript | [Create docs localization guide](https://github.com/cncf/techdocs/issues/153) | 3 | 2022-11-03 | 2026-11-20 |
+| cncf/techdocs | TypeScript | [Create docs localization guide](https://github.com/cncf/techdocs/issues/153) | 3 | 2022-11-03 | 2026-12-12 |
 | huggingface/chat-ui | TypeScript | [Add option for users to customize search engines in settings page](https://github.com/huggingface/chat-ui/issues/1756) | 4 | 2025-03-15 | 2026-05-09 |
 | huggingface/chat-ui | TypeScript | [Chrome app icon on macOS](https://github.com/huggingface/chat-ui/issues/1439) | 4 | 2024-08-27 | 2026-05-07 |
 | microsoft/azuredatastudio | TypeScript | [Move Add database reference validation error message](https://github.com/microsoft/azuredatastudio/issues/13731) | 4 | 2020-12-08 | 2022-12-08 |
@@ -878,12 +878,12 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/vscode-containers | TypeScript | [Add "unpause" option to paused containers](https://github.com/microsoft/vscode-containers/issues/128) | 4 | 2019-08-08 | 2025-06-03 |
 | hashicorp/terraform-cdk | TypeScript | [Rename the help file when running `cdk init` to markdown and/or have a .txt extension to the help file](https://github.com/hashicorp/terraform-cdk/issues/1315) | 4 | 2021-11-17 | 2023-06-02 |
 | freeCodeCamp/chapter | TypeScript | [Consolidate email templates](https://github.com/freeCodeCamp/chapter/issues/2071) | 4 | 2022-12-08 | 2023-04-30 |
-| cncf/techdocs | TypeScript | [Record account owners for websites: Google analytics & CSE, Netlify, DNS](https://github.com/cncf/techdocs/issues/110) | 4 | 2022-05-23 | 2026-11-24 |
+| cncf/techdocs | TypeScript | [Record account owners for websites: Google analytics & CSE, Netlify, DNS](https://github.com/cncf/techdocs/issues/110) | 4 | 2022-05-23 | 2026-12-12 |
 | huggingface/chat-ui | TypeScript | [System prompt not taken into account when web browsing.](https://github.com/huggingface/chat-ui/issues/1159) | 5 | 2024-05-22 | 2026-10-22 |
 | microsoft/SandDance | TypeScript | [Ability to choose easing curve](https://github.com/microsoft/SandDance/issues/130) | 5 | 2019-10-29 | 2020-04-20 |
 | microsoft/SandDance | TypeScript | [VsCode Feature request : Add a "reload data" button](https://github.com/microsoft/SandDance/issues/114) | 5 | 2019-10-14 | 2020-05-21 |
 | hashicorp/terraform-cdk | TypeScript | [Provide Common Temporary Directory ](https://github.com/hashicorp/terraform-cdk/issues/824) | 5 | 2021-07-08 | 2023-02-28 |
-| cncf/techdocs | TypeScript | [Complete gRPC.io domain ownership transfer to LF](https://github.com/cncf/techdocs/issues/151) | 5 | 2022-11-01 | 2026-11-18 |
+| cncf/techdocs | TypeScript | [Complete gRPC.io domain ownership transfer to LF](https://github.com/cncf/techdocs/issues/151) | 5 | 2022-11-01 | 2026-12-12 |
 | microsoft/devicescript | TypeScript | [string.toFixed](https://github.com/microsoft/devicescript/issues/273) | 6 | 2023-03-25 | 2023-11-01 |
 | microsoft/SandDance | TypeScript | [Limit zoom level](https://github.com/microsoft/SandDance/issues/268) | 6 | 2020-08-07 | 2020-08-14 |
 | microsoft/webperftoolbar | TypeScript | [aXe violation: "Content should be contained in a landmark region"](https://github.com/microsoft/webperftoolbar/issues/23) | 6 | 2018-06-25 | 2018-10-14 |
