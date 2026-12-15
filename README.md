@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-14</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-15</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -456,7 +456,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/build-server-for-gradle | Java | [Use URIBuilder to add query paramaters.](https://github.com/microsoft/build-server-for-gradle/issues/52) | 1 | 2023-07-21 | 2026-07-28 |
 | microsoft/lst-bench | Java | [Make telemetry capture/writing thread-safe.](https://github.com/microsoft/lst-bench/issues/28) | 1 | 2023-05-16 | 2023-05-17 |
 | microsoft/copilot-for-eclipse | Java | [The Copilot Chat view retains file context even after the file is closed](https://github.com/microsoft/copilot-for-eclipse/issues/277) | 2 | 2026-06-05 | 2026-12-02 |
-| microsoft/typespec | Java | [testing: expectDiagnostics() should provide an option to ignore ordering](https://github.com/microsoft/typespec/issues/5818) | 4 | 2025-01-30 | 2026-11-20 |
+| microsoft/typespec | Java | [testing: expectDiagnostics() should provide an option to ignore ordering](https://github.com/microsoft/typespec/issues/5818) | 4 | 2025-01-30 | 2026-12-14 |
 | microsoft/typespec | Java | [JetBrains IDEs Plugin](https://github.com/microsoft/typespec/issues/3304) | 4 | 2024-05-08 | 2025-04-15 |
 | microsoft/gctoolkit | Java | [Remove if("Finished") when we start collecting this information](https://github.com/microsoft/gctoolkit/issues/152) | 9 | 2021-10-25 | 2026-02-26 |
 | microsoft/copilot-for-eclipse | Java | [Unable to use the Java source file corresponding to the class file as context](https://github.com/microsoft/copilot-for-eclipse/issues/117) | 13 | 2026-04-15 | 2026-06-25 |
@@ -547,7 +547,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/CSS-Exchange | PowerShell | [[Work Item] Check TLS settings against any computer](https://github.com/microsoft/CSS-Exchange/issues/1738) | 1 | 2023-06-12 | 2026-08-07 |
 | microsoft/Requirements | PowerShell | [Replace `Import-Module` and `.` with `using module`](https://github.com/microsoft/Requirements/issues/55) | 1 | 2019-11-27 | 2020-02-10 |
 | microsoft/Requirements | PowerShell | [Configure PSScriptAnalyzerSettings to use consistent indentation](https://github.com/microsoft/Requirements/issues/39) | 1 | 2019-09-21 | 2019-09-25 |
-| microsoft/hve-core | PowerShell | [docs: Update stale documentation - docs/planning/brds/sssc-planner-security-brd.md](https://github.com/microsoft/hve-core/issues/2912) | 2 | 2026-09-14 | 2026-11-07 |
 | microsoft/Requirements | PowerShell | [Integration tests](https://github.com/microsoft/Requirements/issues/22) | 2 | 2019-07-09 | 2019-09-25 |
 | microsoft/unitysetup.powershell | PowerShell | [Installs should set path environment vars so capabilities can be detected.](https://github.com/microsoft/unitysetup.powershell/issues/111) | 2 | 2018-05-21 | 2018-10-08 |
 | microsoft/PowerShellForGitHub | PowerShell | [Exported functions not behaving correctly with -ErrorAction SilentlyContinue](https://github.com/microsoft/PowerShellForGitHub/issues/409) | 3 | 2023-06-26 | 2023-07-24 |
@@ -612,6 +611,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/dataset-viewer | Python | [Use "Sign-In with HF" instead of token in admin-UI](https://github.com/huggingface/dataset-viewer/issues/2373) | 2 | 2024-02-01 | 2025-07-03 |
 | huggingface/nanotron | Python | [[Feature Request] Support Data Streaming for faster training of large models](https://github.com/huggingface/nanotron/issues/45) | 2 | 2024-01-26 | 2024-03-03 |
 | huggingface/nanotron | Python | [[Feature Request] Add simple communications benchmarks to the repo](https://github.com/huggingface/nanotron/issues/43) | 2 | 2024-01-25 | 2026-12-11 |
+| microsoft/apm | Python | [Deploy refusal through a symlinked path component should name the link target](https://github.com/microsoft/apm/issues/5657) | 2 | 2026-11-30 | 2026-12-15 |
+| microsoft/hve-core | Python | [docs: Update stale documentation - docs/planning/brds/sssc-planner-security-brd.md](https://github.com/microsoft/hve-core/issues/2912) | 2 | 2026-09-14 | 2026-11-07 |
 | microsoft/mssql-django | Python | [JSONField key isnull=True over-matches JSON null values on SQL Server (also causes wrong iexact=None on Django < 6.1)](https://github.com/microsoft/mssql-django/issues/591) | 2 | 2026-09-08 | 2026-12-11 |
 | microsoft/mssql-django | Python | [[Django 6.1] JSONField key iexact=None lookup returns wrong results on SQL Server](https://github.com/microsoft/mssql-django/issues/574) | 2 | 2026-08-07 | 2026-08-11 |
 | microsoft/vscode-black-formatter | Python | [black is using cached pyproject.toml instead of the actual one](https://github.com/microsoft/vscode-black-formatter/issues/569) | 2 | 2025-04-18 | 2025-04-28 |
@@ -638,6 +639,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/cvbp | Python | [Update TAG to identify all objects in an image](https://github.com/microsoft/cvbp/issues/2) | 3 | 2019-09-16 | 2019-09-18 |
 | godotengine/godot-blender-exporter | Python | [Blender object with negative scale](https://github.com/godotengine/godot-blender-exporter/issues/24) | 3 | 2018-05-11 | 2020-10-09 |
 | huggingface/lighteval | Python | [[EVAL]: Add more African Benchmarks](https://github.com/huggingface/lighteval/issues/373) | 4 | 2024-10-24 | 2024-11-08 |
+| microsoft/apm | Python | [[DOCS] Document Mode B waiver formatting/merge-queue requirements and post-approval issue edits](https://github.com/microsoft/apm/issues/4719) | 4 | 2026-11-22 | 2026-12-15 |
+| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 4 | 2026-11-02 | 2026-12-15 |
 | microsoft/BitBLAS | Python | [Example of bitblas/ladder with dtypes like int3, int5, int6, int7](https://github.com/microsoft/BitBLAS/issues/244) | 4 | 2024-11-11 | 2024-12-16 |
 | microsoft/data-factory-testing-framework | Python | [Check types of RunParameter to catch errors and give user feedback](https://github.com/microsoft/data-factory-testing-framework/issues/83) | 4 | 2024-03-13 | 2024-04-24 |
 | microsoft/InnerEye-DeepLearning | Python | [New directory is not created while using flag --no-train](https://github.com/microsoft/InnerEye-DeepLearning/issues/844) | 4 | 2023-05-22 | 2023-05-30 |
@@ -879,11 +882,11 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | hashicorp/terraform-cdk | TypeScript | [Rename the help file when running `cdk init` to markdown and/or have a .txt extension to the help file](https://github.com/hashicorp/terraform-cdk/issues/1315) | 4 | 2021-11-17 | 2023-06-02 |
 | freeCodeCamp/chapter | TypeScript | [Consolidate email templates](https://github.com/freeCodeCamp/chapter/issues/2071) | 4 | 2022-12-08 | 2023-04-30 |
 | cncf/techdocs | TypeScript | [Record account owners for websites: Google analytics & CSE, Netlify, DNS](https://github.com/cncf/techdocs/issues/110) | 4 | 2022-05-23 | 2026-12-12 |
-| huggingface/chat-ui | TypeScript | [System prompt not taken into account when web browsing.](https://github.com/huggingface/chat-ui/issues/1159) | 5 | 2024-05-22 | 2026-10-22 |
 | microsoft/SandDance | TypeScript | [Ability to choose easing curve](https://github.com/microsoft/SandDance/issues/130) | 5 | 2019-10-29 | 2020-04-20 |
 | microsoft/SandDance | TypeScript | [VsCode Feature request : Add a "reload data" button](https://github.com/microsoft/SandDance/issues/114) | 5 | 2019-10-14 | 2020-05-21 |
 | hashicorp/terraform-cdk | TypeScript | [Provide Common Temporary Directory ](https://github.com/hashicorp/terraform-cdk/issues/824) | 5 | 2021-07-08 | 2023-02-28 |
 | cncf/techdocs | TypeScript | [Complete gRPC.io domain ownership transfer to LF](https://github.com/cncf/techdocs/issues/151) | 5 | 2022-11-01 | 2026-12-12 |
+| huggingface/chat-ui | TypeScript | [System prompt not taken into account when web browsing.](https://github.com/huggingface/chat-ui/issues/1159) | 6 | 2024-05-22 | 2026-12-14 |
 | microsoft/devicescript | TypeScript | [string.toFixed](https://github.com/microsoft/devicescript/issues/273) | 6 | 2023-03-25 | 2023-11-01 |
 | microsoft/SandDance | TypeScript | [Limit zoom level](https://github.com/microsoft/SandDance/issues/268) | 6 | 2020-08-07 | 2020-08-14 |
 | microsoft/webperftoolbar | TypeScript | [aXe violation: "Content should be contained in a landmark region"](https://github.com/microsoft/webperftoolbar/issues/23) | 6 | 2018-06-25 | 2018-10-14 |
