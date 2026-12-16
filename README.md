@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-15</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-16</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -547,6 +547,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/CSS-Exchange | PowerShell | [[Work Item] Check TLS settings against any computer](https://github.com/microsoft/CSS-Exchange/issues/1738) | 1 | 2023-06-12 | 2026-08-07 |
 | microsoft/Requirements | PowerShell | [Replace `Import-Module` and `.` with `using module`](https://github.com/microsoft/Requirements/issues/55) | 1 | 2019-11-27 | 2020-02-10 |
 | microsoft/Requirements | PowerShell | [Configure PSScriptAnalyzerSettings to use consistent indentation](https://github.com/microsoft/Requirements/issues/39) | 1 | 2019-09-21 | 2019-09-25 |
+| microsoft/hve-core | PowerShell | [docs: Update stale documentation - docs/planning/brds/sssc-planner-security-brd.md](https://github.com/microsoft/hve-core/issues/2912) | 2 | 2026-09-14 | 2026-11-07 |
 | microsoft/Requirements | PowerShell | [Integration tests](https://github.com/microsoft/Requirements/issues/22) | 2 | 2019-07-09 | 2019-09-25 |
 | microsoft/unitysetup.powershell | PowerShell | [Installs should set path environment vars so capabilities can be detected.](https://github.com/microsoft/unitysetup.powershell/issues/111) | 2 | 2018-05-21 | 2018-10-08 |
 | microsoft/PowerShellForGitHub | PowerShell | [Exported functions not behaving correctly with -ErrorAction SilentlyContinue](https://github.com/microsoft/PowerShellForGitHub/issues/409) | 3 | 2023-06-26 | 2023-07-24 |
@@ -611,8 +612,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/dataset-viewer | Python | [Use "Sign-In with HF" instead of token in admin-UI](https://github.com/huggingface/dataset-viewer/issues/2373) | 2 | 2024-02-01 | 2025-07-03 |
 | huggingface/nanotron | Python | [[Feature Request] Support Data Streaming for faster training of large models](https://github.com/huggingface/nanotron/issues/45) | 2 | 2024-01-26 | 2024-03-03 |
 | huggingface/nanotron | Python | [[Feature Request] Add simple communications benchmarks to the repo](https://github.com/huggingface/nanotron/issues/43) | 2 | 2024-01-25 | 2026-12-11 |
-| microsoft/apm | Python | [Deploy refusal through a symlinked path component should name the link target](https://github.com/microsoft/apm/issues/5657) | 2 | 2026-11-30 | 2026-12-15 |
-| microsoft/hve-core | Python | [docs: Update stale documentation - docs/planning/brds/sssc-planner-security-brd.md](https://github.com/microsoft/hve-core/issues/2912) | 2 | 2026-09-14 | 2026-11-07 |
 | microsoft/mssql-django | Python | [JSONField key isnull=True over-matches JSON null values on SQL Server (also causes wrong iexact=None on Django < 6.1)](https://github.com/microsoft/mssql-django/issues/591) | 2 | 2026-09-08 | 2026-12-11 |
 | microsoft/mssql-django | Python | [[Django 6.1] JSONField key iexact=None lookup returns wrong results on SQL Server](https://github.com/microsoft/mssql-django/issues/574) | 2 | 2026-08-07 | 2026-08-11 |
 | microsoft/vscode-black-formatter | Python | [black is using cached pyproject.toml instead of the actual one](https://github.com/microsoft/vscode-black-formatter/issues/569) | 2 | 2025-04-18 | 2025-04-28 |
@@ -640,7 +639,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | godotengine/godot-blender-exporter | Python | [Blender object with negative scale](https://github.com/godotengine/godot-blender-exporter/issues/24) | 3 | 2018-05-11 | 2020-10-09 |
 | huggingface/lighteval | Python | [[EVAL]: Add more African Benchmarks](https://github.com/huggingface/lighteval/issues/373) | 4 | 2024-10-24 | 2024-11-08 |
 | microsoft/apm | Python | [[DOCS] Document Mode B waiver formatting/merge-queue requirements and post-approval issue edits](https://github.com/microsoft/apm/issues/4719) | 4 | 2026-11-22 | 2026-12-15 |
-| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 4 | 2026-11-02 | 2026-12-15 |
 | microsoft/BitBLAS | Python | [Example of bitblas/ladder with dtypes like int3, int5, int6, int7](https://github.com/microsoft/BitBLAS/issues/244) | 4 | 2024-11-11 | 2024-12-16 |
 | microsoft/data-factory-testing-framework | Python | [Check types of RunParameter to catch errors and give user feedback](https://github.com/microsoft/data-factory-testing-framework/issues/83) | 4 | 2024-03-13 | 2024-04-24 |
 | microsoft/InnerEye-DeepLearning | Python | [New directory is not created while using flag --no-train](https://github.com/microsoft/InnerEye-DeepLearning/issues/844) | 4 | 2023-05-22 | 2023-05-30 |
@@ -653,6 +651,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/pvscbot | Python | [When an issue is closed, remove "info needed"](https://github.com/microsoft/pvscbot/issues/44) | 4 | 2020-01-23 | 2020-01-27 |
 | huggingface/nanotron | Python | [[Unit Test] Add unit tests for DistributedTrainer](https://github.com/huggingface/nanotron/issues/90) | 5 | 2024-03-02 | 2024-03-03 |
 | huggingface/nanotron | Python | [[Feature] Use CUDA event for measuring elasped time](https://github.com/huggingface/nanotron/issues/88) | 5 | 2024-03-02 | 2026-11-17 |
+| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 5 | 2026-11-02 | 2026-12-15 |
 | microsoft/markitdown | Python | [Autonomous Agents, Unite!](https://github.com/microsoft/markitdown/issues/2386) | 5 | 2026-09-04 | 2026-12-07 |
 | huggingface/lighteval | Python | [[FT] showing count in Markdown summary table](https://github.com/huggingface/lighteval/issues/804) | 6 | 2025-06-09 | 2026-11-05 |
 | huggingface/lighteval | Python | [[BUG] custom model docs don't run: missing imports](https://github.com/huggingface/lighteval/issues/760) | 6 | 2025-05-21 | 2026-10-14 |
