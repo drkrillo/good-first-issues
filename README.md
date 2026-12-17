@@ -509,8 +509,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/QuantumKatas | Jupyter Notebook | [Improve error messaging for the katas that allow it](https://github.com/microsoft/QuantumKatas/issues/176) | 7 | 2019-10-01 | 2020-10-05 |
 | cncf/landscape-graph | Jupyter Notebook | [Create documentation site (GitHub Pages or Netlify) using Docusaurus](https://github.com/cncf/landscape-graph/issues/97) | 7 | 2022-08-20 | 2025-01-23 |
 | microsoft/lida | Jupyter Notebook | [Evaluation of HF Models with LIDA](https://github.com/microsoft/lida/issues/41) | 9 | 2023-09-18 | 2024-03-19 |
-| huggingface/huggingface-gemma-recipes | Jupyter Notebook | [📣 Call for contributions!](https://github.com/huggingface/huggingface-gemma-recipes/issues/4) | 11 | 2025-06-30 | 2025-10-20 |
 | microsoft/Quantum | Jupyter Notebook | [Some READMEs are outdated (new samples missing)](https://github.com/microsoft/Quantum/issues/432) | 11 | 2020-09-24 | 2021-09-28 |
+| huggingface/huggingface-gemma-recipes | Jupyter Notebook | [📣 Call for contributions!](https://github.com/huggingface/huggingface-gemma-recipes/issues/4) | 12 | 2025-06-30 | 2026-12-17 |
 | microsoft/FLAML | Jupyter Notebook | [Flaml/LightGBM - Shouldn't I found better/faster or equal results from FLAML than direct LightGBM?](https://github.com/microsoft/FLAML/issues/785) | 12 | 2022-10-31 | 2023-01-16 |
 | huggingface/huggingface-llama-recipes | Jupyter Notebook | [Call for contributions](https://github.com/huggingface/huggingface-llama-recipes/issues/43) | 20 | 2024-09-30 | 2025-01-30 |
 | microsoft/surface-duo-sdk-samples-kotlin | Kotlin | [[Picture-in-Picture] Create new sample that highlights this feature](https://github.com/microsoft/surface-duo-sdk-samples-kotlin/issues/55) | 2 | 2021-10-12 | 2023-01-13 |
@@ -673,7 +673,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/autogen | Python | [Get current message thread from a group chat team.](https://github.com/microsoft/autogen/issues/6085) | 32 | 2025-03-24 | 2026-09-01 |
 | microsoft/TRELLIS | Python | [How to generate 3D assets with more number of faces?](https://github.com/microsoft/TRELLIS/issues/58) | 34 | 2024-12-12 | 2025-01-25 |
 | microsoft/TRELLIS | Python | [Setting Up Trellis on Windows](https://github.com/microsoft/TRELLIS/issues/3) | 53 | 2024-12-06 | 2025-11-02 |
-| huggingface/peft | Python | [Comparison of Different Fine-Tuning Techniques for Conversational AI](https://github.com/huggingface/peft/issues/2310) | 182 | 2025-01-07 | 2026-12-07 |
+| huggingface/peft | Python | [Comparison of Different Fine-Tuning Techniques for Conversational AI](https://github.com/huggingface/peft/issues/2310) | 183 | 2025-01-07 | 2026-12-17 |
 | microsoft/QuantumLibraries | Q# | [Constant-depth FANOUT circuit](https://github.com/microsoft/QuantumLibraries/issues/334) | 0 | 2020-09-30 | 2020-10-02 |
 | microsoft/QuantumLibraries | Q# | [Function to return indexes of one-bits in an integer](https://github.com/microsoft/QuantumLibraries/issues/266) | 0 | 2020-06-13 | 2020-09-30 |
 | microsoft/QuantumLibraries | Q# | [Fix `# See Also` links in API documentation comments](https://github.com/microsoft/QuantumLibraries/issues/338) | 1 | 2020-10-02 | 2020-10-02 |
@@ -830,7 +830,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | mattermost/mattermost-test-management | TypeScript | [Display Errors and Files name in which they occurr](https://github.com/mattermost/mattermost-test-management/issues/20) | 1 | 2022-11-23 | 2022-11-24 |
 | mattermost/mattermost-plugin-google-calendar | TypeScript | [Improve error handling in `completeCalendar` to avoid panic](https://github.com/mattermost/mattermost-plugin-google-calendar/issues/8) | 1 | 2020-04-23 | 2021-10-02 |
 | freeCodeCamp/chapter | TypeScript | [Updating Different Users section in contribution guide](https://github.com/freeCodeCamp/chapter/issues/1914) | 1 | 2022-11-17 | 2022-11-20 |
-| cncf/techdocs | TypeScript | [[Analytics] Document alternative analytics platforms available to projects, and offer guidelines](https://github.com/cncf/techdocs/issues/283) | 1 | 2024-12-16 | 2026-12-16 |
+| cncf/techdocs | TypeScript | [CNCF sites that potentially should be removed from Netlify](https://github.com/cncf/techdocs/issues/169) | 1 | 2023-02-10 | 2026-12-17 |
 | decentraland/builder | TypeScript | [Add a search bar to NAMEs list](https://github.com/decentraland/builder/issues/3330) | 1 | 2025-12-26 | 2025-12-27 |
 | decentraland/auth | TypeScript | [Migrate getAnalytics to useAnalytics Hook](https://github.com/decentraland/auth/issues/198) | 1 | 2025-10-02 | 2026-09-16 |
 | decentraland/marketplace | TypeScript | [Capitalize land filter words](https://github.com/decentraland/marketplace/issues/1395) | 1 | 2023-02-07 | 2023-05-23 |
