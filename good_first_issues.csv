@@ -267,7 +267,6 @@ mattermost/mattermost-plugin-github,Go,Show author of PR/issue in link tooltip,h
 mattermost/mattermost-plugin-github,Go,Support filtering of repositories in RHS,https://github.com/mattermost/mattermost-plugin-github/issues/265,2,Help Wanted; Up For Grabs; Hacktoberfest; Tech/ReactJS; Difficulty/1:Easy; Type/Enhancement,2020-05-13,2026-02-17
 mattermost/mattermost-plugin-mscalendar,Go,Improve Daily Summary weekday setup,https://github.com/mattermost/mattermost-plugin-mscalendar/issues/56,2,Difficulty/1:Easy; Hacktoberfest; Help Wanted; Tech/Go; Up For Grabs; Type/Enhancement,2020-03-16,2021-10-02
 microsoft/TypeScript,Go,Incorrect error message when ASI errors involve a nonstandard newline,https://github.com/microsoft/TypeScript/issues/65433,3,Bug; Help Wanted,2026-11-10,2026-11-17
-microsoft/retina,Go,Pod level metrics for drop may miss localCtx labels,https://github.com/microsoft/retina/issues/80,3,type/bug; help wanted; lang/go; area/metrics; area/plugins; priority/2; scope/S; control-plane/standard,2024-03-20,2026-09-15
 hashicorp/terraform-provider-aws,Go,r/aws_guardduty_publishing_destination: Add `expected_bucket_owner`,https://github.com/hashicorp/terraform-provider-aws/issues/51031,3,enhancement; service/guardduty,2026-11-16,2026-11-29
 hashicorp/terraform-provider-aws,Go,data/aws_bedrock_foundation_model: modelLifecycle attribute not exposed,https://github.com/hashicorp/terraform-provider-aws/issues/47779,3,enhancement; service/bedrock,2026-05-06,2026-05-31
 hashicorp/terraform-provider-aws,Go,aws_fms_policy resource_tag_logical_operator not correctly displaying diff during a plan,https://github.com/hashicorp/terraform-provider-aws/issues/47771,3,bug; service/fms,2026-05-05,2026-10-15
@@ -301,6 +300,7 @@ mattermost/mattermost-plugin-servicenow,Go,Only allow user to select channels to
 mattermost/mattermost-plugin-nps,Go,JS error when telling Surveybot to disable the survey on old post,https://github.com/mattermost/mattermost-plugin-nps/issues/81,3,Type/Bug; Difficulty/1:Easy; Hacktoberfest; Help Wanted; Tech/ReactJS; Up For Grabs,2020-11-29,2021-10-02
 mattermost/mattermost-plugin-zoom,Go,"Synch Status: When on a Zoom call, show as “Busy”",https://github.com/mattermost/mattermost-plugin-zoom/issues/170,3,Help Wanted; Up For Grabs; Tech/Go; Hacktoberfest; Difficulty/3:Hard; Type/Enhancement,2020-10-02,2022-06-13
 mattermost/mattermost-plugin-github,Go,Register autolinks for GitHub URLs,https://github.com/mattermost/mattermost-plugin-github/issues/269,3,Help Wanted; Up For Grabs; Hacktoberfest; Tech/Go; Difficulty/2:Medium,2020-05-13,2021-10-02
+microsoft/retina,Go,Pod level metrics for drop may miss localCtx labels,https://github.com/microsoft/retina/issues/80,4,type/bug; help wanted; lang/go; area/metrics; area/plugins; priority/2; scope/S; control-plane/standard,2024-03-20,2026-12-16
 hashicorp/terraform-provider-aws,Go,`aws_backup_selection`: Clarify interaction between `resources` and `selection_tag` when `resources` includes a wildcard,https://github.com/hashicorp/terraform-provider-aws/issues/49829,4,documentation; service/backup,2026-09-03,2026-11-29
 hashicorp/terraform-provider-aws,Go,"aws_s3tables_table_replication: Create fails with ""A version token is not specified""",https://github.com/hashicorp/terraform-provider-aws/issues/46675,4,bug; service/s3tables,2026-02-26,2026-10-15
 hashicorp/terraform-provider-aws,Go,aws_efs_replication_configuration is missing role-arn for cross-account-replication,https://github.com/hashicorp/terraform-provider-aws/issues/42814,4,enhancement; service/efs,2025-05-30,2026-11-16
@@ -359,7 +359,7 @@ hashicorp/terraform-provider-aws,Go,Timeout for every account destroy with `clos
 hashicorp/terraform-provider-azurerm,Go,"azurerm_kusto_script failing to create, then saying it already exists on rerun",https://github.com/hashicorp/terraform-provider-azurerm/issues/15649,13,bug; service/kusto,2022-03-01,2025-07-17
 hashicorp/terraform-provider-helm,Go,the provider continues to reveal sensitive variables during destroy or update in-place,https://github.com/hashicorp/terraform-provider-helm/issues/1287,14,bug; help wanted; upstream-terraform,2023-11-09,2025-12-02
 hashicorp/terraform-provider-aws,Go,[Enhancement]: Support updateToLatestImageVersion in aws_batch_compute_environment.compute_resources,https://github.com/hashicorp/terraform-provider-aws/issues/39978,15,enhancement; service/batch,2024-10-31,2025-01-09
-kubernetes/minikube,Go,Minikube tunnel is not working on Windows (endessly trying to add a route),https://github.com/kubernetes/minikube/issues/11645,17,kind/bug; help wanted; priority/important-longterm; lifecycle/rotten; area/tunnel,2021-06-13,2026-11-29
+kubernetes/minikube,Go,Minikube tunnel is not working on Windows (endessly trying to add a route),https://github.com/kubernetes/minikube/issues/11645,17,kind/bug; help wanted; priority/important-longterm; lifecycle/rotten; area/tunnel,2021-06-13,2026-12-16
 microsoft/bedrock,HCL,Dashboard should capture ring name from bedrock.yaml,https://github.com/microsoft/bedrock/issues/1396,0,enhancement; effort - M; low - pri; blocked,2020-04-28,2020-05-06
 microsoft/bedrock,HCL,Bedrock repo needs Markdown linting to check for broken links,https://github.com/microsoft/bedrock/issues/1351,0,enhancement,2020-04-15,2020-04-15
 microsoft/bedrock,HCL,Investigate non-SSH methods on connecting with Flux,https://github.com/microsoft/bedrock/issues/963,0,enhancement; effort - S; spike,2020-02-07,2020-03-11
@@ -398,9 +398,9 @@ microsoft/copilot-for-eclipse,Java,Unable to use the Java source file correspond
 hashicorp/vault-action,JavaScript,[BUG] JWT method adds kubernetesTokenPath when using Kubernetes-hosted runner,https://github.com/hashicorp/vault-action/issues/244,1,bug,2021-08-20,2021-10-08
 huggingface/transformers.js,JavaScript,Is 'aggregation_strategy' parameter available for token classification pipeline?,https://github.com/huggingface/transformers.js/issues/633,2,help wanted; question,2024-03-07,2024-06-09
 huggingface/transformers.js,JavaScript,[Feature request] Return offset mapping using tokenizer,https://github.com/huggingface/transformers.js/issues/425,2,enhancement,2023-11-30,2024-01-12
-microsoft/react-native-windows-samples,JavaScript,Codegen Does Not Generate Files for .tsx File Type,https://github.com/microsoft/react-native-windows-samples/issues/976,2,bug; documentation; good first issue: easy,2024-09-23,2025-03-28
 microsoft/react-native-windows-samples,JavaScript,Document node 18 dependecies,https://github.com/microsoft/react-native-windows-samples/issues/861,2,documentation; enhancement; good first issue: easy,2023-07-14,2026-06-18
 EddieHubCommunity/RepoRater,JavaScript,[BUG] Update the preview in the readme,https://github.com/EddieHubCommunity/RepoRater/issues/152,2,🏁 status: ready for dev; 🛠 goal: fix,2024-08-02,2024-09-03
+microsoft/react-native-windows-samples,JavaScript,Codegen Does Not Generate Files for .tsx File Type,https://github.com/microsoft/react-native-windows-samples/issues/976,3,bug; documentation; good first issue: easy,2024-09-23,2026-12-16
 microsoft/react-native-windows-samples,JavaScript,Glyph documentation should describe packaging font file/fontUri requirement,https://github.com/microsoft/react-native-windows-samples/issues/286,3,documentation; enhancement,2020-10-01,2021-09-16
 hashicorp/vault-action,JavaScript,Support retreiving specific version of a secret from the K/V engine,https://github.com/hashicorp/vault-action/issues/13,3,enhancement,2020-02-04,2025-07-31
 freeCodeCamp/100DaysOfCode-twitter-bot,JavaScript,Contributing needs work,https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/112,4,help wanted; documentation,2017-12-02,2018-03-24
@@ -569,7 +569,6 @@ microsoft/PyRIT,Python,"Parent: LLM Vulnerability Scanner Feature Parity with Ga
 microsoft/vasim,Python,Reading in CSVs with glob,https://github.com/microsoft/vasim/issues/18,3,bug; refactor,2024-08-30,2026-08-28
 microsoft/hummingbird,Python,MissingConverter: Unable to find converter <class 'sklearn.preprocessing._encoders.OrdinalEncoder'>,https://github.com/microsoft/hummingbird/issues/671,3,enhancement; help wanted,2023-01-06,2023-01-10
 microsoft/esvit,Python,args used for first table in README,https://github.com/microsoft/esvit/issues/10,3,documentation,2021-09-29,2021-10-25
-microsoft/AzureTRE,Python,Add test-coverage to test/lint pipeline,https://github.com/microsoft/AzureTRE/issues/194,3,story; Copilot Agent Candidate,2021-06-07,2026-12-10
 microsoft/cvbp,Python,Update TAG to identify all objects in an image,https://github.com/microsoft/cvbp/issues/2,3,enhancement; help wanted,2019-09-16,2019-09-18
 godotengine/godot-blender-exporter,Python,Blender object with negative scale,https://github.com/godotengine/godot-blender-exporter/issues/24,3,,2018-05-11,2020-10-09
 huggingface/lighteval,Python,[EVAL]: Add more African Benchmarks,https://github.com/huggingface/lighteval/issues/373,4,help wanted; new-task,2024-10-24,2024-11-08
@@ -583,6 +582,7 @@ microsoft/lisa,Python,Merge partition information from Blkid and lsblk,https://g
 microsoft/Graphormer,Python,train from scratch on molecule datasets,https://github.com/microsoft/Graphormer/issues/39,4,,2021-11-30,2021-12-24
 microsoft/azure-quantum-python,Python,Cirq Job __repr__ method,https://github.com/microsoft/azure-quantum-python/issues/158,4,enhancement; help wanted,2021-10-13,2021-10-27
 microsoft/lisa,Python,Reduce code complexity in flake file,https://github.com/microsoft/lisa/issues/1423,4,,2021-07-17,2026-10-26
+microsoft/AzureTRE,Python,Add test-coverage to test/lint pipeline,https://github.com/microsoft/AzureTRE/issues/194,4,story; Copilot Agent Candidate,2021-06-07,2026-12-16
 microsoft/pvscbot,Python,"When an issue is closed, remove ""info needed""",https://github.com/microsoft/pvscbot/issues/44,4,enhancement,2020-01-23,2020-01-27
 huggingface/nanotron,Python,[Unit Test] Add unit tests for DistributedTrainer,https://github.com/huggingface/nanotron/issues/90,5,help wanted; High Priority,2024-03-02,2024-03-03
 huggingface/nanotron,Python,[Feature] Use CUDA event for measuring elasped time,https://github.com/huggingface/nanotron/issues/88,5,enhancement; help wanted,2024-03-02,2026-11-17
@@ -629,7 +629,6 @@ microsoft/com-rs,Rust,Add Windows COM Examples,https://github.com/microsoft/com-
 microsoft/windows-drivers-rs,Rust,HID hidport.h headers missing for UMDF build,https://github.com/microsoft/windows-drivers-rs/issues/355,3,,2025-05-14,2025-05-14
 microsoft/windows-drivers-rs,Rust,Add `WDF_STRUCTURE_SIZE` macro equivalent,https://github.com/microsoft/windows-drivers-rs/issues/242,3,enhancement,2024-11-07,2024-12-11
 microsoft/aici,Rust,JSON output doesn't conform to pattern,https://github.com/microsoft/aici/issues/74,3,bug,2024-03-14,2024-03-25
-microsoft/qdk,Rust,[Samples] Investigate redundant Check,https://github.com/microsoft/qdk/issues/1933,4,enhancement; low-priority,2024-09-25,2026-09-15
 microsoft/demikernel,Rust,[inetstack] Rely on `SocketAddr` `enum` Rather Than `SocketAddrV4` `struct`,https://github.com/microsoft/demikernel/issues/204,4,bug; confirmed,2022-03-29,2024-03-27
 godotengine/discourse-theme,SCSS,Change default `green` to our own green for the Solved questions,https://github.com/godotengine/discourse-theme/issues/14,0,enhancement,2024-03-25,2024-04-10
 godotengine/discourse-theme,SCSS,Make tag and tag count more distinct,https://github.com/godotengine/discourse-theme/issues/11,0,enhancement,2023-12-10,2023-12-10
@@ -742,7 +741,6 @@ microsoft/Game-Control-Puzzle-Event-Administration-Tools,TypeScript,Per team and
 microsoft/compose-language-service,TypeScript,Incomplete compose autocomplete,https://github.com/microsoft/compose-language-service/issues/148,1,,2024-08-23,2025-03-21
 microsoft/azure-pipelines-terraform,TypeScript,Implement signature verification of Terraform binaries instead of blindly trusting CDN,https://github.com/microsoft/azure-pipelines-terraform/issues/233,1,enhancement,2024-08-13,2024-08-21
 microsoft/Game-Control-Puzzle-Event-Administration-Tools,TypeScript,Setting an HTML content item with no text in it crashes the page,https://github.com/microsoft/Game-Control-Puzzle-Event-Administration-Tools/issues/36,1,bug,2024-05-16,2025-03-01
-microsoft/SandDance,TypeScript,Restore sand dance session from exported html,https://github.com/microsoft/SandDance/issues/694,1,enhancement; help wanted,2024-02-21,2025-12-13
 microsoft/devicescript,TypeScript,Unfinished javascript spec,https://github.com/microsoft/devicescript/issues/683,1,bug,2024-02-06,2024-03-02
 microsoft/use-disposable,TypeScript,A new freely usable implementation of use-disposable,https://github.com/microsoft/use-disposable/issues/26,1,enhancement; help wanted,2023-12-29,2024-01-02
 microsoft/vscode-powerquery-sdk,TypeScript,Power Query SDK for Visual Studio Code Offline Install,https://github.com/microsoft/vscode-powerquery-sdk/issues/287,1,help wanted,2023-09-22,2024-01-26
@@ -767,7 +765,7 @@ mattermost/mattermost-plugin-google-calendar,TypeScript,`/gcal viewcal` and dail
 mattermost/mattermost-test-management,TypeScript,Display Errors and Files name in which they occurr,https://github.com/mattermost/mattermost-test-management/issues/20,1,enhancement; help wanted,2022-11-23,2022-11-24
 mattermost/mattermost-plugin-google-calendar,TypeScript,Improve error handling in `completeCalendar` to avoid panic,https://github.com/mattermost/mattermost-plugin-google-calendar/issues/8,1,Help Wanted; Type/Bug; Difficulty/1:Easy; Hacktoberfest; Tech/Go; Up For Grabs,2020-04-23,2021-10-02
 freeCodeCamp/chapter,TypeScript,Updating Different Users section in contribution guide,https://github.com/freeCodeCamp/chapter/issues/1914,1,Documentation,2022-11-17,2022-11-20
-cncf/techdocs,TypeScript,"[Analytics] Document alternative analytics platforms available to projects, and offer guidelines",https://github.com/cncf/techdocs/issues/283,1,documentation; help wanted; stage/010-actionable; stage/stalled,2024-12-16,2026-12-12
+cncf/techdocs,TypeScript,"[Analytics] Document alternative analytics platforms available to projects, and offer guidelines",https://github.com/cncf/techdocs/issues/283,1,documentation; help wanted; stage/010-actionable; stage/stalled,2024-12-16,2026-12-16
 decentraland/builder,TypeScript,Add a search bar to NAMEs list,https://github.com/decentraland/builder/issues/3330,1,enhancement; dapps,2025-12-26,2025-12-27
 decentraland/auth,TypeScript,Migrate getAnalytics to useAnalytics Hook,https://github.com/decentraland/auth/issues/198,1,enhancement,2025-10-02,2026-09-16
 decentraland/marketplace,TypeScript,Capitalize land filter words,https://github.com/decentraland/marketplace/issues/1395,1,enhancement,2023-02-07,2023-05-23
@@ -784,8 +782,8 @@ microsoft/scope,TypeScript,Improve UX when listing all runs,https://github.com/m
 microsoft/scope,TypeScript,consider a different UX for the Run details UI,https://github.com/microsoft/scope/issues/765,2,difficulty: easy; area: portal; topic: ux,2026-07-29,2026-11-04
 microsoft/scope,TypeScript,The workspace snapshot archive should include the dot files and dot folders,https://github.com/microsoft/scope/issues/606,2,,2026-07-29,2026-10-20
 microsoft/vscode-containers,TypeScript,Add “Compose Pull / Update All Images” command for Docker Compose projects,https://github.com/microsoft/vscode-containers/issues/414,2,,2026-03-11,2026-08-24
-microsoft/Agent365-nodejs,TypeScript,"Convert ""test-agents"" into E2E tests",https://github.com/microsoft/Agent365-nodejs/issues/15,2,,2025-10-29,2026-11-10
 microsoft/vscode-python-debugger,TypeScript,Add a `debugpy.sh` for the no-config debugging,https://github.com/microsoft/vscode-python-debugger/issues/651,2,bug,2025-03-05,2026-11-17
+microsoft/SandDance,TypeScript,Restore sand dance session from exported html,https://github.com/microsoft/SandDance/issues/694,2,enhancement; help wanted,2024-02-21,2026-12-16
 microsoft/devicescript,TypeScript,decodeURIComponent,https://github.com/microsoft/devicescript/issues/600,2,enhancement; core js,2023-08-05,2024-02-26
 microsoft/vscode-containers,TypeScript,Allow compose pause/unpause containers,https://github.com/microsoft/vscode-containers/issues/110,2,,2023-07-28,2026-12-05
 microsoft/quantum-viz.js,TypeScript,Invisible gate for idles/no-ops,https://github.com/microsoft/quantum-viz.js/issues/66,2,enhancement,2022-06-02,2022-06-10
@@ -798,11 +796,12 @@ microsoft/vscode-containers,TypeScript,[Intermittent]Fail to terminate and resta
 microsoft/beachball,TypeScript,Feature: show a nice summary of the bumped state after `bumpInPlace`,https://github.com/microsoft/beachball/issues/238,2,,2020-01-15,2020-01-15
 microsoft/SandDance,TypeScript,Feature request : import/export configuration from/to json,https://github.com/microsoft/SandDance/issues/115,2,enhancement; help wanted,2019-10-14,2023-01-04
 hashicorp/terraform-cdk,TypeScript,Typo in Tokenizer code?,https://github.com/hashicorp/terraform-cdk/issues/2709,2,bug; help wanted; cdktf; priority/backlog; size/small; feature/tokens,2023-03-09,2023-06-02
-cncf/techdocs,TypeScript,GDPR,https://github.com/cncf/techdocs/issues/134,2,help wanted; stage/010-actionable; stage/stalled,2022-08-19,2026-12-12
+cncf/techdocs,TypeScript,GDPR,https://github.com/cncf/techdocs/issues/134,2,help wanted; stage/010-actionable; stage/stalled,2022-08-19,2026-12-16
 decentraland/marketplace,TypeScript,It's hard to detect when the kebab menu of the ListCard is clickable,https://github.com/decentraland/marketplace/issues/1866,2,enhancement; ui,2023-06-22,2023-07-31
 decentraland/marketplace,TypeScript,Show full name when hovering over Lands and Wearables,https://github.com/decentraland/marketplace/issues/590,2,enhancement,2022-02-07,2024-08-23
 huggingface/chat-ui,TypeScript,Load past conversations using the most recent leaf to determine the visible conversation tree.,https://github.com/huggingface/chat-ui/issues/1208,3,enhancement; front,2024-05-28,2024-07-06
 microsoft/vscode-containers,TypeScript,Add presentation options to Docker extension's compose commands,https://github.com/microsoft/vscode-containers/issues/350,3,,2026-01-22,2026-08-12
+microsoft/Agent365-nodejs,TypeScript,"Convert ""test-agents"" into E2E tests",https://github.com/microsoft/Agent365-nodejs/issues/15,3,,2025-10-29,2026-12-16
 microsoft/azure-pipelines-terraform,TypeScript,Terraform tool installer does not allow to specify specific download url,https://github.com/microsoft/azure-pipelines-terraform/issues/28,3,enhancement,2021-02-04,2024-10-15
 hashicorp/terraform-cdk,TypeScript,Support kubernetes backend,https://github.com/hashicorp/terraform-cdk/issues/1628,3,enhancement; help wanted; cdktf; priority/backlog; core-parity; size/small,2022-03-19,2023-06-01
 hashicorp/terraform-cdk,TypeScript,API docs: Add docs to Terraform backends,https://github.com/hashicorp/terraform-cdk/issues/1268,3,documentation; cdktf; priority/important-longterm; size/medium,2021-11-08,2023-06-28
@@ -815,11 +814,11 @@ microsoft/SandDance,TypeScript,Pass Vega specification to Vega Editor for previe
 microsoft/vscode-containers,TypeScript,"Add ""unpause"" option to paused containers",https://github.com/microsoft/vscode-containers/issues/128,4,,2019-08-08,2025-06-03
 hashicorp/terraform-cdk,TypeScript,Rename the help file when running `cdk init` to markdown and/or have a .txt extension to the help file,https://github.com/hashicorp/terraform-cdk/issues/1315,4,enhancement; cdktf-cli; priority/important-longterm; size/small; feature/init,2021-11-17,2023-06-02
 freeCodeCamp/chapter,TypeScript,Consolidate email templates,https://github.com/freeCodeCamp/chapter/issues/2071,4,Help Wanted; API; Email,2022-12-08,2023-04-30
-cncf/techdocs,TypeScript,"Record account owners for websites: Google analytics & CSE, Netlify, DNS",https://github.com/cncf/techdocs/issues/110,4,help wanted; p1-high; e0-minutes; stage/010-actionable; stage/stalled,2022-05-23,2026-12-12
+cncf/techdocs,TypeScript,"Record account owners for websites: Google analytics & CSE, Netlify, DNS",https://github.com/cncf/techdocs/issues/110,4,help wanted; p1-high; e0-minutes; stage/010-actionable; stage/stalled,2022-05-23,2026-12-16
 microsoft/SandDance,TypeScript,Ability to choose easing curve,https://github.com/microsoft/SandDance/issues/130,5,,2019-10-29,2020-04-20
 microsoft/SandDance,TypeScript,"VsCode Feature request : Add a ""reload data"" button",https://github.com/microsoft/SandDance/issues/114,5,enhancement; help wanted,2019-10-14,2020-05-21
 hashicorp/terraform-cdk,TypeScript,Provide Common Temporary Directory ,https://github.com/hashicorp/terraform-cdk/issues/824,5,enhancement; cdktf; priority/important-longterm; ux/configuration; size/small,2021-07-08,2023-02-28
-cncf/techdocs,TypeScript,Complete gRPC.io domain ownership transfer to LF,https://github.com/cncf/techdocs/issues/151,5,help wanted; p1-high; stage/010-actionable; stage/stalled,2022-11-01,2026-12-12
+cncf/techdocs,TypeScript,Complete gRPC.io domain ownership transfer to LF,https://github.com/cncf/techdocs/issues/151,5,help wanted; p1-high; stage/010-actionable; stage/stalled,2022-11-01,2026-12-16
 huggingface/chat-ui,TypeScript,System prompt not taken into account when web browsing.,https://github.com/huggingface/chat-ui/issues/1159,6,enhancement; back; websearch,2024-05-22,2026-12-14
 microsoft/devicescript,TypeScript,string.toFixed,https://github.com/microsoft/devicescript/issues/273,6,enhancement; client api; core js,2023-03-25,2023-11-01
 microsoft/SandDance,TypeScript,Limit zoom level,https://github.com/microsoft/SandDance/issues/268,6,enhancement; help wanted,2020-08-07,2020-08-14
