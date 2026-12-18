@@ -285,7 +285,7 @@ hashicorp/terraform-provider-aws,Go,[Enhancement]: Request warning for possible 
 hashicorp/terraform-provider-aws,Go,[Enhancement]: aws_sagemaker_domain add Hidden Image Versions options to the studio_web_portal_settings,https://github.com/hashicorp/terraform-provider-aws/issues/39876,3,enhancement; service/sagemaker,2024-10-24,2025-02-27
 hashicorp/terraform-provider-vault,Go,Update vault_kubernetes_auth_backend_role Resource to support allowed_kubernetes_namespace_selector Field,https://github.com/hashicorp/terraform-provider-vault/issues/1882,3,feature-parity,2023-06-02,2024-10-29
 hashicorp/terraform-provider-azurerm,Go,Support for azurerm_relay_namespace/azurerm_relay_hybrid_connection data sources,https://github.com/hashicorp/terraform-provider-azurerm/issues/21144,3,new-data-source; service/relay,2023-03-27,2026-11-29
-hashicorp/terraform-provider-azurerm,Go,azurerm_firewall_policy Example Usage Improvement,https://github.com/hashicorp/terraform-provider-azurerm/issues/15585,3,documentation; service/firewall,2022-02-24,2026-12-02
+hashicorp/terraform-provider-azurerm,Go,azurerm_firewall_policy Example Usage Improvement,https://github.com/hashicorp/terraform-provider-azurerm/issues/15585,3,documentation; service/firewall,2022-02-24,2026-12-18
 hashicorp/terraform-provider-azurerm,Go,Private endpoint for databricks example has incorrect DNS resources,https://github.com/hashicorp/terraform-provider-azurerm/issues/14564,3,bug; documentation; service/databricks; v/2.x (legacy),2021-12-09,2026-03-31
 hashicorp/consul,Go,Add UI dashboard template URL placeholder field: Service.Namespace,https://github.com/hashicorp/consul/issues/11324,3,type/enhancement; theme/enterprise,2021-10-14,2026-07-10
 hashicorp/terraform-provider-azurerm,Go,Support for azurerm_notification_hub_namespace_authorization_rule,https://github.com/hashicorp/terraform-provider-azurerm/issues/13270,3,enhancement; service/notifications,2021-09-08,2023-03-02
@@ -404,6 +404,7 @@ microsoft/react-native-windows-samples,JavaScript,Codegen Does Not Generate File
 microsoft/react-native-windows-samples,JavaScript,Glyph documentation should describe packaging font file/fontUri requirement,https://github.com/microsoft/react-native-windows-samples/issues/286,3,documentation; enhancement,2020-10-01,2021-09-16
 hashicorp/vault-action,JavaScript,Support retreiving specific version of a secret from the K/V engine,https://github.com/hashicorp/vault-action/issues/13,3,enhancement,2020-02-04,2025-07-31
 freeCodeCamp/100DaysOfCode-twitter-bot,JavaScript,Contributing needs work,https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/112,4,help wanted; documentation,2017-12-02,2018-03-24
+layer5io/layer5,JavaScript,[HUGO] Improve text readability in the integrations section on small screens,https://github.com/layer5io/layer5/issues/8933,5,help wanted; kind/chore; area/hugo-migration,2026-12-18,2026-12-18
 freeCodeCamp/100DaysOfCode-twitter-bot,JavaScript,Welcome bot! Respond to the user when committing to 100DaysOfCode,https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/96,5,enhancement; help wanted,2017-10-03,2026-04-28
 layer5io/docs,JavaScript,Screen capture includes Grammarly,https://github.com/layer5io/docs/issues/543,7,help wanted; kind/bug; language/javascript; language/css; framework/hugo,2025-05-06,2026-11-18
 layer5io/layer5,JavaScript,[Screenshots] Chaos Mesh under 'How it Works See It in Action' section,https://github.com/layer5io/layer5/issues/4867,7,kind/enhancement; help wanted; issue/remind; component/ui,2023-09-07,2026-03-22
@@ -490,8 +491,9 @@ microsoft/VSTSAgent.PowerShell,PowerShell,Allow passing proxy settings to agent 
 microsoft/Requirements,PowerShell,Format-Checklist does not accept parameter input,https://github.com/microsoft/Requirements/issues/29,4,bug; help wanted,2019-09-08,2019-09-13
 microsoft/PowerShellForGitHub,PowerShell,Update Invoke-GHRestMethodMultipleResult to take a body,https://github.com/microsoft/PowerShellForGitHub/issues/290,6,enhancement; up for grabs; help wanted,2020-09-27,2021-05-10
 microsoft/PowerShellForGitHub,PowerShell,Remaining work for API Completeness,https://github.com/microsoft/PowerShellForGitHub/issues/70,12,enhancement; api completeness; help wanted,2018-12-11,2023-04-28
+microsoft/PyRIT,Python,DOC: Scorer reference table omits CanaryLeakageScorer and UnicodeObfuscationScorer,https://github.com/microsoft/PyRIT/issues/5327,0,documentation; help wanted,2026-12-18,2026-12-18
+microsoft/PyRIT,Python,BUG: TatweelConverter inserts no tatweel after a letter followed by a combining mark,https://github.com/microsoft/PyRIT/issues/5326,0,bug; help wanted; converters,2026-12-18,2026-12-18
 microsoft/teams-agent-accelerator-libs-py,Python,Expose the ability to add memory explicitly,https://github.com/microsoft/teams-agent-accelerator-libs-py/issues/57,0,,2024-12-16,2025-01-06
-microsoft/vasim,Python,Remove hardcodings,https://github.com/microsoft/vasim/issues/7,0,enhancement; TODO,2024-08-30,2024-08-31
 microsoft/BitBLAS,Python,[Feature Request] Support group index option for quant linear,https://github.com/microsoft/BitBLAS/issues/65,0,,2024-07-01,2024-07-01
 microsoft/hi-ml,Python,Rename cpath smoke tests,https://github.com/microsoft/hi-ml/issues/719,0,,2023-01-05,2023-01-11
 microsoft/AzureTRE,Python,Parameterize disk size for Nexus VM with drop down for options,https://github.com/microsoft/AzureTRE/issues/2968,0,story,2022-12-15,2023-01-20
@@ -533,6 +535,7 @@ huggingface/dataset-viewer,Python,Use `revision_exists` (hfh),https://github.com
 huggingface/nanotron,Python,[Feature] Refactor `ParallelContext.world_rank_matrix`,https://github.com/huggingface/nanotron/issues/77,1,enhancement; help wanted,2024-02-19,2026-08-25
 microsoft/mssql-django,Python,"JSON-null key lookups use OPENJSON, which requires database compatibility level 130 (fails on down-leveled 2016-2019 databases)",https://github.com/microsoft/mssql-django/issues/592,1,bug,2026-09-08,2026-09-10
 microsoft/teams-agent-accelerator-libs-py,Python,Provide cleaner api for building citations for memories,https://github.com/microsoft/teams-agent-accelerator-libs-py/issues/72,1,,2024-12-19,2025-11-17
+microsoft/vasim,Python,Remove hardcodings,https://github.com/microsoft/vasim/issues/7,1,enhancement; TODO,2024-08-30,2026-12-18
 microsoft/hummingbird,Python,Need to update setup.py description,https://github.com/microsoft/hummingbird/issues/766,1,,2024-03-08,2026-12-01
 microsoft/restler-fuzzer,Python,"""create_once"" causes not 100% coverage for all APIs",https://github.com/microsoft/restler-fuzzer/issues/830,1,engine,2023-11-03,2023-11-04
 microsoft/picologging,Python,Logger doesn't support weak reference,https://github.com/microsoft/picologging/issues/94,1,enhancement; help wanted; cpython-incompatibility,2022-09-24,2022-10-12
@@ -608,7 +611,7 @@ microsoft/TRELLIS,Python,Can this be used commercially?,https://github.com/micro
 microsoft/autogen,Python,Get current message thread from a group chat team.,https://github.com/microsoft/autogen/issues/6085,32,help wanted; proj-agentchat,2025-03-24,2026-09-01
 microsoft/TRELLIS,Python,How to generate 3D assets with more number of faces?,https://github.com/microsoft/TRELLIS/issues/58,34,,2024-12-12,2025-01-25
 microsoft/TRELLIS,Python,Setting Up Trellis on Windows,https://github.com/microsoft/TRELLIS/issues/3,53,,2024-12-06,2025-11-02
-huggingface/peft,Python,Comparison of Different Fine-Tuning Techniques for Conversational AI,https://github.com/huggingface/peft/issues/2310,183,help wanted; contributions-welcome,2025-01-07,2026-12-17
+huggingface/peft,Python,Comparison of Different Fine-Tuning Techniques for Conversational AI,https://github.com/huggingface/peft/issues/2310,184,help wanted; contributions-welcome,2025-01-07,2026-12-18
 microsoft/QuantumLibraries,Q#,Constant-depth FANOUT circuit,https://github.com/microsoft/QuantumLibraries/issues/334,0,Kind-Enhancement,2020-09-30,2020-10-02
 microsoft/QuantumLibraries,Q#,Function to return indexes of one-bits in an integer,https://github.com/microsoft/QuantumLibraries/issues/266,0,Kind-Enhancement,2020-06-13,2020-09-30
 microsoft/QuantumLibraries,Q#,Fix `# See Also` links in API documentation comments,https://github.com/microsoft/QuantumLibraries/issues/338,1,Kind-Bug; Area-Documentation; Hacktoberfest,2020-10-02,2020-10-02
@@ -672,7 +675,6 @@ microsoft/boll,TypeScript,Override ruleset glob in configuration,https://github.
 microsoft/WebTemplateStudio,TypeScript,Generation progress messages displays in your PC language rather than in English,https://github.com/microsoft/WebTemplateStudio/issues/1634,0,bug; Wizard; CoreTS,2020-10-20,2021-05-18
 microsoft/azuredatastudio,TypeScript,Way to select/set active Pre/Post-deployment script in project,https://github.com/microsoft/azuredatastudio/issues/11955,0,Enhancement; Pri: 3; Triage: Done; Area - SQL Project; Size: M,2020-08-25,2022-12-08
 microsoft/react-native-dualscreen,TypeScript,RssReader sample needs to be updated to 0.1.0,https://github.com/microsoft/react-native-dualscreen/issues/40,0,enhancement,2020-05-18,2021-03-31
-microsoft/SandDance,TypeScript,Right click handler/renderer for marks,https://github.com/microsoft/SandDance/issues/160,0,enhancement; help wanted,2019-12-26,2020-05-21
 microsoft/ApplicationInsights-JS,TypeScript,Stubbed startTrackPage/stopTrackPage should have correct timestamp,https://github.com/microsoft/ApplicationInsights-JS/issues/300,0,bug; composite-apps; snippet,2016-08-29,2021-10-01
 hashicorp/terraform-cdk,TypeScript,Support `setup-terraform` action (with the default wrapper),https://github.com/hashicorp/terraform-cdk/issues/1020,0,enhancement; cdktf-cli; priority/backlog; tech-debt,2021-09-15,2023-06-02
 mattermost/mattermost-test-management,TypeScript,"feat: add validation to custom field's ""Location""",https://github.com/mattermost/mattermost-test-management/issues/25,0,enhancement,2022-11-25,2024-01-30
@@ -756,6 +758,7 @@ microsoft/react-native-dualscreen,TypeScript,Capture API docs more formally than
 microsoft/vscode-extension-telemetry,TypeScript,Add additional optOut key,https://github.com/microsoft/vscode-extension-telemetry/issues/54,1,help wanted,2020-10-07,2021-10-07
 microsoft/SandDance,TypeScript,How to find the radial view chart?,https://github.com/microsoft/SandDance/issues/253,1,enhancement; help wanted,2020-07-11,2020-07-13
 microsoft/react-native-dualscreen,TypeScript,Confirm TwoPaneView gracefully falls back to one pane on non-dual-screen devices,https://github.com/microsoft/react-native-dualscreen/issues/29,1,enhancement; TwoPaneView,2020-05-05,2021-03-31
+microsoft/SandDance,TypeScript,Right click handler/renderer for marks,https://github.com/microsoft/SandDance/issues/160,1,enhancement; help wanted,2019-12-26,2026-12-18
 microsoft/azuredatastudio,TypeScript,Dacpac wizard hangs indefinitely when given invalid path for Deploy,https://github.com/microsoft/azuredatastudio/issues/6983,1,Bug; Area - DacFX; Pri: 3; Triage: Done; Help Wanted; Size: S,2019-08-27,2022-12-06
 hashicorp/terraform-cdk,TypeScript,CLI UX: Nicer output for `cdktf synth` if there are no stacks in an app,https://github.com/hashicorp/terraform-cdk/issues/2793,1,enhancement; cdktf-cli; priority/backlog; ux/cli,2023-04-12,2023-05-28
 hashicorp/terraform-cdk,TypeScript,Support `local-exec` `quiet` attribute,https://github.com/hashicorp/terraform-cdk/issues/2702,1,enhancement; help wanted; cdktf; priority/backlog; core-parity,2023-03-09,2023-06-01
