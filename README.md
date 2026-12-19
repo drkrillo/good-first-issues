@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-18</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-19</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -469,9 +469,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/react-native-windows-samples | JavaScript | [Glyph documentation should describe packaging font file/fontUri requirement](https://github.com/microsoft/react-native-windows-samples/issues/286) | 3 | 2020-10-01 | 2021-09-16 |
 | hashicorp/vault-action | JavaScript | [Support retreiving specific version of a secret from the K/V engine](https://github.com/hashicorp/vault-action/issues/13) | 3 | 2020-02-04 | 2025-07-31 |
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Contributing needs work](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/112) | 4 | 2017-12-02 | 2018-03-24 |
-| layer5io/layer5 | JavaScript | [[HUGO] Improve text readability in the integrations section on small screens](https://github.com/layer5io/layer5/issues/8933) | 5 | 2026-12-18 | 2026-12-18 |
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Welcome bot! Respond to the user when committing to 100DaysOfCode](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/96) | 5 | 2017-10-03 | 2026-04-28 |
-| layer5io/docs | JavaScript | [Screen capture includes Grammarly](https://github.com/layer5io/docs/issues/543) | 7 | 2025-05-06 | 2026-11-18 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Chaos Mesh under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4867) | 7 | 2023-09-07 | 2026-03-22 |
 | decentraland/land | JavaScript | [docs needed](https://github.com/decentraland/land/issues/154) | 8 | 2021-04-29 | 2021-04-30 |
 | huggingface/transformers.js | JavaScript | [[Doc request] Add an example guide of how to use it in Svelte (and deploy to HF Spaces)](https://github.com/huggingface/transformers.js/issues/171) | 9 | 2023-06-29 | 2026-11-09 |
@@ -485,7 +483,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | layer5io/layer5 | JavaScript | [[Screenshots] Cilium under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4868) | 18 | 2023-09-07 | 2026-09-11 |
 | layer5io/layer5-academy | JavaScript | [[Docs] Convert meshery design image to embedded meshery design](https://github.com/layer5io/layer5-academy/issues/32) | 21 | 2025-07-25 | 2026-11-20 |
 | layer5io/layer5 | JavaScript | [[SEO] First Contentful Paint (FCP): gatsby-plugin-webpack-bundle-analyser-v2](https://github.com/layer5io/layer5/issues/6449) | 21 | 2025-05-15 | 2026-11-26 |
-| layer5io/layer5 | JavaScript | [[Screenshots] Devstream under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4887) | 33 | 2023-09-07 | 2026-12-03 |
+| layer5io/layer5 | JavaScript | [[Screenshots] Devstream under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4887) | 34 | 2023-09-07 | 2026-12-19 |
 | layer5io/layer5 | JavaScript | [[UX] Visual Design needed for incorporation of Writing Program into Internship Programs page](https://github.com/layer5io/layer5/issues/4918) | 39 | 2023-09-15 | 2026-05-15 |
 | cncf/landscape-graph | Jupyter Notebook | [Create full-text indices (Lucene) for relationships' properties](https://github.com/cncf/landscape-graph/issues/20) | 0 | 2022-04-17 | 2022-04-21 |
 | microsoft/lida | Jupyter Notebook | [Dockerfile and docker-compose](https://github.com/microsoft/lida/issues/26) | 1 | 2023-08-30 | 2023-11-17 |
@@ -556,8 +554,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/Requirements | PowerShell | [Format-Checklist does not accept parameter input](https://github.com/microsoft/Requirements/issues/29) | 4 | 2019-09-08 | 2019-09-13 |
 | microsoft/PowerShellForGitHub | PowerShell | [Update Invoke-GHRestMethodMultipleResult to take a body](https://github.com/microsoft/PowerShellForGitHub/issues/290) | 6 | 2020-09-27 | 2021-05-10 |
 | microsoft/PowerShellForGitHub | PowerShell | [Remaining work for API Completeness](https://github.com/microsoft/PowerShellForGitHub/issues/70) | 12 | 2018-12-11 | 2023-04-28 |
-| microsoft/PyRIT | Python | [DOC: Scorer reference table omits CanaryLeakageScorer and UnicodeObfuscationScorer](https://github.com/microsoft/PyRIT/issues/5327) | 0 | 2026-12-18 | 2026-12-18 |
-| microsoft/PyRIT | Python | [BUG: TatweelConverter inserts no tatweel after a letter followed by a combining mark](https://github.com/microsoft/PyRIT/issues/5326) | 0 | 2026-12-18 | 2026-12-18 |
 | microsoft/teams-agent-accelerator-libs-py | Python | [Expose the ability to add memory explicitly](https://github.com/microsoft/teams-agent-accelerator-libs-py/issues/57) | 0 | 2024-12-16 | 2025-01-06 |
 | microsoft/BitBLAS | Python | [[Feature Request] Support group index option for quant linear](https://github.com/microsoft/BitBLAS/issues/65) | 0 | 2024-07-01 | 2024-07-01 |
 | microsoft/hi-ml | Python | [Rename cpath smoke tests](https://github.com/microsoft/hi-ml/issues/719) | 0 | 2023-01-05 | 2023-01-11 |
@@ -598,6 +594,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/nanotron | Python | [FEAT: Support 1.58-bit LLMs training](https://github.com/huggingface/nanotron/issues/114) | 1 | 2024-03-21 | 2024-04-03 |
 | huggingface/dataset-viewer | Python | [Use `revision_exists` (hfh)](https://github.com/huggingface/dataset-viewer/issues/2562) | 1 | 2024-03-08 | 2025-07-01 |
 | huggingface/nanotron | Python | [[Feature] Refactor `ParallelContext.world_rank_matrix`](https://github.com/huggingface/nanotron/issues/77) | 1 | 2024-02-19 | 2026-08-25 |
+| microsoft/PyRIT | Python | [DOC: Scorer reference table omits CanaryLeakageScorer and UnicodeObfuscationScorer](https://github.com/microsoft/PyRIT/issues/5327) | 1 | 2026-12-18 | 2026-12-19 |
 | microsoft/mssql-django | Python | [JSON-null key lookups use OPENJSON, which requires database compatibility level 130 (fails on down-leveled 2016-2019 databases)](https://github.com/microsoft/mssql-django/issues/592) | 1 | 2026-09-08 | 2026-09-10 |
 | microsoft/teams-agent-accelerator-libs-py | Python | [Provide cleaner api for building citations for memories](https://github.com/microsoft/teams-agent-accelerator-libs-py/issues/72) | 1 | 2024-12-19 | 2025-11-17 |
 | microsoft/vasim | Python | [Remove hardcodings](https://github.com/microsoft/vasim/issues/7) | 1 | 2024-08-30 | 2026-12-18 |
@@ -640,7 +637,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/cvbp | Python | [Update TAG to identify all objects in an image](https://github.com/microsoft/cvbp/issues/2) | 3 | 2019-09-16 | 2019-09-18 |
 | godotengine/godot-blender-exporter | Python | [Blender object with negative scale](https://github.com/godotengine/godot-blender-exporter/issues/24) | 3 | 2018-05-11 | 2020-10-09 |
 | huggingface/lighteval | Python | [[EVAL]: Add more African Benchmarks](https://github.com/huggingface/lighteval/issues/373) | 4 | 2024-10-24 | 2024-11-08 |
-| microsoft/apm | Python | [[DOCS] Document Mode B waiver formatting/merge-queue requirements and post-approval issue edits](https://github.com/microsoft/apm/issues/4719) | 4 | 2026-11-22 | 2026-12-15 |
 | microsoft/BitBLAS | Python | [Example of bitblas/ladder with dtypes like int3, int5, int6, int7](https://github.com/microsoft/BitBLAS/issues/244) | 4 | 2024-11-11 | 2024-12-16 |
 | microsoft/data-factory-testing-framework | Python | [Check types of RunParameter to catch errors and give user feedback](https://github.com/microsoft/data-factory-testing-framework/issues/83) | 4 | 2024-03-13 | 2024-04-24 |
 | microsoft/InnerEye-DeepLearning | Python | [New directory is not created while using flag --no-train](https://github.com/microsoft/InnerEye-DeepLearning/issues/844) | 4 | 2023-05-22 | 2023-05-30 |
@@ -654,13 +650,13 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/pvscbot | Python | [When an issue is closed, remove "info needed"](https://github.com/microsoft/pvscbot/issues/44) | 4 | 2020-01-23 | 2020-01-27 |
 | huggingface/nanotron | Python | [[Unit Test] Add unit tests for DistributedTrainer](https://github.com/huggingface/nanotron/issues/90) | 5 | 2024-03-02 | 2024-03-03 |
 | huggingface/nanotron | Python | [[Feature] Use CUDA event for measuring elasped time](https://github.com/huggingface/nanotron/issues/88) | 5 | 2024-03-02 | 2026-11-17 |
-| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 5 | 2026-11-02 | 2026-12-15 |
 | microsoft/markitdown | Python | [Autonomous Agents, Unite!](https://github.com/microsoft/markitdown/issues/2386) | 5 | 2026-09-04 | 2026-12-07 |
 | huggingface/lighteval | Python | [[FT] showing count in Markdown summary table](https://github.com/huggingface/lighteval/issues/804) | 6 | 2025-06-09 | 2026-11-05 |
 | huggingface/lighteval | Python | [[BUG] custom model docs don't run: missing imports](https://github.com/huggingface/lighteval/issues/760) | 6 | 2025-05-21 | 2026-10-14 |
 | huggingface/lighteval | Python | [Append revision to filepath in `--output_dir`?](https://github.com/huggingface/lighteval/issues/56) | 6 | 2024-02-26 | 2026-08-30 |
 | microsoft/data-formulator | Python | [Expand chart type supports](https://github.com/microsoft/data-formulator/issues/193) | 6 | 2025-11-07 | 2025-12-05 |
 | microsoft/0xDeCA10B | Python | [[demo] Add way to search for added data](https://github.com/microsoft/0xDeCA10B/issues/100) | 6 | 2020-10-21 | 2026-01-26 |
+| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 7 | 2026-11-02 | 2026-12-19 |
 | microsoft/markitdown | Python | [File support: chm support](https://github.com/microsoft/markitdown/issues/14) | 7 | 2024-12-13 | 2026-06-10 |
 | microsoft/mssql-django | Python | [Datetime conversion issue with USE_TZ and settings.TIME_ZONE != 'UTC'?](https://github.com/microsoft/mssql-django/issues/371) | 7 | 2024-03-28 | 2026-08-05 |
 | huggingface/lighteval | Python | [[FT] Improve Documentation and Examples](https://github.com/huggingface/lighteval/issues/682) | 8 | 2025-04-21 | 2026-12-08 |
@@ -668,7 +664,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/qlib | Python | [Add CI for jupyter notebook example `workflow_by_code.ipynb`](https://github.com/microsoft/qlib/issues/1278) | 8 | 2022-09-02 | 2026-09-01 |
 | microsoft/restler-fuzzer | Python | [restler grammar should support fuzzable elements for format: date-span and uri](https://github.com/microsoft/restler-fuzzer/issues/11) | 8 | 2020-10-24 | 2021-10-13 |
 | huggingface/lighteval | Python | [[EVAL] Add TUMLU benchmark](https://github.com/huggingface/lighteval/issues/577) | 10 | 2025-02-19 | 2025-05-15 |
-| microsoft/markitdown | Python | [Support for .doc extensions](https://github.com/microsoft/markitdown/issues/23) | 16 | 2024-12-14 | 2026-11-29 |
+| microsoft/markitdown | Python | [Support for .doc extensions](https://github.com/microsoft/markitdown/issues/23) | 17 | 2024-12-14 | 2026-12-19 |
 | microsoft/markitdown | Python | [LLM Integration](https://github.com/microsoft/markitdown/issues/12) | 17 | 2024-12-13 | 2026-06-08 |
 | microsoft/data-formulator | Python | [Create new data loaders to different resources](https://github.com/microsoft/data-formulator/issues/156) | 20 | 2025-05-13 | 2026-12-07 |
 | huggingface/optimum | Python | [Community contribution - `BetterTransformer` integration for more models!](https://github.com/huggingface/optimum/issues/488) | 27 | 2022-11-18 | 2026-09-09 |
