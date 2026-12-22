@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-19</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-22</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -594,7 +594,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/nanotron | Python | [FEAT: Support 1.58-bit LLMs training](https://github.com/huggingface/nanotron/issues/114) | 1 | 2024-03-21 | 2024-04-03 |
 | huggingface/dataset-viewer | Python | [Use `revision_exists` (hfh)](https://github.com/huggingface/dataset-viewer/issues/2562) | 1 | 2024-03-08 | 2025-07-01 |
 | huggingface/nanotron | Python | [[Feature] Refactor `ParallelContext.world_rank_matrix`](https://github.com/huggingface/nanotron/issues/77) | 1 | 2024-02-19 | 2026-08-25 |
-| microsoft/PyRIT | Python | [DOC: Scorer reference table omits CanaryLeakageScorer and UnicodeObfuscationScorer](https://github.com/microsoft/PyRIT/issues/5327) | 1 | 2026-12-18 | 2026-12-19 |
 | microsoft/mssql-django | Python | [JSON-null key lookups use OPENJSON, which requires database compatibility level 130 (fails on down-leveled 2016-2019 databases)](https://github.com/microsoft/mssql-django/issues/592) | 1 | 2026-09-08 | 2026-09-10 |
 | microsoft/teams-agent-accelerator-libs-py | Python | [Provide cleaner api for building citations for memories](https://github.com/microsoft/teams-agent-accelerator-libs-py/issues/72) | 1 | 2024-12-19 | 2025-11-17 |
 | microsoft/vasim | Python | [Remove hardcodings](https://github.com/microsoft/vasim/issues/7) | 1 | 2024-08-30 | 2026-12-18 |
@@ -650,20 +649,23 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/pvscbot | Python | [When an issue is closed, remove "info needed"](https://github.com/microsoft/pvscbot/issues/44) | 4 | 2020-01-23 | 2020-01-27 |
 | huggingface/nanotron | Python | [[Unit Test] Add unit tests for DistributedTrainer](https://github.com/huggingface/nanotron/issues/90) | 5 | 2024-03-02 | 2024-03-03 |
 | huggingface/nanotron | Python | [[Feature] Use CUDA event for measuring elasped time](https://github.com/huggingface/nanotron/issues/88) | 5 | 2024-03-02 | 2026-11-17 |
+| microsoft/apm | Python | [The cache-pin warning prints without the [!] status prefix](https://github.com/microsoft/apm/issues/7452) | 5 | 2026-12-21 | 2026-12-21 |
 | microsoft/markitdown | Python | [Autonomous Agents, Unite!](https://github.com/microsoft/markitdown/issues/2386) | 5 | 2026-09-04 | 2026-12-07 |
 | huggingface/lighteval | Python | [[FT] showing count in Markdown summary table](https://github.com/huggingface/lighteval/issues/804) | 6 | 2025-06-09 | 2026-11-05 |
 | huggingface/lighteval | Python | [[BUG] custom model docs don't run: missing imports](https://github.com/huggingface/lighteval/issues/760) | 6 | 2025-05-21 | 2026-10-14 |
 | huggingface/lighteval | Python | [Append revision to filepath in `--output_dir`?](https://github.com/huggingface/lighteval/issues/56) | 6 | 2024-02-26 | 2026-08-30 |
+| microsoft/apm | Python | [apm install does not report context links whose target file is missing](https://github.com/microsoft/apm/issues/7252) | 6 | 2026-12-20 | 2026-12-21 |
 | microsoft/data-formulator | Python | [Expand chart type supports](https://github.com/microsoft/data-formulator/issues/193) | 6 | 2025-11-07 | 2025-12-05 |
 | microsoft/0xDeCA10B | Python | [[demo] Add way to search for added data](https://github.com/microsoft/0xDeCA10B/issues/100) | 6 | 2020-10-21 | 2026-01-26 |
-| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 7 | 2026-11-02 | 2026-12-19 |
 | microsoft/markitdown | Python | [File support: chm support](https://github.com/microsoft/markitdown/issues/14) | 7 | 2024-12-13 | 2026-06-10 |
 | microsoft/mssql-django | Python | [Datetime conversion issue with USE_TZ and settings.TIME_ZONE != 'UTC'?](https://github.com/microsoft/mssql-django/issues/371) | 7 | 2024-03-28 | 2026-08-05 |
 | huggingface/lighteval | Python | [[FT] Improve Documentation and Examples](https://github.com/huggingface/lighteval/issues/682) | 8 | 2025-04-21 | 2026-12-08 |
 | microsoft/TransformerCompression | Python | [How to export entire model?](https://github.com/microsoft/TransformerCompression/issues/114) | 8 | 2024-03-06 | 2026-10-20 |
 | microsoft/qlib | Python | [Add CI for jupyter notebook example `workflow_by_code.ipynb`](https://github.com/microsoft/qlib/issues/1278) | 8 | 2022-09-02 | 2026-09-01 |
 | microsoft/restler-fuzzer | Python | [restler grammar should support fuzzable elements for format: date-span and uri](https://github.com/microsoft/restler-fuzzer/issues/11) | 8 | 2020-10-24 | 2021-10-13 |
+| microsoft/apm | Python | [Make the lifecycle test worlds independent of the umask](https://github.com/microsoft/apm/issues/7424) | 9 | 2026-12-21 | 2026-12-21 |
 | huggingface/lighteval | Python | [[EVAL] Add TUMLU benchmark](https://github.com/huggingface/lighteval/issues/577) | 10 | 2025-02-19 | 2025-05-15 |
+| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 11 | 2026-11-02 | 2026-12-21 |
 | microsoft/markitdown | Python | [Support for .doc extensions](https://github.com/microsoft/markitdown/issues/23) | 17 | 2024-12-14 | 2026-12-19 |
 | microsoft/markitdown | Python | [LLM Integration](https://github.com/microsoft/markitdown/issues/12) | 17 | 2024-12-13 | 2026-06-08 |
 | microsoft/data-formulator | Python | [Create new data loaders to different resources](https://github.com/microsoft/data-formulator/issues/156) | 20 | 2025-05-13 | 2026-12-07 |
