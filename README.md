@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-22</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-23</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -470,8 +470,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | hashicorp/vault-action | JavaScript | [Support retreiving specific version of a secret from the K/V engine](https://github.com/hashicorp/vault-action/issues/13) | 3 | 2020-02-04 | 2025-07-31 |
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Contributing needs work](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/112) | 4 | 2017-12-02 | 2018-03-24 |
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Welcome bot! Respond to the user when committing to 100DaysOfCode](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/96) | 5 | 2017-10-03 | 2026-04-28 |
-| layer5io/layer5 | JavaScript | [[Screenshots] Chaos Mesh under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4867) | 7 | 2023-09-07 | 2026-03-22 |
 | decentraland/land | JavaScript | [docs needed](https://github.com/decentraland/land/issues/154) | 8 | 2021-04-29 | 2021-04-30 |
+| layer5io/layer5 | JavaScript | [[Screenshots] Chaos Mesh under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4867) | 9 | 2023-09-07 | 2026-12-22 |
 | huggingface/transformers.js | JavaScript | [[Doc request] Add an example guide of how to use it in Svelte (and deploy to HF Spaces)](https://github.com/huggingface/transformers.js/issues/171) | 9 | 2023-06-29 | 2026-11-09 |
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Update docs to the KCD README pattern](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/131) | 9 | 2018-03-25 | 2022-08-18 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Flagger under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/5331) | 10 | 2024-01-23 | 2026-10-16 |
@@ -514,7 +514,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/huggingface-llama-recipes | Jupyter Notebook | [Call for contributions](https://github.com/huggingface/huggingface-llama-recipes/issues/43) | 20 | 2024-09-30 | 2025-01-30 |
 | microsoft/surface-duo-sdk-samples-kotlin | Kotlin | [[Picture-in-Picture] Create new sample that highlights this feature](https://github.com/microsoft/surface-duo-sdk-samples-kotlin/issues/55) | 2 | 2021-10-12 | 2023-01-13 |
 | microsoft/surface-duo-sdk-samples-kotlin | Kotlin | [[Hinge-angle] Update Hinge-sensor sample to new hinge sensor type from Android 11](https://github.com/microsoft/surface-duo-sdk-samples-kotlin/issues/54) | 4 | 2021-10-12 | 2023-01-13 |
-| huggingface/agents-course | MDX | [Improve diagrams in unit 2.1](https://github.com/huggingface/agents-course/issues/233) | 7 | 2025-02-25 | 2026-12-08 |
+| huggingface/agents-course | MDX | [Improve diagrams in unit 2.1](https://github.com/huggingface/agents-course/issues/233) | 8 | 2025-02-25 | 2026-12-22 |
 | layer5io/exoscale-academy | Makefile | [Convert Images into Meshery Design [ Kubernetes Workshop]](https://github.com/layer5io/exoscale-academy/issues/45) | 4 | 2025-07-18 | 2026-04-10 |
 | layer5io/exoscale-academy | Makefile | [Kubernetes Workshop Image-8](https://github.com/layer5io/exoscale-academy/issues/53) | 10 | 2025-07-18 | 2026-12-01 |
 | huggingface/awesome-huggingface | Other | [[hacktoberfest] Hugging Face Collections Hacktoberfest challenge](https://github.com/huggingface/awesome-huggingface/issues/28) | 0 | 2023-10-11 | 2023-10-11 |
@@ -622,7 +622,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/AzureTRE | Python | [Disable Terraform Checkpointing is all bundles](https://github.com/microsoft/AzureTRE/issues/3497) | 2 | 2023-05-16 | 2025-05-13 |
 | microsoft/cvbp | Python | [Cache the dowloaded resnet model](https://github.com/microsoft/cvbp/issues/1) | 2 | 2019-09-04 | 2019-09-07 |
 | huggingface/lighteval | Python | [[FT]  Add tests for nanotron](https://github.com/huggingface/lighteval/issues/765) | 3 | 2025-05-21 | 2025-12-04 |
-| huggingface/lighteval | Python | [[FT] Manage script and language in the Language enum](https://github.com/huggingface/lighteval/issues/745) | 3 | 2025-05-19 | 2026-11-29 |
 | huggingface/lighteval | Python | [[FT] Build in a way to specify specific IDs/Lines in Dataset to use as few-shot examples in the same split](https://github.com/huggingface/lighteval/issues/634) | 3 | 2025-03-21 | 2026-06-16 |
 | huggingface/lighteval | Python | [[EVAL] Big-Bench Extra Hard (BBEH)](https://github.com/huggingface/lighteval/issues/600) | 3 | 2025-03-03 | 2025-12-04 |
 | huggingface/lighteval | Python | [[FT] LiteLLM concurrency parameters hard-coded](https://github.com/huggingface/lighteval/issues/567) | 3 | 2025-02-16 | 2026-10-08 |
@@ -647,6 +646,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/lisa | Python | [Reduce code complexity in flake file](https://github.com/microsoft/lisa/issues/1423) | 4 | 2021-07-17 | 2026-10-26 |
 | microsoft/AzureTRE | Python | [Add test-coverage to test/lint pipeline](https://github.com/microsoft/AzureTRE/issues/194) | 4 | 2021-06-07 | 2026-12-16 |
 | microsoft/pvscbot | Python | [When an issue is closed, remove "info needed"](https://github.com/microsoft/pvscbot/issues/44) | 4 | 2020-01-23 | 2020-01-27 |
+| huggingface/lighteval | Python | [[FT] Manage script and language in the Language enum](https://github.com/huggingface/lighteval/issues/745) | 5 | 2025-05-19 | 2026-12-22 |
 | huggingface/nanotron | Python | [[Unit Test] Add unit tests for DistributedTrainer](https://github.com/huggingface/nanotron/issues/90) | 5 | 2024-03-02 | 2024-03-03 |
 | huggingface/nanotron | Python | [[Feature] Use CUDA event for measuring elasped time](https://github.com/huggingface/nanotron/issues/88) | 5 | 2024-03-02 | 2026-11-17 |
 | microsoft/apm | Python | [The cache-pin warning prints without the [!] status prefix](https://github.com/microsoft/apm/issues/7452) | 5 | 2026-12-21 | 2026-12-21 |
@@ -654,7 +654,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/lighteval | Python | [[FT] showing count in Markdown summary table](https://github.com/huggingface/lighteval/issues/804) | 6 | 2025-06-09 | 2026-11-05 |
 | huggingface/lighteval | Python | [[BUG] custom model docs don't run: missing imports](https://github.com/huggingface/lighteval/issues/760) | 6 | 2025-05-21 | 2026-10-14 |
 | huggingface/lighteval | Python | [Append revision to filepath in `--output_dir`?](https://github.com/huggingface/lighteval/issues/56) | 6 | 2024-02-26 | 2026-08-30 |
-| microsoft/apm | Python | [apm install does not report context links whose target file is missing](https://github.com/microsoft/apm/issues/7252) | 6 | 2026-12-20 | 2026-12-21 |
 | microsoft/data-formulator | Python | [Expand chart type supports](https://github.com/microsoft/data-formulator/issues/193) | 6 | 2025-11-07 | 2025-12-05 |
 | microsoft/0xDeCA10B | Python | [[demo] Add way to search for added data](https://github.com/microsoft/0xDeCA10B/issues/100) | 6 | 2020-10-21 | 2026-01-26 |
 | microsoft/markitdown | Python | [File support: chm support](https://github.com/microsoft/markitdown/issues/14) | 7 | 2024-12-13 | 2026-06-10 |
@@ -664,6 +663,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/qlib | Python | [Add CI for jupyter notebook example `workflow_by_code.ipynb`](https://github.com/microsoft/qlib/issues/1278) | 8 | 2022-09-02 | 2026-09-01 |
 | microsoft/restler-fuzzer | Python | [restler grammar should support fuzzable elements for format: date-span and uri](https://github.com/microsoft/restler-fuzzer/issues/11) | 8 | 2020-10-24 | 2021-10-13 |
 | microsoft/apm | Python | [Make the lifecycle test worlds independent of the umask](https://github.com/microsoft/apm/issues/7424) | 9 | 2026-12-21 | 2026-12-21 |
+| microsoft/apm | Python | [apm install does not report context links whose target file is missing](https://github.com/microsoft/apm/issues/7252) | 9 | 2026-12-20 | 2026-12-22 |
 | huggingface/lighteval | Python | [[EVAL] Add TUMLU benchmark](https://github.com/huggingface/lighteval/issues/577) | 10 | 2025-02-19 | 2025-05-15 |
 | microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 11 | 2026-11-02 | 2026-12-21 |
 | microsoft/markitdown | Python | [Support for .doc extensions](https://github.com/microsoft/markitdown/issues/23) | 17 | 2024-12-14 | 2026-12-19 |
@@ -865,7 +865,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | cncf/techdocs | TypeScript | [GDPR](https://github.com/cncf/techdocs/issues/134) | 2 | 2022-08-19 | 2026-12-16 |
 | decentraland/marketplace | TypeScript | [It's hard to detect when the kebab menu of the ListCard is clickable](https://github.com/decentraland/marketplace/issues/1866) | 2 | 2023-06-22 | 2023-07-31 |
 | decentraland/marketplace | TypeScript | [Show full name when hovering over Lands and Wearables](https://github.com/decentraland/marketplace/issues/590) | 2 | 2022-02-07 | 2024-08-23 |
-| huggingface/chat-ui | TypeScript | [Load past conversations using the most recent leaf to determine the visible conversation tree.](https://github.com/huggingface/chat-ui/issues/1208) | 3 | 2024-05-28 | 2024-07-06 |
 | microsoft/vscode-containers | TypeScript | [Add presentation options to Docker extension's compose commands](https://github.com/microsoft/vscode-containers/issues/350) | 3 | 2026-01-22 | 2026-08-12 |
 | microsoft/Agent365-nodejs | TypeScript | [Convert "test-agents" into E2E tests](https://github.com/microsoft/Agent365-nodejs/issues/15) | 3 | 2025-10-29 | 2026-12-16 |
 | microsoft/azure-pipelines-terraform | TypeScript | [Terraform tool installer does not allow to specify specific download url](https://github.com/microsoft/azure-pipelines-terraform/issues/28) | 3 | 2021-02-04 | 2024-10-15 |
@@ -874,6 +873,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | cncf/techdocs | TypeScript | [Create docs localization guide](https://github.com/cncf/techdocs/issues/153) | 3 | 2022-11-03 | 2026-12-12 |
 | huggingface/chat-ui | TypeScript | [Add option for users to customize search engines in settings page](https://github.com/huggingface/chat-ui/issues/1756) | 4 | 2025-03-15 | 2026-05-09 |
 | huggingface/chat-ui | TypeScript | [Chrome app icon on macOS](https://github.com/huggingface/chat-ui/issues/1439) | 4 | 2024-08-27 | 2026-05-07 |
+| huggingface/chat-ui | TypeScript | [Load past conversations using the most recent leaf to determine the visible conversation tree.](https://github.com/huggingface/chat-ui/issues/1208) | 4 | 2024-05-28 | 2026-12-22 |
 | microsoft/azuredatastudio | TypeScript | [Move Add database reference validation error message](https://github.com/microsoft/azuredatastudio/issues/13731) | 4 | 2020-12-08 | 2022-12-08 |
 | microsoft/vscode-js-profile-visualizer | TypeScript | [Provide information on other profiling tools](https://github.com/microsoft/vscode-js-profile-visualizer/issues/22) | 4 | 2020-10-09 | 2021-06-02 |
 | microsoft/SandDance | TypeScript | [Pass Vega specification to Vega Editor for preview and edits](https://github.com/microsoft/SandDance/issues/152) | 4 | 2019-12-15 | 2020-10-15 |
