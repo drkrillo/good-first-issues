@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-24</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-25</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -485,20 +485,16 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | layer5io/layer5 | JavaScript | [[UX] Visual Design needed for incorporation of Writing Program into Internship Programs page](https://github.com/layer5io/layer5/issues/4918) | 39 | 2023-09-15 | 2026-05-15 |
 | cncf/landscape-graph | Jupyter Notebook | [Create full-text indices (Lucene) for relationships' properties](https://github.com/cncf/landscape-graph/issues/20) | 0 | 2022-04-17 | 2022-04-21 |
 | microsoft/lida | Jupyter Notebook | [Dockerfile and docker-compose](https://github.com/microsoft/lida/issues/26) | 1 | 2023-08-30 | 2023-11-17 |
-| microsoft/FLAML | Jupyter Notebook | [Add an announcement of the discord channel](https://github.com/microsoft/FLAML/issues/764) | 1 | 2022-10-13 | 2022-11-17 |
 | microsoft/FLAML | Jupyter Notebook | [samples about conversion to ONNX](https://github.com/microsoft/FLAML/issues/429) | 1 | 2022-01-25 | 2023-09-26 |
 | microsoft/Quantum | Jupyter Notebook | [State visualizer sample readme is outdated](https://github.com/microsoft/Quantum/issues/426) | 1 | 2020-09-17 | 2020-12-21 |
 | cncf/landscape-graph | Jupyter Notebook | [Spike: Visualization Tools & Libraries](https://github.com/cncf/landscape-graph/issues/72) | 1 | 2022-04-30 | 2023-09-29 |
 | cncf/landscape-graph | Jupyter Notebook | [Create gource visualizations for all cncf project related repos](https://github.com/cncf/landscape-graph/issues/21) | 1 | 2022-04-17 | 2023-01-28 |
-| microsoft/FLAML | Jupyter Notebook | [Documentation about small budget](https://github.com/microsoft/FLAML/issues/748) | 2 | 2022-10-04 | 2023-02-06 |
-| microsoft/FLAML | Jupyter Notebook | [New HCrystalBall release](https://github.com/microsoft/FLAML/issues/509) | 2 | 2022-04-01 | 2022-04-01 |
 | microsoft/Quantum | Jupyter Notebook | ["Intro to QSharp" samples](https://github.com/microsoft/Quantum/issues/422) | 2 | 2020-09-01 | 2022-09-29 |
 | microsoft/tensorwatch | Jupyter Notebook | [How to use Watcher / WatcherClient over tcp/ip network? (ex. cloud - local)](https://github.com/microsoft/tensorwatch/issues/30) | 2 | 2019-07-03 | 2019-07-18 |
 | cncf/landscape-graph | Jupyter Notebook | [Automatically generate GH Issue Labels for all Sub-Graph Modules](https://github.com/cncf/landscape-graph/issues/84) | 2 | 2022-07-15 | 2026-01-14 |
 | cncf/landscape-graph | Jupyter Notebook | [Docs: list jetbrains graph db plugin in dev setup](https://github.com/cncf/landscape-graph/issues/82) | 2 | 2022-05-08 | 2026-08-22 |
 | cncf/landscape-graph | Jupyter Notebook | [create apps/landscape-introspector (introspector docs, example)](https://github.com/cncf/landscape-graph/issues/51) | 2 | 2022-04-26 | 2026-10-01 |
 | microsoft/lida | Jupyter Notebook | [Dataset Finder (Data Discovery Tool)](https://github.com/microsoft/lida/issues/10) | 3 | 2023-08-21 | 2023-09-08 |
-| microsoft/FLAML | Jupyter Notebook | [use_label_encoder warning with xgboost](https://github.com/microsoft/FLAML/issues/1120) | 3 | 2023-07-11 | 2023-07-12 |
 | microsoft/FLAML | Jupyter Notebook | [support anomaly detection](https://github.com/microsoft/FLAML/issues/413) | 4 | 2022-01-19 | 2026-07-01 |
 | microsoft/FLAML | Jupyter Notebook | [how to pass categorical features names or indices to learner](https://github.com/microsoft/FLAML/issues/805) | 5 | 2022-11-08 | 2023-11-16 |
 | microsoft/QuantumKatas | Jupyter Notebook | [Fix math mode rendering in browser](https://github.com/microsoft/QuantumKatas/issues/809) | 5 | 2022-07-28 | 2022-08-05 |
@@ -508,7 +504,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/lida | Jupyter Notebook | [Evaluation of HF Models with LIDA](https://github.com/microsoft/lida/issues/41) | 9 | 2023-09-18 | 2024-03-19 |
 | microsoft/Quantum | Jupyter Notebook | [Some READMEs are outdated (new samples missing)](https://github.com/microsoft/Quantum/issues/432) | 11 | 2020-09-24 | 2021-09-28 |
 | huggingface/huggingface-gemma-recipes | Jupyter Notebook | [📣 Call for contributions!](https://github.com/huggingface/huggingface-gemma-recipes/issues/4) | 12 | 2025-06-30 | 2026-12-17 |
-| microsoft/FLAML | Jupyter Notebook | [Flaml/LightGBM - Shouldn't I found better/faster or equal results from FLAML than direct LightGBM?](https://github.com/microsoft/FLAML/issues/785) | 12 | 2022-10-31 | 2023-01-16 |
 | huggingface/huggingface-llama-recipes | Jupyter Notebook | [Call for contributions](https://github.com/huggingface/huggingface-llama-recipes/issues/43) | 20 | 2024-09-30 | 2025-01-30 |
 | microsoft/surface-duo-sdk-samples-kotlin | Kotlin | [[Picture-in-Picture] Create new sample that highlights this feature](https://github.com/microsoft/surface-duo-sdk-samples-kotlin/issues/55) | 2 | 2021-10-12 | 2023-01-13 |
 | microsoft/surface-duo-sdk-samples-kotlin | Kotlin | [[Hinge-angle] Update Hinge-sensor sample to new hinge sensor type from Android 11](https://github.com/microsoft/surface-duo-sdk-samples-kotlin/issues/54) | 4 | 2021-10-12 | 2023-01-13 |
@@ -592,7 +587,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/nanotron | Python | [FEAT: Support 1.58-bit LLMs training](https://github.com/huggingface/nanotron/issues/114) | 1 | 2024-03-21 | 2024-04-03 |
 | huggingface/dataset-viewer | Python | [Use `revision_exists` (hfh)](https://github.com/huggingface/dataset-viewer/issues/2562) | 1 | 2024-03-08 | 2025-07-01 |
 | huggingface/nanotron | Python | [[Feature] Refactor `ParallelContext.world_rank_matrix`](https://github.com/huggingface/nanotron/issues/77) | 1 | 2024-02-19 | 2026-08-25 |
-| microsoft/PyRIT | Python | [FEAT: Label `WildGuardScorer` scores with what they measure, such as `refusal`, and count blocked responses as refusals](https://github.com/microsoft/PyRIT/issues/5579) | 1 | 2026-12-23 | 2026-12-23 |
 | microsoft/mssql-django | Python | [JSON-null key lookups use OPENJSON, which requires database compatibility level 130 (fails on down-leveled 2016-2019 databases)](https://github.com/microsoft/mssql-django/issues/592) | 1 | 2026-09-08 | 2026-09-10 |
 | microsoft/teams-agent-accelerator-libs-py | Python | [Provide cleaner api for building citations for memories](https://github.com/microsoft/teams-agent-accelerator-libs-py/issues/72) | 1 | 2024-12-19 | 2025-11-17 |
 | microsoft/vasim | Python | [Remove hardcodings](https://github.com/microsoft/vasim/issues/7) | 1 | 2024-08-30 | 2026-12-18 |
@@ -661,10 +655,10 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/qlib | Python | [Add CI for jupyter notebook example `workflow_by_code.ipynb`](https://github.com/microsoft/qlib/issues/1278) | 8 | 2022-09-02 | 2026-09-01 |
 | microsoft/restler-fuzzer | Python | [restler grammar should support fuzzable elements for format: date-span and uri](https://github.com/microsoft/restler-fuzzer/issues/11) | 8 | 2020-10-24 | 2021-10-13 |
 | huggingface/lighteval | Python | [[EVAL] Add TUMLU benchmark](https://github.com/huggingface/lighteval/issues/577) | 10 | 2025-02-19 | 2025-05-15 |
-| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 13 | 2026-11-02 | 2026-12-23 |
 | microsoft/markitdown | Python | [Support for .doc extensions](https://github.com/microsoft/markitdown/issues/23) | 17 | 2024-12-14 | 2026-12-19 |
 | microsoft/markitdown | Python | [LLM Integration](https://github.com/microsoft/markitdown/issues/12) | 17 | 2024-12-13 | 2026-06-08 |
 | microsoft/data-formulator | Python | [Create new data loaders to different resources](https://github.com/microsoft/data-formulator/issues/156) | 20 | 2025-05-13 | 2026-12-07 |
+| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 22 | 2026-11-02 | 2026-12-24 |
 | huggingface/optimum | Python | [Community contribution - `BetterTransformer` integration for more models!](https://github.com/huggingface/optimum/issues/488) | 27 | 2022-11-18 | 2026-09-09 |
 | microsoft/TRELLIS | Python | [Can this be used commercially?](https://github.com/microsoft/TRELLIS/issues/41) | 30 | 2024-12-09 | 2025-10-18 |
 | microsoft/autogen | Python | [Get current message thread from a group chat team.](https://github.com/microsoft/autogen/issues/6085) | 32 | 2025-03-24 | 2026-09-01 |
