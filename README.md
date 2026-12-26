@@ -167,10 +167,10 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/aspire | C# | [Provide CSV export option in dashboard console logs](https://github.com/microsoft/aspire/issues/11121) | 3 | 2025-08-26 | 2026-07-04 |
 | microsoft/micronaire | C# | [Add alternatives to Azure OpenAI models](https://github.com/microsoft/micronaire/issues/9) | 3 | 2024-10-04 | 2026-11-28 |
 | microsoft/TinyBlazorAdmin | C# | ["Use This Template" Button missing for me](https://github.com/microsoft/TinyBlazorAdmin/issues/96) | 3 | 2022-12-25 | 2022-12-25 |
-| microsoft/Power-Fx | C# | [Add more .txt tests](https://github.com/microsoft/Power-Fx/issues/283) | 3 | 2022-04-07 | 2026-12-25 |
 | microsoft/qsharp-compiler | C# | [Code actions for wrong capitalization](https://github.com/microsoft/qsharp-compiler/issues/205) | 3 | 2019-10-17 | 2020-10-30 |
 | microsoft/qsharp-runtime | C# | [Allow QCTraceSimulator to be passed a PRNG seed](https://github.com/microsoft/qsharp-runtime/issues/30) | 3 | 2019-07-24 | 2019-08-02 |
 | microsoft/qsharp-compiler | C# | [Adding textDocument\foldingRange support for the language server](https://github.com/microsoft/qsharp-compiler/issues/66) | 3 | 2019-07-22 | 2021-02-12 |
+| microsoft/Power-Fx | C# | [Add more .txt tests](https://github.com/microsoft/Power-Fx/issues/283) | 4 | 2022-04-07 | 2026-12-26 |
 | microsoft/Partner-Center-PowerShell | C# | [CSP integration sandbox](https://github.com/microsoft/Partner-Center-PowerShell/issues/328) | 4 | 2020-08-31 | 2021-08-30 |
 | microsoft/AdaptiveCards | C# | [Should unknown styles throw warnings?](https://github.com/microsoft/AdaptiveCards/issues/2780) | 5 | 2019-04-26 | 2021-11-08 |
 | microsoft/micronaire | C# | [Document Build/Deployment Process](https://github.com/microsoft/micronaire/issues/8) | 6 | 2024-10-04 | 2024-10-15 |
@@ -212,13 +212,13 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/react-native-windows | C++ | [Add Windows as a platform filter to redesigned RNTester](https://github.com/microsoft/react-native-windows/issues/6314) | 1 | 2020-10-23 | 2024-10-04 |
 | microsoft/MSIX-PackageSupportFramework | C++ | [config.json is too generic of a name and results in conflicts with exising software](https://github.com/microsoft/MSIX-PackageSupportFramework/issues/68) | 1 | 2019-06-03 | 2020-08-25 |
 | microsoft/cppgraphqlgen | C++ | [Suggestion:  Clearer schemagen error messages](https://github.com/microsoft/cppgraphqlgen/issues/300) | 2 | 2024-05-28 | 2026-12-03 |
-| microsoft/react-native-windows | C++ | [Add E2E Snapshot Tests for TouchableHighlight](https://github.com/microsoft/react-native-windows/issues/11310) | 2 | 2023-02-27 | 2026-11-16 |
 | microsoft/react-native-windows | C++ | [Support Platform.constants['Release']](https://github.com/microsoft/react-native-windows/issues/11012) | 2 | 2022-12-15 | 2026-01-14 |
 | microsoft/glTF-SDK | C++ | [Missing cmake documentation](https://github.com/microsoft/glTF-SDK/issues/70) | 2 | 2021-01-10 | 2024-09-04 |
 | microsoft/Azure-Kinect-Sensor-SDK | C++ | [SDK should detect and gracefully fail on CPUs that do not support SSE 4.1](https://github.com/microsoft/Azure-Kinect-Sensor-SDK/issues/324) | 2 | 2019-05-03 | 2019-11-09 |
 | microsoft/glTF-SDK | C++ | [<unordered_set> is used for extensionsUsed/Required leading to slightly different output on different platforms](https://github.com/microsoft/glTF-SDK/issues/39) | 2 | 2019-04-17 | 2024-09-04 |
 | microsoft/Azure-Kinect-Sensor-SDK | C++ | [Add a structure in the API for BGRA pixel definition](https://github.com/microsoft/Azure-Kinect-Sensor-SDK/issues/146) | 2 | 2019-03-14 | 2023-04-14 |
 | microsoft/Extensible-Storage-Engine | C++ | [Give list of small features and/or bugs that community developers could try out.](https://github.com/microsoft/Extensible-Storage-Engine/issues/28) | 3 | 2023-03-25 | 2023-03-26 |
+| microsoft/react-native-windows | C++ | [Add E2E Snapshot Tests for TouchableHighlight](https://github.com/microsoft/react-native-windows/issues/11310) | 3 | 2023-02-27 | 2026-12-26 |
 | microsoft/llvm-mctoll | C++ | [Unable to raise arm binary containing an array](https://github.com/microsoft/llvm-mctoll/issues/170) | 3 | 2022-05-19 | 2022-05-23 |
 | microsoft/glTF-SDK | C++ | [Deserialize raises GLTFException: Unknown Schema uri glTFProperty.schema.jso](https://github.com/microsoft/glTF-SDK/issues/72) | 3 | 2021-02-13 | 2024-09-04 |
 | microsoft/llvm-mctoll | C++ | [Failure to raise binaries of Csmith-generated sources](https://github.com/microsoft/llvm-mctoll/issues/166) | 4 | 2022-02-18 | 2022-02-28 |
@@ -244,7 +244,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | godotengine/emacs-gdscript-mode | Emacs Lisp | [Buffer does not revert or update instantly after formatting buffer](https://github.com/godotengine/emacs-gdscript-mode/issues/88) | 3 | 2020-09-03 | 2020-09-10 |
 | godotengine/godot-benchmarks | GDScript | [[Call to Action] Benchmarks for the benchmark server](https://github.com/godotengine/godot-benchmarks/issues/36) | 5 | 2023-10-13 | 2024-06-24 |
 | godotengine/godot-benchmarks | GDScript | [[TRACKER] Benchmarks to create](https://github.com/godotengine/godot-benchmarks/issues/11) | 11 | 2022-08-09 | 2024-04-30 |
-| microsoft/brewlet | Go | [[Feature]: Add a .NET producer for Brewlet OCI applications](https://github.com/microsoft/brewlet/issues/519) | 0 | 2026-12-20 | 2026-12-25 |
 | microsoft/retina | Go | [Remove the Global Logger](https://github.com/microsoft/retina/issues/585) | 0 | 2024-08-07 | 2025-01-24 |
 | microsoft/go-mssqldb | Go | [ColumnType methods panic when unsupported](https://github.com/microsoft/go-mssqldb/issues/31) | 0 | 2022-05-31 | 2023-05-22 |
 | microsoft/ethr | Go | [Add support for HTTP latency testing](https://github.com/microsoft/ethr/issues/58) | 0 | 2018-12-28 | 2018-12-28 |
@@ -331,7 +330,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | mattermost/mattermost-plugin-github | Go | [Show author of PR/issue in link tooltip](https://github.com/mattermost/mattermost-plugin-github/issues/439) | 2 | 2021-04-22 | 2024-11-26 |
 | mattermost/mattermost-plugin-github | Go | [Support filtering of repositories in RHS](https://github.com/mattermost/mattermost-plugin-github/issues/265) | 2 | 2020-05-13 | 2026-02-17 |
 | mattermost/mattermost-plugin-mscalendar | Go | [Improve Daily Summary weekday setup](https://github.com/mattermost/mattermost-plugin-mscalendar/issues/56) | 2 | 2020-03-16 | 2021-10-02 |
-| microsoft/TypeScript | Go | [Incorrect error message when ASI errors involve a nonstandard newline](https://github.com/microsoft/TypeScript/issues/65433) | 3 | 2026-11-10 | 2026-11-17 |
+| microsoft/brewlet | Go | [[Feature]: Add a .NET producer for Brewlet OCI applications](https://github.com/microsoft/brewlet/issues/519) | 3 | 2026-12-20 | 2026-12-26 |
 | hashicorp/terraform-provider-aws | Go | [r/aws_guardduty_publishing_destination: Add `expected_bucket_owner`](https://github.com/hashicorp/terraform-provider-aws/issues/51031) | 3 | 2026-11-16 | 2026-11-29 |
 | hashicorp/terraform-provider-aws | Go | [data/aws_bedrock_foundation_model: modelLifecycle attribute not exposed](https://github.com/hashicorp/terraform-provider-aws/issues/47779) | 3 | 2026-05-06 | 2026-05-31 |
 | hashicorp/terraform-provider-aws | Go | [aws_fms_policy resource_tag_logical_operator not correctly displaying diff during a plan](https://github.com/hashicorp/terraform-provider-aws/issues/47771) | 3 | 2026-05-05 | 2026-10-15 |
@@ -365,6 +364,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | mattermost/mattermost-plugin-nps | Go | [JS error when telling Surveybot to disable the survey on old post](https://github.com/mattermost/mattermost-plugin-nps/issues/81) | 3 | 2020-11-29 | 2021-10-02 |
 | mattermost/mattermost-plugin-zoom | Go | [Synch Status: When on a Zoom call, show as “Busy”](https://github.com/mattermost/mattermost-plugin-zoom/issues/170) | 3 | 2020-10-02 | 2022-06-13 |
 | mattermost/mattermost-plugin-github | Go | [Register autolinks for GitHub URLs](https://github.com/mattermost/mattermost-plugin-github/issues/269) | 3 | 2020-05-13 | 2021-10-02 |
+| microsoft/TypeScript | Go | [Incorrect error message when ASI errors involve a nonstandard newline](https://github.com/microsoft/TypeScript/issues/65433) | 4 | 2026-11-10 | 2026-12-26 |
 | microsoft/retina | Go | [Pod level metrics for drop may miss localCtx labels](https://github.com/microsoft/retina/issues/80) | 4 | 2024-03-20 | 2026-12-16 |
 | hashicorp/terraform-provider-aws | Go | [`aws_backup_selection`: Clarify interaction between `resources` and `selection_tag` when `resources` includes a wildcard](https://github.com/hashicorp/terraform-provider-aws/issues/49829) | 4 | 2026-09-03 | 2026-11-29 |
 | hashicorp/terraform-provider-aws | Go | [aws_s3tables_table_replication: Create fails with "A version token is not specified"](https://github.com/hashicorp/terraform-provider-aws/issues/46675) | 4 | 2026-02-26 | 2026-10-15 |
@@ -499,7 +499,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/FLAML | Jupyter Notebook | [support anomaly detection](https://github.com/microsoft/FLAML/issues/413) | 4 | 2022-01-19 | 2026-07-01 |
 | microsoft/FLAML | Jupyter Notebook | [how to pass categorical features names or indices to learner](https://github.com/microsoft/FLAML/issues/805) | 5 | 2022-11-08 | 2023-11-16 |
 | microsoft/QuantumKatas | Jupyter Notebook | [Fix math mode rendering in browser](https://github.com/microsoft/QuantumKatas/issues/809) | 5 | 2022-07-28 | 2022-08-05 |
-| cncf/landscape-graph | Jupyter Notebook | [Implement autogenerated mocks for GraphQL API from schema](https://github.com/cncf/landscape-graph/issues/103) | 5 | 2022-09-03 | 2026-10-01 |
+| cncf/landscape-graph | Jupyter Notebook | [Implement autogenerated mocks for GraphQL API from schema](https://github.com/cncf/landscape-graph/issues/103) | 6 | 2022-09-03 | 2026-12-26 |
 | microsoft/QuantumKatas | Jupyter Notebook | [Improve error messaging for the katas that allow it](https://github.com/microsoft/QuantumKatas/issues/176) | 7 | 2019-10-01 | 2020-10-05 |
 | cncf/landscape-graph | Jupyter Notebook | [Create documentation site (GitHub Pages or Netlify) using Docusaurus](https://github.com/cncf/landscape-graph/issues/97) | 7 | 2022-08-20 | 2025-01-23 |
 | microsoft/lida | Jupyter Notebook | [Evaluation of HF Models with LIDA](https://github.com/microsoft/lida/issues/41) | 9 | 2023-09-18 | 2024-03-19 |
@@ -662,8 +662,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/optimum | Python | [Community contribution - `BetterTransformer` integration for more models!](https://github.com/huggingface/optimum/issues/488) | 27 | 2022-11-18 | 2026-09-09 |
 | microsoft/TRELLIS | Python | [Can this be used commercially?](https://github.com/microsoft/TRELLIS/issues/41) | 30 | 2024-12-09 | 2025-10-18 |
 | microsoft/autogen | Python | [Get current message thread from a group chat team.](https://github.com/microsoft/autogen/issues/6085) | 32 | 2025-03-24 | 2026-09-01 |
-| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 34 | 2026-11-02 | 2026-12-25 |
 | microsoft/TRELLIS | Python | [How to generate 3D assets with more number of faces?](https://github.com/microsoft/TRELLIS/issues/58) | 34 | 2024-12-12 | 2025-01-25 |
+| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 46 | 2026-11-02 | 2026-12-26 |
 | microsoft/TRELLIS | Python | [Setting Up Trellis on Windows](https://github.com/microsoft/TRELLIS/issues/3) | 53 | 2024-12-06 | 2025-11-02 |
 | huggingface/peft | Python | [Comparison of Different Fine-Tuning Techniques for Conversational AI](https://github.com/huggingface/peft/issues/2310) | 187 | 2025-01-07 | 2026-12-23 |
 | microsoft/QuantumLibraries | Q# | [Constant-depth FANOUT circuit](https://github.com/microsoft/QuantumLibraries/issues/334) | 0 | 2020-09-30 | 2020-10-02 |
