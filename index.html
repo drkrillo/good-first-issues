@@ -87,7 +87,8 @@
         }
 
         #searchBox,
-        #languageFilter {
+        #languageFilter,
+        #recencyFilter {
             padding: 9px 13px;
             font-size: 14px;
             border: 1px solid var(--input-border);
@@ -98,7 +99,8 @@
         }
 
         #searchBox:focus-visible,
-        #languageFilter:focus-visible {
+        #languageFilter:focus-visible,
+        #recencyFilter:focus-visible {
             outline: none;
             border-color: var(--focus-ring);
             box-shadow: 0 0 0 3px var(--focus-glow);
@@ -109,7 +111,8 @@
             min-width: 160px;
         }
 
-        #languageFilter {
+        #languageFilter,
+        #recencyFilter {
             flex: 0 1 180px;
         }
 
@@ -223,6 +226,13 @@
             <option value="">All languages</option>
         </select>
 
+        <select id="recencyFilter" aria-label="Filter by recent activity">
+            <option value="">Any time</option>
+            <option value="30">30 days</option>
+            <option value="182">6 months</option>
+            <option value="365">1 year</option>
+        </select>
+
     </div>
 
     <div class="table-wrapper">
@@ -235,6 +245,7 @@
     let issuesData = []
     let currentSearch = "";
     let currentLanguage = "";
+    let currentMaxAgeDays = "";
     let sortColumn = null;
     let sortDir = "desc";
 
@@ -251,6 +262,7 @@
     const $ = (id) => document.getElementById(id);
     const searchBox = $("searchBox");
     const languageFilter = $("languageFilter");
+    const recencyFilter = $("recencyFilter");
     const table = $("issuesTable");
 
     function handleSort(column) {
@@ -366,6 +378,20 @@
             });
         }
 
+        if (currentMaxAgeDays !== "") {
+            const days = Number(currentMaxAgeDays);
+            const cutoff = new Date();
+            cutoff.setHours(0, 0, 0, 0);
+            cutoff.setDate(cutoff.getDate() - days);
+            const updatedIdx = getColumnIndex(header, "updated_at");
+            rows = rows.filter(row => {
+                const value = row[updatedIdx];
+                if (!value) return false;
+                const updated = new Date(value + "T00:00:00");
+                return updated >= cutoff;
+            });
+        }
+
         if (sortColumn) {
             const sortIdx = getColumnIndex(header, sortColumn);
             const col = COLUMNS.find(c => c.key === sortColumn);
@@ -389,6 +415,12 @@
 
     languageFilter.addEventListener("change", () => {
         currentLanguage = languageFilter.value;
+
+        updateTable();
+    })
+
+    recencyFilter.addEventListener("change", () => {
+        currentMaxAgeDays = recencyFilter.value;
 
         updateTable();
     })
