@@ -90,7 +90,6 @@ microsoft/MixedReality-GraphicsTools-Unity,C#,UV flips up and down on HoloLens2 
 microsoft/Power-Fx,C#,Update function,https://github.com/microsoft/Power-Fx/issues/1000,2,,2023-01-18,2026-05-14
 microsoft/Power-Fx,C#,Better error message on missing field,https://github.com/microsoft/Power-Fx/issues/389,2,,2022-05-12,2022-05-30
 microsoft/AttackSurfaceAnalyzer,C#,Bump Bootstrap to 5.x,https://github.com/microsoft/AttackSurfaceAnalyzer/issues/650,2,bug,2022-04-16,2022-11-17
-microsoft/Power-Fx,C#,Add more .txt tests,https://github.com/microsoft/Power-Fx/issues/283,2,,2022-04-07,2026-02-26
 microsoft/qsharp-runtime,C#,Remove binaries in `src/Simulation/Native/` (`*_test` files),https://github.com/microsoft/qsharp-runtime/issues/959,2,maintenance,2022-03-04,2023-11-08
 microsoft/microsoft-performance-toolkit-sdk,C#,Create a dotnet template for creating a new Plugin,https://github.com/microsoft/microsoft-performance-toolkit-sdk/issues/190,2,,2022-02-04,2022-02-04
 microsoft/AzUrlShortener,C#,Move code to be more OO,https://github.com/microsoft/AzUrlShortener/issues/267,2,enhancement; help wanted; Serverless-Backend,2021-03-05,2024-12-23
@@ -103,6 +102,7 @@ microsoft/Partner-Smart-Office,C#,Access issue,https://github.com/microsoft/Part
 microsoft/aspire,C#,Provide CSV export option in dashboard console logs,https://github.com/microsoft/aspire/issues/11121,3,help wanted; area-dashboard,2025-08-26,2026-07-04
 microsoft/micronaire,C#,Add alternatives to Azure OpenAI models,https://github.com/microsoft/micronaire/issues/9,3,enhancement,2024-10-04,2026-11-28
 microsoft/TinyBlazorAdmin,C#,"""Use This Template"" Button missing for me",https://github.com/microsoft/TinyBlazorAdmin/issues/96,3,documentation,2022-12-25,2022-12-25
+microsoft/Power-Fx,C#,Add more .txt tests,https://github.com/microsoft/Power-Fx/issues/283,3,,2022-04-07,2026-12-25
 microsoft/qsharp-compiler,C#,Code actions for wrong capitalization,https://github.com/microsoft/qsharp-compiler/issues/205,3,enhancement; help wanted; area: editor,2019-10-17,2020-10-30
 microsoft/qsharp-runtime,C#,Allow QCTraceSimulator to be passed a PRNG seed,https://github.com/microsoft/qsharp-runtime/issues/30,3,enhancement,2019-07-24,2019-08-02
 microsoft/qsharp-compiler,C#,Adding textDocument\foldingRange support for the language server,https://github.com/microsoft/qsharp-compiler/issues/66,3,feature,2019-07-22,2021-02-12
@@ -121,7 +121,6 @@ microsoft/qsharp-compiler,C#,Use consistent tags in documentation comments,https
 microsoft/snmalloc,C++,Implement accurate size storage for Windows `_msize` and `_recalloc`,https://github.com/microsoft/snmalloc/issues/786,0,enhancement,2025-07-02,2025-07-02
 microsoft/WindowsAppSDK,C++,Provide a machine readable releases.json with EOL dates ,https://github.com/microsoft/WindowsAppSDK/issues/4314,0,feature proposal,2024-04-08,2025-06-17
 microsoft/machnet,C++,Merge `jring_bench` and `jring2_bench` apps.,https://github.com/microsoft/machnet/issues/11,0,,2023-10-04,2023-10-04
-microsoft/react-native-windows,C++,Add E2E Snapshot Tests for View,https://github.com/microsoft/react-native-windows/issues/11313,0,enhancement; Area: Tests; Area: View Style Props; Area: Fabric; Area: Paper; Old Architecture; New Architecture; Area: View; Workstream: Test Coverage,2023-02-27,2025-06-04
 microsoft/CLRInstrumentationEngine,C++,DebugWait variable should check on the value of the variable,https://github.com/microsoft/CLRInstrumentationEngine/issues/496,0,bug,2022-03-23,2022-03-23
 microsoft/CLRInstrumentationEngine,C++,Make MicrosoftInstrumentationEngine_FileLogPath smarter ,https://github.com/microsoft/CLRInstrumentationEngine/issues/486,0,suggestion,2022-03-17,2022-03-17
 microsoft/Microsoft-UI-UIAutomation,C++,UiaArray should have a constructor which takes a begin iterator and an end iterator,https://github.com/microsoft/Microsoft-UI-UIAutomation/issues/75,0,,2021-04-28,2021-04-28
@@ -135,6 +134,7 @@ microsoft/react-native-windows,C++,Add Functional Tests for Touchable Highlight,
 microsoft/react-native-windows,C++,Add Functional Tests for Text Component,https://github.com/microsoft/react-native-windows/issues/12464,1,enhancement; Area: Tests; Area: Fabric; New Architecture; Workstream: Test Coverage,2023-11-29,2025-04-01
 microsoft/react-native-windows,C++,Add Functional Tests for Switch Component,https://github.com/microsoft/react-native-windows/issues/12463,1,enhancement; Area: Tests; Area: Fabric; New Architecture; Workstream: Test Coverage,2023-11-29,2025-04-17
 microsoft/react-native-windows,C++,Add Functional Tests for ScrollView Component,https://github.com/microsoft/react-native-windows/issues/12462,1,enhancement; Area: Tests; Area: Fabric; New Architecture; Workstream: Test Coverage,2023-11-29,2025-04-01
+microsoft/react-native-windows,C++,Add E2E Snapshot Tests for View,https://github.com/microsoft/react-native-windows/issues/11313,1,enhancement; Area: Tests; Area: View Style Props; Area: Fabric; Area: Paper; Old Architecture; New Architecture; Area: View; Workstream: Test Coverage,2023-02-27,2026-12-25
 microsoft/react-native-windows,C++,Add E2E Snapshot Tests for TouchableWithoutFeedback,https://github.com/microsoft/react-native-windows/issues/11312,1,enhancement; Area: Tests; Area: Fabric; Area: TouchableWithoutFeedback; New Architecture; Workstream: Test Coverage,2023-02-27,2025-05-06
 microsoft/react-native-windows,C++,Add E2E Snapshot Tests for TouchableOpacity,https://github.com/microsoft/react-native-windows/issues/11311,1,enhancement; Area: Tests; Area: Fabric; Area: TouchableOpacity; New Architecture; Workstream: Test Coverage,2023-02-27,2025-05-06
 microsoft/react-native-windows,C++,Add E2E Snapshot Tests for TextInput,https://github.com/microsoft/react-native-windows/issues/11309,1,enhancement; Area: Tests; Area: TextInput; Area: Fabric; New Architecture; Workstream: Test Coverage,2023-02-27,2025-05-06
@@ -179,6 +179,7 @@ godotengine/emacs-gdscript-mode,Emacs Lisp,Rewrite gdscript-imenu to provide GDS
 godotengine/emacs-gdscript-mode,Emacs Lisp,Buffer does not revert or update instantly after formatting buffer,https://github.com/godotengine/emacs-gdscript-mode/issues/88,3,bug,2020-09-03,2020-09-10
 godotengine/godot-benchmarks,GDScript,[Call to Action] Benchmarks for the benchmark server,https://github.com/godotengine/godot-benchmarks/issues/36,5,enhancement,2023-10-13,2024-06-24
 godotengine/godot-benchmarks,GDScript,[TRACKER] Benchmarks to create,https://github.com/godotengine/godot-benchmarks/issues/11,11,enhancement,2022-08-09,2024-04-30
+microsoft/brewlet,Go,[Feature]: Add a .NET producer for Brewlet OCI applications,https://github.com/microsoft/brewlet/issues/519,0,enhancement; help wanted,2026-12-20,2026-12-25
 microsoft/retina,Go,Remove the Global Logger,https://github.com/microsoft/retina/issues/585,0,type/enhancement; help wanted; lang/go; priority/2; scope/S,2024-08-07,2025-01-24
 microsoft/go-mssqldb,Go,ColumnType methods panic when unsupported,https://github.com/microsoft/go-mssqldb/issues/31,0,bug,2022-05-31,2023-05-22
 microsoft/ethr,Go,Add support for HTTP latency testing,https://github.com/microsoft/ethr/issues/58,0,,2018-12-28,2018-12-28
@@ -385,11 +386,11 @@ microsoft/lst-bench,Java,Update Build Workflow to Trigger Python Tests for new P
 microsoft/lst-bench,Java,Dump experiment parameter values in telemetry payload,https://github.com/microsoft/lst-bench/issues/9,0,enhancement,2023-05-02,2023-05-02
 microsoft/XStudio,Java,Could Hydra Lab add an icon aside the private device/agent?,https://github.com/microsoft/XStudio/issues/345,0,enhancement; help wanted,2023-03-08,2023-07-10
 microsoft/entref-spring-boot,Java,Require AAD and API env variables to be set on production build of UI,https://github.com/microsoft/entref-spring-boot/issues/26,0,enhancement; User Interface,2018-12-11,2019-01-02
-microsoft/build-server-for-gradle,Java,Consider using the TestKit to do cross version tests,https://github.com/microsoft/build-server-for-gradle/issues/151,1,enhancement; help wanted; ai-triaged,2024-06-12,2025-11-18
 microsoft/build-server-for-gradle,Java,Remove getSourceCompatibility() and getTargetCompatibility(),https://github.com/microsoft/build-server-for-gradle/issues/112,1,enhancement; ai-triaged,2023-12-05,2025-11-18
 microsoft/build-server-for-gradle,Java,Use URIBuilder to add query paramaters.,https://github.com/microsoft/build-server-for-gradle/issues/52,1,enhancement; engineering; ai-triaged,2023-07-21,2026-07-28
 microsoft/lst-bench,Java,Make telemetry capture/writing thread-safe.,https://github.com/microsoft/lst-bench/issues/28,1,java,2023-05-16,2023-05-17
 microsoft/copilot-for-eclipse,Java,The Copilot Chat view retains file context even after the file is closed,https://github.com/microsoft/copilot-for-eclipse/issues/277,2,bug; help wanted,2026-06-05,2026-12-02
+microsoft/build-server-for-gradle,Java,Consider using the TestKit to do cross version tests,https://github.com/microsoft/build-server-for-gradle/issues/151,2,enhancement; help wanted; ai-triaged,2024-06-12,2026-12-25
 microsoft/typespec,Java,testing: expectDiagnostics() should provide an option to ignore ordering,https://github.com/microsoft/typespec/issues/5818,4,feature; triaged:core; compiler:core,2025-01-30,2026-12-14
 microsoft/typespec,Java,JetBrains IDEs Plugin,https://github.com/microsoft/typespec/issues/3304,4,feature; ide; triaged:core,2024-05-08,2025-04-15
 microsoft/gctoolkit,Java,"Remove if(""Finished"") when we start collecting this information",https://github.com/microsoft/gctoolkit/issues/152,9,enhancement,2021-10-25,2026-02-26
@@ -416,7 +417,7 @@ layer5io/layer5,JavaScript,[Screenshots] Cloudevents under 'How it Works See It 
 layer5io/layer5,JavaScript,[Visual Design] New Recognition Badge: Event Evangelist Badge,https://github.com/layer5io/layer5/issues/4809,17,kind/enhancement; help wanted; hacktoberfest; area/community; type/ux; issue/remind; figma; type/visual design,2023-08-31,2026-04-25
 layer5io/layer5,JavaScript,[Screenshots] Cilium under 'How it Works See It in Action' section,https://github.com/layer5io/layer5/issues/4868,18,help wanted,2023-09-07,2026-09-11
 layer5io/layer5-academy,JavaScript,[Docs] Convert meshery design image to embedded meshery design,https://github.com/layer5io/layer5-academy/issues/32,21,help wanted,2025-07-25,2026-11-20
-layer5io/layer5,JavaScript,[Screenshots] Devstream under 'How it Works See It in Action' section,https://github.com/layer5io/layer5/issues/4887,34,help wanted; issue/remind,2023-09-07,2026-12-19
+layer5io/layer5,JavaScript,[Screenshots] Devstream under 'How it Works See It in Action' section,https://github.com/layer5io/layer5/issues/4887,34,help wanted; issue/remind,2023-09-07,2026-12-25
 layer5io/layer5,JavaScript,[UX] Visual Design needed for incorporation of Writing Program into Internship Programs page,https://github.com/layer5io/layer5/issues/4918,39,kind/enhancement; help wanted; hacktoberfest; type/ux; figma; type/visual design,2023-09-15,2026-05-15
 cncf/landscape-graph,Jupyter Notebook,Create full-text indices (Lucene) for relationships' properties,https://github.com/cncf/landscape-graph/issues/20,0,help wanted,2022-04-17,2022-04-21
 microsoft/lida,Jupyter Notebook,Dockerfile and docker-compose,https://github.com/microsoft/lida/issues/26,1,help wanted,2023-08-30,2023-11-17
@@ -462,16 +463,16 @@ hashicorp/waypoint-examples,PHP,Add Elixir Phoenix example,https://github.com/ha
 godotengine/godot-asset-library,PHP,"Sanitize inputs for Asset data/fields, like URLs",https://github.com/godotengine/godot-asset-library/issues/204,5,bug; topic:backend,2020-03-08,2021-11-03
 microsoft/containers-toolkit,PowerShell,Install commands uninstall and reinstall the tool even it exists,https://github.com/microsoft/containers-toolkit/issues/20,0,enhancement,2024-05-29,2025-01-30
 microsoft/CSS-Exchange,PowerShell,TLS / EP settings script,https://github.com/microsoft/CSS-Exchange/issues/2034,0,help wanted; New Tool Request; Awaiting feedback; Triage,2024-03-08,2024-12-10
-microsoft/CSS-Exchange,PowerShell,[Work Item] VSSTester Script updates,https://github.com/microsoft/CSS-Exchange/issues/1961,0,help wanted; Backups; Databases; Work Item; Triage,2024-01-29,2025-01-07
 microsoft/CSS-Exchange,PowerShell,[Work Item] Create a Shared Function(s) for displaying object in a common format to avoid lots of lines of code/code changes,https://github.com/microsoft/CSS-Exchange/issues/1773,0,Work Item,2023-07-21,2024-04-17
-microsoft/CSS-Exchange,PowerShell,[Work Item] Add Script for Checking Time Zone Settings against a computer.,https://github.com/microsoft/CSS-Exchange/issues/1672,0,help wanted; New Tool Request; Work Item,2023-04-19,2024-12-10
 microsoft/PowerShellForGitHub,PowerShell,Code of Conduct API preview is being deprecated,https://github.com/microsoft/PowerShellForGitHub/issues/343,0,up for grabs; help wanted; api-repositories,2021-10-07,2021-10-07
 microsoft/PowerShellForGitHub,PowerShell,Update New-GitHubRepositoryBranchProtectionRule parameters to match those of New-GitHubRepositoryBranchPatternProtectionRule,https://github.com/microsoft/PowerShellForGitHub/issues/320,0,up for grabs; help wanted; technical debt,2021-03-23,2021-05-10
 microsoft/PSRule.Rules.Kubernetes,PowerShell,Add helm chart validation example,https://github.com/microsoft/PSRule.Rules.Kubernetes/issues/48,0,help wanted; documentation,2020-05-01,2020-05-01
 microsoft/AzureAutomation-Account-Modules-Update,PowerShell,"404 Error when updating ""AzureRM.Subscription  0.2.1-preview"" module",https://github.com/microsoft/AzureAutomation-Account-Modules-Update/issues/12,0,help wanted,2019-06-11,2019-06-13
 microsoft/AzureAutomation-Account-Modules-Update,PowerShell,Fails/ Loops if Run As Account is broken/ not sufficient permissions,https://github.com/microsoft/AzureAutomation-Account-Modules-Update/issues/3,0,help wanted,2019-02-20,2019-05-04
 microsoft/adfsToolbox,PowerShell,"Do farm behavior level validation before allowing ""*"" for -Server",https://github.com/microsoft/adfsToolbox/issues/31,0,help wanted; eventsModule,2018-08-15,2018-08-15
+microsoft/CSS-Exchange,PowerShell,[Work Item] VSSTester Script updates,https://github.com/microsoft/CSS-Exchange/issues/1961,1,help wanted; Backups; Databases; Work Item; Triage,2024-01-29,2026-12-25
 microsoft/CSS-Exchange,PowerShell,[Work Item] Check TLS settings against any computer,https://github.com/microsoft/CSS-Exchange/issues/1738,1,Work Item,2023-06-12,2026-08-07
+microsoft/CSS-Exchange,PowerShell,[Work Item] Add Script for Checking Time Zone Settings against a computer.,https://github.com/microsoft/CSS-Exchange/issues/1672,1,help wanted; New Tool Request; Work Item,2023-04-19,2026-12-25
 microsoft/Requirements,PowerShell,Replace `Import-Module` and `.` with `using module`,https://github.com/microsoft/Requirements/issues/55,1,enhancement; help wanted,2019-11-27,2020-02-10
 microsoft/Requirements,PowerShell,Configure PSScriptAnalyzerSettings to use consistent indentation,https://github.com/microsoft/Requirements/issues/39,1,bug; help wanted,2019-09-21,2019-09-25
 microsoft/hve-core,PowerShell,docs: Update stale documentation - docs/planning/brds/sssc-planner-security-brd.md,https://github.com/microsoft/hve-core/issues/2912,2,documentation; needs-triage; stale-docs; automated,2026-09-14,2026-11-07
@@ -577,7 +578,7 @@ microsoft/pvscbot,Python,"When an issue is closed, remove ""info needed""",https
 huggingface/lighteval,Python,[FT] Manage script and language in the Language enum,https://github.com/huggingface/lighteval/issues/745,5,feature,2025-05-19,2026-12-22
 huggingface/nanotron,Python,[Unit Test] Add unit tests for DistributedTrainer,https://github.com/huggingface/nanotron/issues/90,5,help wanted; High Priority,2024-03-02,2024-03-03
 huggingface/nanotron,Python,[Feature] Use CUDA event for measuring elasped time,https://github.com/huggingface/nanotron/issues/88,5,enhancement; help wanted,2024-03-02,2026-11-17
-microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,5,,2026-09-04,2026-12-07
+microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,5,,2026-09-04,2026-12-25
 huggingface/lighteval,Python,[FT] showing count in Markdown summary table,https://github.com/huggingface/lighteval/issues/804,6,feature,2025-06-09,2026-11-05
 huggingface/lighteval,Python,[BUG] custom model docs don't run: missing imports,https://github.com/huggingface/lighteval/issues/760,6,bug; documentation,2025-05-21,2026-10-14
 huggingface/lighteval,Python,Append revision to filepath in `--output_dir`?,https://github.com/huggingface/lighteval/issues/56,6,feature; science-team,2024-02-26,2026-08-30
@@ -593,10 +594,10 @@ huggingface/lighteval,Python,[EVAL] Add TUMLU benchmark,https://github.com/huggi
 microsoft/markitdown,Python,Support for .doc extensions,https://github.com/microsoft/markitdown/issues/23,17,enhancement; open for contribution,2024-12-14,2026-12-19
 microsoft/markitdown,Python,LLM Integration,https://github.com/microsoft/markitdown/issues/12,17,enhancement,2024-12-13,2026-06-08
 microsoft/data-formulator,Python,Create new data loaders to different resources,https://github.com/microsoft/data-formulator/issues/156,20,help wanted,2025-05-13,2026-12-07
-microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,22,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2026-12-24
 huggingface/optimum,Python,Community contribution - `BetterTransformer` integration for more models!,https://github.com/huggingface/optimum/issues/488,27,,2022-11-18,2026-09-09
 microsoft/TRELLIS,Python,Can this be used commercially?,https://github.com/microsoft/TRELLIS/issues/41,30,,2024-12-09,2025-10-18
 microsoft/autogen,Python,Get current message thread from a group chat team.,https://github.com/microsoft/autogen/issues/6085,32,help wanted; proj-agentchat,2025-03-24,2026-09-01
+microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,34,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2026-12-25
 microsoft/TRELLIS,Python,How to generate 3D assets with more number of faces?,https://github.com/microsoft/TRELLIS/issues/58,34,,2024-12-12,2025-01-25
 microsoft/TRELLIS,Python,Setting Up Trellis on Windows,https://github.com/microsoft/TRELLIS/issues/3,53,,2024-12-06,2025-11-02
 huggingface/peft,Python,Comparison of Different Fine-Tuning Techniques for Conversational AI,https://github.com/huggingface/peft/issues/2310,187,help wanted; contributions-welcome,2025-01-07,2026-12-23
@@ -611,6 +612,7 @@ microsoft/demikernel,Rust,[pdpix] Provide an Implementation for `getsockname()`,
 microsoft/demikernel,Rust,[inetstack] Compute Default MSS from MTU,https://github.com/microsoft/demikernel/issues/221,0,bug; confirmed,2021-12-30,2024-10-02
 microsoft/com-rs,Rust,Add v0.3 Changelog,https://github.com/microsoft/com-rs/issues/170,0,documentation,2020-10-07,2020-10-07
 microsoft/com-rs,Rust,Switch `ClassAllocation`'s debug implementation to show the inner class's debug output,https://github.com/microsoft/com-rs/issues/169,0,enhancement,2020-09-07,2020-10-07
+microsoft/windows-drivers-rs,Rust,`cargo wdk build` fails to package drivers with a custom lib name,https://github.com/microsoft/windows-drivers-rs/issues/791,1,,2026-12-25,2026-12-25
 microsoft/aici,Rust,add more lr grammars,https://github.com/microsoft/aici/issues/58,1,,2024-02-12,2024-02-12
 microsoft/aici,Rust,add samples to jsctrl readme,https://github.com/microsoft/aici/issues/33,1,,2024-01-19,2024-03-11
 microsoft/demikernel,Rust,[build] Support C Format Checking on Windows Build System,https://github.com/microsoft/demikernel/issues/388,1,bug; confirmed,2022-12-28,2025-08-18
