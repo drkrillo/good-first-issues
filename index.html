@@ -112,6 +112,18 @@
         #languageFilter {
             flex: 0 1 180px;
         }
+        #resetSort {
+            padding: 9px 13px;
+            font-size: 14px;
+            border: none;
+            border-radius: 7px;     
+            background-color: var(--btn-bg);
+            color: var(--btn-text);
+            cursor: pointer;
+        }
+       #resetSort:hover {
+           background-color: var(--btn-hover);
+       }
 
         /* ── table ── */
         .table-wrapper {
@@ -222,6 +234,7 @@
         <select id="languageFilter" aria-label="Filter by language">
             <option value="">All languages</option>
         </select>
+         <button type="button" id="resetSort" hidden>Reset sort</button>
 
     </div>
 
@@ -235,8 +248,7 @@
     let issuesData = []
     let currentSearch = "";
     let currentLanguage = "";
-    let sortColumn = null;
-    let sortDir = "desc";
+    let sorts = []; // [{ column, dir }], highest priority first
 
     const COLUMNS = [
         { key: "repo",       label: "Repo" },
@@ -252,14 +264,16 @@
     const searchBox = $("searchBox");
     const languageFilter = $("languageFilter");
     const table = $("issuesTable");
+    const resetSort = $("resetSort");
 
     function handleSort(column) {
-        if (sortColumn === column) {
-            sortDir = sortDir === "desc" ? "asc" : "desc";
-        } else {
-            sortColumn = column;
-            sortDir = "desc";
-        }
+        const existing = sorts.find(s => s.column === column);
+        let dir = existing ? existing.dir : "desc";
+
+        if (existing && sorts[0] === existing) {
+          dir = dir === "desc" ? "asc" : "desc";
+         }
+         sorts = [{ column, dir }, ...sorts.filter(s => s !== existing)];
         updateTable();
     }
 
@@ -287,19 +301,23 @@
                 btn.className = "sort-btn";
                 btn.type = "button";
 
-                const indicator = sortColumn === col.key
-                    ? (sortDir === "asc" ? " \u25B2" : " \u25BC")
+                 const position = sorts.findIndex(s => s.column === col.key);
+                 const sort = sorts[position];
+                 const indicator = sort
+                 
+                 ? ` ${sort.dir === "asc" ? "\u25B2" : "\u25BC"} ${position + 1}`
                     : "";
+
                 btn.textContent = col.label + indicator;
 
                 btn.addEventListener("click", () => handleSort(col.key));
                 th.appendChild(btn);
 
-                if (sortColumn === col.key) {
-                    th.setAttribute("aria-sort", sortDir === "asc" ? "ascending" : "descending");
-                } else {
-                    th.setAttribute("aria-sort", "none");
-                }
+            // aria-sort belongs on the primary column only
+            if (position === 0) {
+                  th.setAttribute("aria-sort", sort.dir === "asc" ? "ascending" : "descending");
+            }    
+                
             } else {
                 th.textContent = col.label;
             }
@@ -366,17 +384,19 @@
             });
         }
 
-        if (sortColumn) {
-            const sortIdx = getColumnIndex(header, sortColumn);
-            const col = COLUMNS.find(c => c.key === sortColumn);
-            const isNumeric = col && col.numeric;
-            rows.sort((a, b) => {
-                const av = a[sortIdx];
-                const bv = b[sortIdx];
-                const cmp = isNumeric ? Number(av) - Number(bv) : av.localeCompare(bv);
-                return sortDir === "asc" ? cmp : -cmp;
-            });
-        }
+       rows.sort((a, b) => {
+            for (const { column, dir } of sorts) {
+               const i = getColumnIndex(header, column);
+             const isNumeric = COLUMNS.find(c => c.key === column).numeric;
+            const cmp = isNumeric ? Number(a[i]) - Number(b[i]) : a[i].localeCompare(b[i]);
+               if (cmp !== 0) {
+                    return dir === "asc" ? cmp : -cmp;
+               }
+           }
+           return 0;
+      });
+
+       resetSort.hidden = sorts.length === 0;
 
         renderTable([header, ...rows]);
     }
@@ -392,6 +412,11 @@
 
         updateTable();
     })
+    resetSort.addEventListener("click", () => {
+       sorts = [];
+        updateTable();
+    });
+   
 
     fetch("good_first_issues.csv")
         .then(response => response.text())
