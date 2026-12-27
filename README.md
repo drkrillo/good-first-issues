@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-26</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-27</sub></sub>
 
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
@@ -239,7 +239,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/terminal | C++ | [wt new-tab open near current tab](https://github.com/microsoft/terminal/issues/14687) | 22 | 2023-01-16 | 2026-11-02 |
 | microsoft/terminal | C++ | [Add icon to profile title on settings UI](https://github.com/microsoft/terminal/issues/9694) | 30 | 2021-04-02 | 2026-10-01 |
 | microsoft/microsoft-ui-xaml | C++ | [CheckBox & RadioButton labels become off-center when text scaling >= ~150%.](https://github.com/microsoft/microsoft-ui-xaml/issues/1520) | 30 | 2019-10-31 | 2026-11-27 |
-| microsoft/terminal | C++ | [Mica Alt](https://github.com/microsoft/terminal/issues/17650) | 31 | 2024-08-02 | 2026-11-02 |
+| microsoft/terminal | C++ | [Mica Alt](https://github.com/microsoft/terminal/issues/17650) | 32 | 2024-08-02 | 2026-12-27 |
 | godotengine/emacs-gdscript-mode | Emacs Lisp | [Rewrite gdscript-imenu to provide GDScript-specific tables](https://github.com/godotengine/emacs-gdscript-mode/issues/89) | 0 | 2020-09-08 | 2020-09-08 |
 | godotengine/emacs-gdscript-mode | Emacs Lisp | [Buffer does not revert or update instantly after formatting buffer](https://github.com/godotengine/emacs-gdscript-mode/issues/88) | 3 | 2020-09-03 | 2020-09-10 |
 | godotengine/godot-benchmarks | GDScript | [[Call to Action] Benchmarks for the benchmark server](https://github.com/godotengine/godot-benchmarks/issues/36) | 5 | 2023-10-13 | 2024-06-24 |
@@ -461,6 +461,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/gctoolkit | Java | [Remove if("Finished") when we start collecting this information](https://github.com/microsoft/gctoolkit/issues/152) | 9 | 2021-10-25 | 2026-02-26 |
 | microsoft/copilot-for-eclipse | Java | [Unable to use the Java source file corresponding to the class file as context](https://github.com/microsoft/copilot-for-eclipse/issues/117) | 13 | 2026-04-15 | 2026-06-25 |
 | hashicorp/vault-action | JavaScript | [[BUG] JWT method adds kubernetesTokenPath when using Kubernetes-hosted runner](https://github.com/hashicorp/vault-action/issues/244) | 1 | 2021-08-20 | 2021-10-08 |
+| layer5io/discuss-twitter | JavaScript | [Update Help Wanted issue search](https://github.com/layer5io/discuss-twitter/issues/22) | 2 | 2026-10-27 | 2026-12-27 |
 | huggingface/transformers.js | JavaScript | [Is 'aggregation_strategy' parameter available for token classification pipeline?](https://github.com/huggingface/transformers.js/issues/633) | 2 | 2024-03-07 | 2024-06-09 |
 | huggingface/transformers.js | JavaScript | [[Feature request] Return offset mapping using tokenizer](https://github.com/huggingface/transformers.js/issues/425) | 2 | 2023-11-30 | 2024-01-12 |
 | microsoft/react-native-windows-samples | JavaScript | [Document node 18 dependecies](https://github.com/microsoft/react-native-windows-samples/issues/861) | 2 | 2023-07-14 | 2026-06-18 |
@@ -509,6 +510,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/surface-duo-sdk-samples-kotlin | Kotlin | [[Picture-in-Picture] Create new sample that highlights this feature](https://github.com/microsoft/surface-duo-sdk-samples-kotlin/issues/55) | 2 | 2021-10-12 | 2023-01-13 |
 | microsoft/surface-duo-sdk-samples-kotlin | Kotlin | [[Hinge-angle] Update Hinge-sensor sample to new hinge sensor type from Android 11](https://github.com/microsoft/surface-duo-sdk-samples-kotlin/issues/54) | 4 | 2021-10-12 | 2023-01-13 |
 | huggingface/agents-course | MDX | [Improve diagrams in unit 2.1](https://github.com/huggingface/agents-course/issues/233) | 8 | 2025-02-25 | 2026-12-22 |
+| layer5io/subscription | Makefile | [Update Help Wanted issue search](https://github.com/layer5io/subscription/issues/11) | 0 | 2026-10-27 | 2026-12-27 |
 | layer5io/exoscale-academy | Makefile | [Convert Images into Meshery Design [ Kubernetes Workshop]](https://github.com/layer5io/exoscale-academy/issues/45) | 4 | 2025-07-18 | 2026-04-10 |
 | layer5io/exoscale-academy | Makefile | [Kubernetes Workshop Image-8](https://github.com/layer5io/exoscale-academy/issues/53) | 10 | 2025-07-18 | 2026-12-01 |
 | huggingface/awesome-huggingface | Other | [[hacktoberfest] Hugging Face Collections Hacktoberfest challenge](https://github.com/huggingface/awesome-huggingface/issues/28) | 0 | 2023-10-11 | 2023-10-11 |
@@ -656,8 +658,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/qlib | Python | [Add CI for jupyter notebook example `workflow_by_code.ipynb`](https://github.com/microsoft/qlib/issues/1278) | 8 | 2022-09-02 | 2026-09-01 |
 | microsoft/restler-fuzzer | Python | [restler grammar should support fuzzable elements for format: date-span and uri](https://github.com/microsoft/restler-fuzzer/issues/11) | 8 | 2020-10-24 | 2021-10-13 |
 | huggingface/lighteval | Python | [[EVAL] Add TUMLU benchmark](https://github.com/huggingface/lighteval/issues/577) | 10 | 2025-02-19 | 2025-05-15 |
-| microsoft/markitdown | Python | [Support for .doc extensions](https://github.com/microsoft/markitdown/issues/23) | 17 | 2024-12-14 | 2026-12-19 |
 | microsoft/markitdown | Python | [LLM Integration](https://github.com/microsoft/markitdown/issues/12) | 17 | 2024-12-13 | 2026-06-08 |
+| microsoft/markitdown | Python | [Support for .doc extensions](https://github.com/microsoft/markitdown/issues/23) | 18 | 2024-12-14 | 2026-12-27 |
 | microsoft/data-formulator | Python | [Create new data loaders to different resources](https://github.com/microsoft/data-formulator/issues/156) | 20 | 2025-05-13 | 2026-12-07 |
 | huggingface/optimum | Python | [Community contribution - `BetterTransformer` integration for more models!](https://github.com/huggingface/optimum/issues/488) | 27 | 2022-11-18 | 2026-09-09 |
 | microsoft/TRELLIS | Python | [Can this be used commercially?](https://github.com/microsoft/TRELLIS/issues/41) | 30 | 2024-12-09 | 2025-10-18 |
@@ -702,9 +704,13 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/hyperspace | Scala | [Enhance logging throughout the code](https://github.com/microsoft/hyperspace/issues/66) | 3 | 2020-06-24 | 2020-10-29 |
 | microsoft/hyperspace | Scala | [deleteOldVersions API](https://github.com/microsoft/hyperspace/issues/118) | 5 | 2020-08-07 | 2021-07-08 |
 | microsoft/hyperspace | Scala | [Explain output shows indexes picked but doesn't show them in "Indexes Used" section](https://github.com/microsoft/hyperspace/issues/252) | 6 | 2020-11-11 | 2020-11-19 |
+| layer5io/trigger-remote-provider-action | Shell | [Update Help Wanted issue search](https://github.com/layer5io/trigger-remote-provider-action/issues/21) | 0 | 2026-10-27 | 2026-12-27 |
+| layer5io/meshery-performance-action | Shell | [Update Help Wanted issue search](https://github.com/layer5io/meshery-performance-action/issues/109) | 0 | 2026-10-27 | 2026-12-27 |
 | mattermost/mattermost-gitpod-config | Shell | [Improve development flow of opening the Mattermost webapp automatically](https://github.com/mattermost/mattermost-gitpod-config/issues/49) | 0 | 2023-11-28 | 2023-11-28 |
+| layer5io/helm-chart-releaser | Shell | [Update Help Wanted issue search](https://github.com/layer5io/helm-chart-releaser/issues/25) | 1 | 2026-10-27 | 2026-12-27 |
 | hashicorp/vault-helm | Shell | [Using --set on server.nodeSelector does not work ?](https://github.com/hashicorp/vault-helm/issues/203) | 1 | 2020-02-18 | 2023-12-27 |
 | mattermost/mattermost-gitpod-config | Shell | [If a the workspace repo doesn't define `.gitpod/*.sh` files, we shouldn't try to run them](https://github.com/mattermost/mattermost-gitpod-config/issues/50) | 1 | 2023-11-28 | 2026-11-18 |
+| layer5io/service-mesh-labs | Shell | [Update Help Wanted issue search](https://github.com/layer5io/service-mesh-labs/issues/80) | 2 | 2026-10-27 | 2026-12-27 |
 | hashicorp/waypoint-helm | Smarty | [An ability to define Tolerations for Server and Runner StatefulSets](https://github.com/hashicorp/waypoint-helm/issues/42) | 1 | 2022-07-08 | 2022-07-13 |
 | huggingface/sam2-studio | Swift | [Model download selector](https://github.com/huggingface/sam2-studio/issues/28) | 1 | 2024-10-01 | 2024-10-01 |
 | huggingface/chat-macOS | Swift | [[Feature Request] System Prompt Support](https://github.com/huggingface/chat-macOS/issues/35) | 2 | 2024-11-06 | 2024-12-03 |
@@ -896,3 +902,4 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/vscode-python-debugger | TypeScript | [Unable to debug tests: Invalid message: Found duplicate in "env": PATH](https://github.com/microsoft/vscode-python-debugger/issues/261) | 17 | 2024-03-12 | 2026-11-28 |
 | freeCodeCamp/chapter | TypeScript | [Good first issues](https://github.com/freeCodeCamp/chapter/issues/691) | 18 | 2021-08-18 | 2025-09-25 |
 | microsoft/vscode-python | TypeScript | [Dispose orphaned progress notifications behind when using progress reporting in language servers](https://github.com/microsoft/vscode-python/issues/16750) | 22 | 2021-07-21 | 2025-03-21 |
+| layer5io/image-hub | Vue | [Update Help Wanted issue search](https://github.com/layer5io/image-hub/issues/104) | 2 | 2026-10-27 | 2026-12-27 |
