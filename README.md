@@ -62,6 +62,9 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ## Good First Issues <sub><sub>Last run: 2026-12-27</sub></sub>
 
+> [!NOTE]
+> **Don't want your project listed?** [Open an issue](https://github.com/drkrillo/good-first-issues/issues/new/choose) and I'll remove it, no questions asked.
+
 | Repo | Language | Title | Comments | Created | Updated |
 |---|---|---|---|---|---|
 | microsoft/Azure-Secure-Enclave-for-Research | Bicep | [Create private endpoint for the `dfs` endpoint of the storage account](https://github.com/microsoft/Azure-Secure-Enclave-for-Research/issues/4) | 0 | 2022-08-12 | 2022-08-12 |
