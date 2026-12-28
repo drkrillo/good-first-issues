@@ -112,6 +112,8 @@
         #languageFilter {
             flex: 0 1 180px;
         }
+
+        #clearFilters,
         #resetSort {
             padding: 9px 13px;
             font-size: 14px;
@@ -121,9 +123,16 @@
             color: var(--btn-text);
             cursor: pointer;
         }
-       #resetSort:hover {
-           background-color: var(--btn-hover);
-       }
+
+        #clearFilters:hover,
+        #resetSort:hover {
+            background-color: var(--btn-hover);
+        }
+
+        #resultStatus {
+            margin: 0 0 12px;
+            font-size: 14px;
+        }
 
         /* ── table ── */
         .table-wrapper {
@@ -234,9 +243,11 @@
         <select id="languageFilter" aria-label="Filter by language">
             <option value="">All languages</option>
         </select>
-         <button type="button" id="resetSort" hidden>Reset sort</button>
-
+        <button type="button" id="clearFilters">Clear filters</button>
+        <button type="button" id="resetSort" hidden>Reset sort</button>
     </div>
+
+    <p id="resultStatus" role="status"></p>
 
     <div class="table-wrapper">
         <table id="issuesTable"></table>
@@ -246,8 +257,6 @@
 
 <script>
     let issuesData = []
-    let currentSearch = "";
-    let currentLanguage = "";
     let sorts = []; // [{ column, dir }], highest priority first
 
     const COLUMNS = [
@@ -263,6 +272,7 @@
     const $ = (id) => document.getElementById(id);
     const searchBox = $("searchBox");
     const languageFilter = $("languageFilter");
+    const resultStatus = $("resultStatus");
     const table = $("issuesTable");
     const resetSort = $("resetSort");
 
@@ -366,15 +376,19 @@
     }
 
     function updateTable() {
+        if (!issuesData.length) return;
 
         const header = issuesData[0];
         let rows = issuesData.slice(1);
+        const total = rows.length;
+        const currentSearch = searchBox.value.toLowerCase();
+        const currentLanguage = languageFilter.value;
 
         const languageIdx = getColumnIndex(header, "language");
 
         if (currentSearch !== "") {
             rows = rows.filter(row => {
-                return row.join(" ").toLowerCase().includes(currentSearch.toLowerCase())
+                return row.join(" ").toLowerCase().includes(currentSearch);
             });
         }
 
@@ -398,20 +412,20 @@
 
        resetSort.hidden = sorts.length === 0;
 
+        const count = `${rows.length} of ${total} issues`;
+        resultStatus.textContent = rows.length === 0
+            ? `${count} — No issues match your filters.`
+            : count;
         renderTable([header, ...rows]);
     }
 
-    searchBox.addEventListener("input", () => {
-        currentSearch = searchBox.value;
-
-         updateTable();
-    });
-
-    languageFilter.addEventListener("change", () => {
-        currentLanguage = languageFilter.value;
-
+    searchBox.addEventListener("input", updateTable);
+    languageFilter.addEventListener("change", updateTable);
+    $("clearFilters").addEventListener("click", () => {
+        searchBox.value = "";
+        languageFilter.value = "";
         updateTable();
-    })
+    });
     resetSort.addEventListener("click", () => {
        sorts = [];
         updateTable();
@@ -445,7 +459,7 @@
                         languageFilter.appendChild(option);
                     });
 
-                    renderTable(issuesData)
+                    updateTable();
                 }
             });
         })
