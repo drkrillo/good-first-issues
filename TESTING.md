@@ -19,6 +19,21 @@ To check the coverage gate the same way CI does:
 coverage report --fail-under=100
 ```
 
+## Browser checks for issue filters
+
+Run `python -m http.server 8000 --bind 127.0.0.1` from the repository root
+and open http://127.0.0.1:8000/ in a browser.
+
+1. Check that both numbers in the initial count match the number of data rows
+   in the CSV, excluding the header.
+2. Select a language and type part of a visible title. The first number should
+   track the matching rows as you type. The total should stay the same.
+3. Sort by Comments and then Created. Search for a string absent from the data.
+   Expect zero matches and a message explaining why the table is empty.
+4. Click **Clear filters**. The search field should be empty, the language
+   should be **All languages**, and all rows should return in the selected
+   sort order. The empty message should disappear.
+
 ## Continuous integration
 
 `.github/workflows/tests.yml` runs on every pull request and on every push to
