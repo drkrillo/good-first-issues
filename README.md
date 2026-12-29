@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-27</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-29</sub></sub>
 
 > [!NOTE]
 > **Don't want your project listed?** [Open an issue](https://github.com/drkrillo/good-first-issues/issues/new/choose) and I'll remove it, no questions asked.
@@ -69,12 +69,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 |---|---|---|---|---|---|
 | microsoft/Azure-Secure-Enclave-for-Research | Bicep | [Create private endpoint for the `dfs` endpoint of the storage account](https://github.com/microsoft/Azure-Secure-Enclave-for-Research/issues/4) | 0 | 2022-08-12 | 2022-08-12 |
 | microsoft/jbpf | C | [jbpf_io_ipc_test passes with error messages](https://github.com/microsoft/jbpf/issues/54) | 0 | 2025-03-17 | 2025-03-27 |
-| microsoft/ebpf-for-windows | C | [[low-pri] cmake project generation steps show warnings or non-critical errors](https://github.com/microsoft/ebpf-for-windows/issues/2944) | 0 | 2023-10-03 | 2024-02-29 |
 | microsoft/SysinternalsEBPF | C | [Check installer permissions using geteuid](https://github.com/microsoft/SysinternalsEBPF/issues/43) | 0 | 2023-09-21 | 2024-01-10 |
-| microsoft/ebpf-for-windows | C | [Add automatic test for the `ebpf_tracing.cmd`](https://github.com/microsoft/ebpf-for-windows/issues/2365) | 0 | 2023-04-22 | 2025-01-31 |
 | microsoft/ntttcp | C | [Negative Average Latency Numbers](https://github.com/microsoft/ntttcp/issues/14) | 0 | 2022-12-08 | 2026-02-24 |
-| microsoft/ebpf-for-windows | C | [Add additional macros for assert + action combinations](https://github.com/microsoft/ebpf-for-windows/issues/1584) | 0 | 2022-11-07 | 2022-11-14 |
-| microsoft/ebpf-for-windows | C | [Create separate DebugSanitize and ReleaseSanitize build configurations](https://github.com/microsoft/ebpf-for-windows/issues/1150) | 0 | 2022-05-25 | 2022-06-06 |
 | microsoft/ebpf-for-windows | C | [Convert-Bpf2Native.ps1 should add resource strings](https://github.com/microsoft/ebpf-for-windows/issues/1102) | 0 | 2022-05-14 | 2022-05-16 |
 | microsoft/ebpf-for-windows | C | [Unify ebpf_execution_type_t and ebpf_code_type_t into one enum.](https://github.com/microsoft/ebpf-for-windows/issues/866) | 0 | 2022-04-01 | 2025-10-02 |
 | microsoft/ebpf-for-windows | C | [When ebpfcore is not running, ebpf_program_load() returns EBPF_INVALID_FD](https://github.com/microsoft/ebpf-for-windows/issues/662) | 0 | 2021-11-17 | 2021-11-22 |
@@ -85,7 +81,11 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/jbpf | C | [Remove JBPF_EXPERIMENTAL_FEATURES from  header files](https://github.com/microsoft/jbpf/issues/26) | 1 | 2024-12-13 | 2026-11-07 |
 | microsoft/ntttcp | C | [Incorrect processing of the test pattern](https://github.com/microsoft/ntttcp/issues/23) | 1 | 2024-11-14 | 2026-02-17 |
 | microsoft/ebpf-for-windows | C | [`install_ebpf.psm1` should not deploy to `$Env:systemroot\system32`](https://github.com/microsoft/ebpf-for-windows/issues/2945) | 1 | 2023-10-04 | 2023-10-09 |
+| microsoft/ebpf-for-windows | C | [[low-pri] cmake project generation steps show warnings or non-critical errors](https://github.com/microsoft/ebpf-for-windows/issues/2944) | 1 | 2023-10-03 | 2026-12-28 |
+| microsoft/ebpf-for-windows | C | [Add automatic test for the `ebpf_tracing.cmd`](https://github.com/microsoft/ebpf-for-windows/issues/2365) | 1 | 2023-04-22 | 2026-12-28 |
 | microsoft/ebpf-for-windows | C | [Missing `%(AdditionalIncludeDirectories)`](https://github.com/microsoft/ebpf-for-windows/issues/2320) | 1 | 2023-04-13 | 2026-08-24 |
+| microsoft/ebpf-for-windows | C | [Add additional macros for assert + action combinations](https://github.com/microsoft/ebpf-for-windows/issues/1584) | 1 | 2022-11-07 | 2026-12-28 |
+| microsoft/ebpf-for-windows | C | [Create separate DebugSanitize and ReleaseSanitize build configurations](https://github.com/microsoft/ebpf-for-windows/issues/1150) | 1 | 2022-05-25 | 2026-12-28 |
 | microsoft/ebpf-for-windows | C | [Use Mermaid for Architecture Diagrams](https://github.com/microsoft/ebpf-for-windows/issues/995) | 1 | 2022-04-22 | 2024-09-26 |
 | microsoft/ebpf-for-windows | C | [Change  std::vector<map_cache_t> to std::map<uint64_t, map_cache_t>](https://github.com/microsoft/ebpf-for-windows/issues/211) | 1 | 2021-05-20 | 2025-01-28 |
 | microsoft/cpp_client_telemetry | C | [IOfflineStorage bindings to support LevelDB](https://github.com/microsoft/cpp_client_telemetry/issues/432) | 1 | 2020-06-10 | 2020-06-13 |
@@ -107,7 +107,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/component-detection | C# | [Migrate away from Moq](https://github.com/microsoft/component-detection/issues/709) | 0 | 2023-08-09 | 2023-08-09 |
 | microsoft/onefuzz | C# | [A CPU-bound tokio task can block oom-checking](https://github.com/microsoft/onefuzz/issues/3379) | 0 | 2023-08-02 | 2023-08-02 |
 | microsoft/TinyBlazorAdmin | C# | [UPgrade to .NET 7.0](https://github.com/microsoft/TinyBlazorAdmin/issues/97) | 0 | 2022-12-25 | 2023-10-22 |
-| microsoft/RecursiveExtractor | C# | [Improve tests to validate the correct contents of extracted files](https://github.com/microsoft/RecursiveExtractor/issues/104) | 0 | 2022-12-20 | 2022-12-20 |
 | microsoft/Power-Fx | C# | [Move GetUniqueTexlRuntimeName off of TexlFunction](https://github.com/microsoft/Power-Fx/issues/693) | 0 | 2022-09-26 | 2022-09-26 |
 | microsoft/ApplicationInspector | C# | [More Comprehensive Rules Verifier Self-Test Report](https://github.com/microsoft/ApplicationInspector/issues/507) | 0 | 2022-08-31 | 2022-11-16 |
 | microsoft/AttackSurfaceAnalyzer | C# | [Improve Mac OS Certificate Parsing to import PEM directly](https://github.com/microsoft/AttackSurfaceAnalyzer/issues/660) | 0 | 2022-08-25 | 2022-11-17 |
@@ -144,6 +143,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/component-detection | C# | [Add osv-scanner.toml configuration to verification tests folders](https://github.com/microsoft/component-detection/issues/1073) | 1 | 2024-04-18 | 2026-09-04 |
 | microsoft/component-detection | C# | [Add `FluentAssertions.Analyzers` and fix all warnings](https://github.com/microsoft/component-detection/issues/633) | 1 | 2023-06-29 | 2023-10-26 |
 | microsoft/RecursiveExtractor | C# | [Clean up tests using DynamicData](https://github.com/microsoft/RecursiveExtractor/issues/106) | 1 | 2022-12-21 | 2023-01-11 |
+| microsoft/RecursiveExtractor | C# | [Improve tests to validate the correct contents of extracted files](https://github.com/microsoft/RecursiveExtractor/issues/104) | 1 | 2022-12-20 | 2026-12-28 |
 | microsoft/component-detection | C# | [Fix analyzer warnings](https://github.com/microsoft/component-detection/issues/202) | 1 | 2022-08-16 | 2025-11-23 |
 | microsoft/lignator | C# | [Be able to create a random timestamp](https://github.com/microsoft/lignator/issues/16) | 1 | 2021-05-13 | 2021-05-13 |
 | microsoft/qsharp-runtime | C# | [Add new @ShouldFail attribute for unit testing.](https://github.com/microsoft/qsharp-runtime/issues/323) | 1 | 2020-08-06 | 2020-08-18 |
@@ -475,19 +475,17 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Contributing needs work](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/112) | 4 | 2017-12-02 | 2018-03-24 |
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Welcome bot! Respond to the user when committing to 100DaysOfCode](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/96) | 5 | 2017-10-03 | 2026-04-28 |
 | decentraland/land | JavaScript | [docs needed](https://github.com/decentraland/land/issues/154) | 8 | 2021-04-29 | 2021-04-30 |
-| layer5io/layer5 | JavaScript | [[Screenshots] Chaos Mesh under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4867) | 9 | 2023-09-07 | 2026-12-22 |
 | huggingface/transformers.js | JavaScript | [[Doc request] Add an example guide of how to use it in Svelte (and deploy to HF Spaces)](https://github.com/huggingface/transformers.js/issues/171) | 9 | 2023-06-29 | 2026-11-09 |
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Update docs to the KCD README pattern](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/131) | 9 | 2018-03-25 | 2022-08-18 |
-| layer5io/layer5 | JavaScript | [[Screenshots] Flagger under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/5331) | 10 | 2024-01-23 | 2026-10-16 |
-| layer5io/layer5 | JavaScript | [[Screenshots] Containerssh under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4876) | 11 | 2023-09-07 | 2026-12-04 |
-| layer5io/layer5 | JavaScript | [[Screenshots] Cert Manager Crds under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4865) | 12 | 2023-09-07 | 2026-12-03 |
+| layer5io/layer5 | JavaScript | [[Screenshots] Flagger under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/5331) | 11 | 2024-01-23 | 2026-12-28 |
+| layer5io/layer5 | JavaScript | [[Screenshots] Cert Manager Crds under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4865) | 13 | 2023-09-07 | 2026-12-28 |
 | mattermost/mattermost-plugin-gitlab | JavaScript | [Support config variable to disable project access check for incoming webhook event](https://github.com/mattermost/mattermost-plugin-gitlab/issues/463) | 13 | 2024-02-17 | 2024-08-23 |
-| layer5io/layer5 | JavaScript | [[Screenshots] Cloudevents under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4869) | 15 | 2023-09-07 | 2026-11-28 |
-| layer5io/layer5 | JavaScript | [[Visual Design] New Recognition Badge: Event Evangelist Badge](https://github.com/layer5io/layer5/issues/4809) | 17 | 2023-08-31 | 2026-04-25 |
-| layer5io/layer5 | JavaScript | [[Screenshots] Cilium under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4868) | 18 | 2023-09-07 | 2026-09-11 |
-| layer5io/layer5-academy | JavaScript | [[Docs] Convert meshery design image to embedded meshery design](https://github.com/layer5io/layer5-academy/issues/32) | 21 | 2025-07-25 | 2026-11-20 |
-| layer5io/layer5 | JavaScript | [[Screenshots] Devstream under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4887) | 34 | 2023-09-07 | 2026-12-25 |
-| layer5io/layer5 | JavaScript | [[UX] Visual Design needed for incorporation of Writing Program into Internship Programs page](https://github.com/layer5io/layer5/issues/4918) | 39 | 2023-09-15 | 2026-05-15 |
+| layer5io/layer5 | JavaScript | [[Screenshots] Cloudevents under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4869) | 16 | 2023-09-07 | 2026-12-28 |
+| layer5io/layer5 | JavaScript | [[Visual Design] New Recognition Badge: Event Evangelist Badge](https://github.com/layer5io/layer5/issues/4809) | 18 | 2023-08-31 | 2026-12-28 |
+| layer5io/layer5 | JavaScript | [[Screenshots] Cilium under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4868) | 19 | 2023-09-07 | 2026-12-28 |
+| layer5io/layer5-academy | JavaScript | [[Docs] Convert meshery design image to embedded meshery design](https://github.com/layer5io/layer5-academy/issues/32) | 21 | 2025-07-25 | 2026-12-28 |
+| layer5io/layer5 | JavaScript | [[Screenshots] Devstream under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4887) | 35 | 2023-09-07 | 2026-12-28 |
+| layer5io/layer5 | JavaScript | [[UX] Visual Design needed for incorporation of Writing Program into Internship Programs page](https://github.com/layer5io/layer5/issues/4918) | 40 | 2023-09-15 | 2026-12-28 |
 | cncf/landscape-graph | Jupyter Notebook | [Create full-text indices (Lucene) for relationships' properties](https://github.com/cncf/landscape-graph/issues/20) | 0 | 2022-04-17 | 2022-04-21 |
 | microsoft/lida | Jupyter Notebook | [Dockerfile and docker-compose](https://github.com/microsoft/lida/issues/26) | 1 | 2023-08-30 | 2023-11-17 |
 | microsoft/FLAML | Jupyter Notebook | [samples about conversion to ONNX](https://github.com/microsoft/FLAML/issues/429) | 1 | 2022-01-25 | 2023-09-26 |
@@ -513,9 +511,8 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/surface-duo-sdk-samples-kotlin | Kotlin | [[Picture-in-Picture] Create new sample that highlights this feature](https://github.com/microsoft/surface-duo-sdk-samples-kotlin/issues/55) | 2 | 2021-10-12 | 2023-01-13 |
 | microsoft/surface-duo-sdk-samples-kotlin | Kotlin | [[Hinge-angle] Update Hinge-sensor sample to new hinge sensor type from Android 11](https://github.com/microsoft/surface-duo-sdk-samples-kotlin/issues/54) | 4 | 2021-10-12 | 2023-01-13 |
 | huggingface/agents-course | MDX | [Improve diagrams in unit 2.1](https://github.com/huggingface/agents-course/issues/233) | 8 | 2025-02-25 | 2026-12-22 |
-| layer5io/subscription | Makefile | [Update Help Wanted issue search](https://github.com/layer5io/subscription/issues/11) | 0 | 2026-10-27 | 2026-12-27 |
-| layer5io/exoscale-academy | Makefile | [Convert Images into Meshery Design [ Kubernetes Workshop]](https://github.com/layer5io/exoscale-academy/issues/45) | 4 | 2025-07-18 | 2026-04-10 |
-| layer5io/exoscale-academy | Makefile | [Kubernetes Workshop Image-8](https://github.com/layer5io/exoscale-academy/issues/53) | 10 | 2025-07-18 | 2026-12-01 |
+| layer5io/subscription | Makefile | [Update Help Wanted issue search](https://github.com/layer5io/subscription/issues/11) | 1 | 2026-10-27 | 2026-12-28 |
+| layer5io/exoscale-academy | Makefile | [Convert Images into Meshery Design [ Kubernetes Workshop]](https://github.com/layer5io/exoscale-academy/issues/45) | 4 | 2025-07-18 | 2026-12-28 |
 | huggingface/awesome-huggingface | Other | [[hacktoberfest] Hugging Face Collections Hacktoberfest challenge](https://github.com/huggingface/awesome-huggingface/issues/28) | 0 | 2023-10-11 | 2023-10-11 |
 | microsoft/adfsLogTools | Other | [Do farm behavior level validation before allowing "*" for -Server](https://github.com/microsoft/adfsLogTools/issues/13) | 0 | 2018-02-10 | 2018-02-10 |
 | decentraland/dapps-issues | Other | [[Events] Update the Share link to use the new `jump-in` site.](https://github.com/decentraland/dapps-issues/issues/247) | 0 | 2025-07-03 | 2025-07-03 |
@@ -626,6 +623,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/lighteval | Python | [[FT] LiteLLM concurrency parameters hard-coded](https://github.com/huggingface/lighteval/issues/567) | 3 | 2025-02-16 | 2026-10-08 |
 | huggingface/optimum-habana | Python | [Add support for max_length in run_generation](https://github.com/huggingface/optimum-habana/issues/472) | 3 | 2023-10-18 | 2023-10-19 |
 | huggingface/transfer-learning-conv-ai | Python | [RuntimeError: shape '[-1, 2, 34]' is invalid for input of size 61710](https://github.com/huggingface/transfer-learning-conv-ai/issues/12) | 3 | 2019-06-04 | 2022-09-02 |
+| microsoft/PyRIT | Python | [FIX: Match `NemotronSafetyGuardScorer` harm names in any letter case, and stop scoring hate as `REPRESENTATIONAL`](https://github.com/microsoft/PyRIT/issues/5755) | 3 | 2026-12-29 | 2026-12-29 |
 | microsoft/data-formulator | Python | [Docker Support](https://github.com/microsoft/data-formulator/issues/85) | 3 | 2025-02-13 | 2026-03-14 |
 | microsoft/PyRIT | Python | [Parent: LLM Vulnerability Scanner Feature Parity with Garak, Giskard, CyberSecEval](https://github.com/microsoft/PyRIT/issues/511) | 3 | 2024-10-30 | 2026-10-06 |
 | microsoft/vasim | Python | [Reading in CSVs with glob](https://github.com/microsoft/vasim/issues/18) | 3 | 2024-08-30 | 2026-08-28 |
@@ -668,9 +666,9 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/TRELLIS | Python | [Can this be used commercially?](https://github.com/microsoft/TRELLIS/issues/41) | 30 | 2024-12-09 | 2025-10-18 |
 | microsoft/autogen | Python | [Get current message thread from a group chat team.](https://github.com/microsoft/autogen/issues/6085) | 32 | 2025-03-24 | 2026-09-01 |
 | microsoft/TRELLIS | Python | [How to generate 3D assets with more number of faces?](https://github.com/microsoft/TRELLIS/issues/58) | 34 | 2024-12-12 | 2025-01-25 |
-| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 46 | 2026-11-02 | 2026-12-26 |
+| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 48 | 2026-11-02 | 2026-12-28 |
 | microsoft/TRELLIS | Python | [Setting Up Trellis on Windows](https://github.com/microsoft/TRELLIS/issues/3) | 53 | 2024-12-06 | 2025-11-02 |
-| huggingface/peft | Python | [Comparison of Different Fine-Tuning Techniques for Conversational AI](https://github.com/huggingface/peft/issues/2310) | 187 | 2025-01-07 | 2026-12-23 |
+| huggingface/peft | Python | [Comparison of Different Fine-Tuning Techniques for Conversational AI](https://github.com/huggingface/peft/issues/2310) | 188 | 2025-01-07 | 2026-12-28 |
 | microsoft/QuantumLibraries | Q# | [Constant-depth FANOUT circuit](https://github.com/microsoft/QuantumLibraries/issues/334) | 0 | 2020-09-30 | 2020-10-02 |
 | microsoft/QuantumLibraries | Q# | [Function to return indexes of one-bits in an integer](https://github.com/microsoft/QuantumLibraries/issues/266) | 0 | 2020-06-13 | 2020-09-30 |
 | microsoft/QuantumLibraries | Q# | [Fix `# See Also` links in API documentation comments](https://github.com/microsoft/QuantumLibraries/issues/338) | 1 | 2020-10-02 | 2020-10-02 |
@@ -682,7 +680,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/demikernel | Rust | [[inetstack] Compute Default MSS from MTU](https://github.com/microsoft/demikernel/issues/221) | 0 | 2021-12-30 | 2024-10-02 |
 | microsoft/com-rs | Rust | [Add v0.3 Changelog](https://github.com/microsoft/com-rs/issues/170) | 0 | 2020-10-07 | 2020-10-07 |
 | microsoft/com-rs | Rust | [Switch `ClassAllocation`'s debug implementation to show the inner class's debug output](https://github.com/microsoft/com-rs/issues/169) | 0 | 2020-09-07 | 2020-10-07 |
-| microsoft/windows-drivers-rs | Rust | [`cargo wdk build` fails to package drivers with a custom lib name](https://github.com/microsoft/windows-drivers-rs/issues/791) | 1 | 2026-12-25 | 2026-12-25 |
 | microsoft/aici | Rust | [add more lr grammars](https://github.com/microsoft/aici/issues/58) | 1 | 2024-02-12 | 2024-02-12 |
 | microsoft/aici | Rust | [add samples to jsctrl readme](https://github.com/microsoft/aici/issues/33) | 1 | 2024-01-19 | 2024-03-11 |
 | microsoft/demikernel | Rust | [[build] Support C Format Checking on Windows Build System](https://github.com/microsoft/demikernel/issues/388) | 1 | 2022-12-28 | 2025-08-18 |
@@ -707,13 +704,12 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/hyperspace | Scala | [Enhance logging throughout the code](https://github.com/microsoft/hyperspace/issues/66) | 3 | 2020-06-24 | 2020-10-29 |
 | microsoft/hyperspace | Scala | [deleteOldVersions API](https://github.com/microsoft/hyperspace/issues/118) | 5 | 2020-08-07 | 2021-07-08 |
 | microsoft/hyperspace | Scala | [Explain output shows indexes picked but doesn't show them in "Indexes Used" section](https://github.com/microsoft/hyperspace/issues/252) | 6 | 2020-11-11 | 2020-11-19 |
-| layer5io/trigger-remote-provider-action | Shell | [Update Help Wanted issue search](https://github.com/layer5io/trigger-remote-provider-action/issues/21) | 0 | 2026-10-27 | 2026-12-27 |
-| layer5io/meshery-performance-action | Shell | [Update Help Wanted issue search](https://github.com/layer5io/meshery-performance-action/issues/109) | 0 | 2026-10-27 | 2026-12-27 |
 | mattermost/mattermost-gitpod-config | Shell | [Improve development flow of opening the Mattermost webapp automatically](https://github.com/mattermost/mattermost-gitpod-config/issues/49) | 0 | 2023-11-28 | 2023-11-28 |
-| layer5io/helm-chart-releaser | Shell | [Update Help Wanted issue search](https://github.com/layer5io/helm-chart-releaser/issues/25) | 1 | 2026-10-27 | 2026-12-27 |
+| layer5io/trigger-remote-provider-action | Shell | [Update Help Wanted issue search](https://github.com/layer5io/trigger-remote-provider-action/issues/21) | 1 | 2026-10-27 | 2026-12-28 |
 | hashicorp/vault-helm | Shell | [Using --set on server.nodeSelector does not work ?](https://github.com/hashicorp/vault-helm/issues/203) | 1 | 2020-02-18 | 2023-12-27 |
 | mattermost/mattermost-gitpod-config | Shell | [If a the workspace repo doesn't define `.gitpod/*.sh` files, we shouldn't try to run them](https://github.com/mattermost/mattermost-gitpod-config/issues/50) | 1 | 2023-11-28 | 2026-11-18 |
 | layer5io/service-mesh-labs | Shell | [Update Help Wanted issue search](https://github.com/layer5io/service-mesh-labs/issues/80) | 2 | 2026-10-27 | 2026-12-27 |
+| layer5io/helm-chart-releaser | Shell | [Update Help Wanted issue search](https://github.com/layer5io/helm-chart-releaser/issues/25) | 2 | 2026-10-27 | 2026-12-28 |
 | hashicorp/waypoint-helm | Smarty | [An ability to define Tolerations for Server and Runner StatefulSets](https://github.com/hashicorp/waypoint-helm/issues/42) | 1 | 2022-07-08 | 2022-07-13 |
 | huggingface/sam2-studio | Swift | [Model download selector](https://github.com/huggingface/sam2-studio/issues/28) | 1 | 2024-10-01 | 2024-10-01 |
 | huggingface/chat-macOS | Swift | [[Feature Request] System Prompt Support](https://github.com/huggingface/chat-macOS/issues/35) | 2 | 2024-11-06 | 2024-12-03 |
@@ -896,12 +892,10 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/devicescript | TypeScript | [Number functions](https://github.com/microsoft/devicescript/issues/499) | 8 | 2023-06-23 | 2024-01-24 |
 | microsoft/SandDance | TypeScript | [BUG: Chart Settings -> Tools -> Show Vega spec -> Open Vega Editor does nothing in vscode](https://github.com/microsoft/SandDance/issues/153) | 9 | 2019-12-15 | 2020-10-15 |
 | hashicorp/terraform-cdk | TypeScript | [More examples using inheritance in Python for CDKTF](https://github.com/hashicorp/terraform-cdk/issues/432) | 9 | 2020-11-18 | 2023-01-10 |
-| layer5io/sistent | TypeScript | [[Docs] update readme to include instructions to use npm link](https://github.com/layer5io/sistent/issues/999) | 10 | 2025-04-15 | 2026-11-28 |
 | microsoft/SandDance | TypeScript | [Feature request : handling of comments](https://github.com/microsoft/SandDance/issues/245) | 11 | 2020-06-22 | 2023-08-30 |
 | microsoft/vscode-languageserver-node | TypeScript | [Reference codeLens action not working](https://github.com/microsoft/vscode-languageserver-node/issues/495) | 12 | 2019-06-06 | 2023-11-17 |
 | microsoft/vscode-python | TypeScript | [Add a command to restart the language server](https://github.com/microsoft/vscode-python/issues/22045) | 13 | 2023-08-24 | 2026-10-13 |
 | microsoft/vscode-python | TypeScript | [Add short title to "Run Selection/Line in Python Terminal" command](https://github.com/microsoft/vscode-python/issues/22008) | 14 | 2023-09-16 | 2025-05-27 |
-| layer5io/sistent | TypeScript | [[Feature] Add Support for Table Variants](https://github.com/layer5io/sistent/issues/992) | 15 | 2025-04-06 | 2026-12-03 |
 | microsoft/vscode-python-debugger | TypeScript | [Unable to debug tests: Invalid message: Found duplicate in "env": PATH](https://github.com/microsoft/vscode-python-debugger/issues/261) | 17 | 2024-03-12 | 2026-11-28 |
 | freeCodeCamp/chapter | TypeScript | [Good first issues](https://github.com/freeCodeCamp/chapter/issues/691) | 18 | 2021-08-18 | 2025-09-25 |
 | microsoft/vscode-python | TypeScript | [Dispose orphaned progress notifications behind when using progress reporting in language servers](https://github.com/microsoft/vscode-python/issues/16750) | 22 | 2021-07-21 | 2025-03-21 |
