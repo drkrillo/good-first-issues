@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-29</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-30</sub></sub>
 
 > [!NOTE]
 > **Don't want your project listed?** [Open an issue](https://github.com/drkrillo/good-first-issues/issues/new/choose) and I'll remove it, no questions asked.
@@ -82,7 +82,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/ntttcp | C | [Incorrect processing of the test pattern](https://github.com/microsoft/ntttcp/issues/23) | 1 | 2024-11-14 | 2026-02-17 |
 | microsoft/ebpf-for-windows | C | [`install_ebpf.psm1` should not deploy to `$Env:systemroot\system32`](https://github.com/microsoft/ebpf-for-windows/issues/2945) | 1 | 2023-10-04 | 2023-10-09 |
 | microsoft/ebpf-for-windows | C | [[low-pri] cmake project generation steps show warnings or non-critical errors](https://github.com/microsoft/ebpf-for-windows/issues/2944) | 1 | 2023-10-03 | 2026-12-28 |
-| microsoft/ebpf-for-windows | C | [Add automatic test for the `ebpf_tracing.cmd`](https://github.com/microsoft/ebpf-for-windows/issues/2365) | 1 | 2023-04-22 | 2026-12-28 |
 | microsoft/ebpf-for-windows | C | [Missing `%(AdditionalIncludeDirectories)`](https://github.com/microsoft/ebpf-for-windows/issues/2320) | 1 | 2023-04-13 | 2026-08-24 |
 | microsoft/ebpf-for-windows | C | [Add additional macros for assert + action combinations](https://github.com/microsoft/ebpf-for-windows/issues/1584) | 1 | 2022-11-07 | 2026-12-28 |
 | microsoft/ebpf-for-windows | C | [Create separate DebugSanitize and ReleaseSanitize build configurations](https://github.com/microsoft/ebpf-for-windows/issues/1150) | 1 | 2022-05-25 | 2026-12-28 |
@@ -90,6 +89,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/ebpf-for-windows | C | [Change  std::vector<map_cache_t> to std::map<uint64_t, map_cache_t>](https://github.com/microsoft/ebpf-for-windows/issues/211) | 1 | 2021-05-20 | 2025-01-28 |
 | microsoft/cpp_client_telemetry | C | [IOfflineStorage bindings to support LevelDB](https://github.com/microsoft/cpp_client_telemetry/issues/432) | 1 | 2020-06-10 | 2020-06-13 |
 | microsoft/msquic | C | [Support in-memory certificate stores](https://github.com/microsoft/msquic/issues/4951) | 2 | 2025-03-27 | 2026-05-26 |
+| microsoft/ebpf-for-windows | C | [Add automatic test for the `ebpf_tracing.cmd`](https://github.com/microsoft/ebpf-for-windows/issues/2365) | 2 | 2023-04-22 | 2026-12-29 |
 | microsoft/ntttcp | C | [ERROR: WaitForWorkerThreads failed: WaitForMultipleObjects returned an unexpected value](https://github.com/microsoft/ntttcp/issues/2) | 2 | 2021-07-27 | 2026-02-25 |
 | microsoft/PowerToys | C | [[PT Run] [Time and Date plugin] Add friendly date/time format](https://github.com/microsoft/PowerToys/issues/16809) | 3 | 2022-03-05 | 2026-07-03 |
 | microsoft/ebpf-for-windows | C | [_ebpf_result_to_ntstatus should be exported from ebpf_platform](https://github.com/microsoft/ebpf-for-windows/issues/267) | 3 | 2021-06-10 | 2026-12-10 |
@@ -443,6 +443,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/DevCookbook | HTML | [List collection in the parser omits sublists](https://github.com/microsoft/DevCookbook/issues/4) | 1 | 2020-12-13 | 2021-02-21 |
 | cncf/tag-contributor-strategy | HTML | [Charter link is 404](https://github.com/cncf/tag-contributor-strategy/issues/762) | 1 | 2025-02-03 | 2025-09-25 |
 | microsoft/DevCookbook | HTML | [Directions subsections cannot be parsed](https://github.com/microsoft/DevCookbook/issues/7) | 2 | 2021-02-21 | 2021-02-21 |
+| kubernetes/website | HTML | [Add decision diagram for debugging slow HPA reconciliation](https://github.com/kubernetes/website/issues/59983) | 3 | 2026-12-03 | 2026-12-29 |
 | cncf/tag-app-delivery | HTML | [Automation of tag-app-delivery repo](https://github.com/cncf/tag-app-delivery/issues/566) | 3 | 2024-02-27 | 2024-06-22 |
 | cncf/tag-security | HTML | [[Suggestion] Working Group Landing Page](https://github.com/cncf/tag-security/issues/1354) | 4 | 2024-08-23 | 2025-07-19 |
 | cncf/tag-observability | HTML | [WG: Create GitHub Pages site for TAG Observability](https://github.com/cncf/tag-observability/issues/39) | 7 | 2021-05-12 | 2023-11-21 |
@@ -459,8 +460,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/lst-bench | Java | [Make telemetry capture/writing thread-safe.](https://github.com/microsoft/lst-bench/issues/28) | 1 | 2023-05-16 | 2023-05-17 |
 | microsoft/copilot-for-eclipse | Java | [The Copilot Chat view retains file context even after the file is closed](https://github.com/microsoft/copilot-for-eclipse/issues/277) | 2 | 2026-06-05 | 2026-12-02 |
 | microsoft/build-server-for-gradle | Java | [Consider using the TestKit to do cross version tests](https://github.com/microsoft/build-server-for-gradle/issues/151) | 2 | 2024-06-12 | 2026-12-25 |
-| microsoft/typespec | Java | [testing: expectDiagnostics() should provide an option to ignore ordering](https://github.com/microsoft/typespec/issues/5818) | 4 | 2025-01-30 | 2026-12-14 |
-| microsoft/typespec | Java | [JetBrains IDEs Plugin](https://github.com/microsoft/typespec/issues/3304) | 4 | 2024-05-08 | 2025-04-15 |
 | microsoft/gctoolkit | Java | [Remove if("Finished") when we start collecting this information](https://github.com/microsoft/gctoolkit/issues/152) | 9 | 2021-10-25 | 2026-02-26 |
 | microsoft/copilot-for-eclipse | Java | [Unable to use the Java source file corresponding to the class file as context](https://github.com/microsoft/copilot-for-eclipse/issues/117) | 13 | 2026-04-15 | 2026-06-25 |
 | hashicorp/vault-action | JavaScript | [[BUG] JWT method adds kubernetesTokenPath when using Kubernetes-hosted runner](https://github.com/hashicorp/vault-action/issues/244) | 1 | 2021-08-20 | 2021-10-08 |
@@ -666,9 +665,9 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/TRELLIS | Python | [Can this be used commercially?](https://github.com/microsoft/TRELLIS/issues/41) | 30 | 2024-12-09 | 2025-10-18 |
 | microsoft/autogen | Python | [Get current message thread from a group chat team.](https://github.com/microsoft/autogen/issues/6085) | 32 | 2025-03-24 | 2026-09-01 |
 | microsoft/TRELLIS | Python | [How to generate 3D assets with more number of faces?](https://github.com/microsoft/TRELLIS/issues/58) | 34 | 2024-12-12 | 2025-01-25 |
-| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 50 | 2026-11-02 | 2026-12-29 |
+| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 52 | 2026-11-02 | 2026-12-29 |
 | microsoft/TRELLIS | Python | [Setting Up Trellis on Windows](https://github.com/microsoft/TRELLIS/issues/3) | 53 | 2024-12-06 | 2025-11-02 |
-| huggingface/peft | Python | [Comparison of Different Fine-Tuning Techniques for Conversational AI](https://github.com/huggingface/peft/issues/2310) | 188 | 2025-01-07 | 2026-12-28 |
+| huggingface/peft | Python | [Comparison of Different Fine-Tuning Techniques for Conversational AI](https://github.com/huggingface/peft/issues/2310) | 189 | 2025-01-07 | 2026-12-29 |
 | microsoft/QuantumLibraries | Q# | [Constant-depth FANOUT circuit](https://github.com/microsoft/QuantumLibraries/issues/334) | 0 | 2020-09-30 | 2020-10-02 |
 | microsoft/QuantumLibraries | Q# | [Function to return indexes of one-bits in an integer](https://github.com/microsoft/QuantumLibraries/issues/266) | 0 | 2020-06-13 | 2020-09-30 |
 | microsoft/QuantumLibraries | Q# | [Fix `# See Also` links in API documentation comments](https://github.com/microsoft/QuantumLibraries/issues/338) | 1 | 2020-10-02 | 2020-10-02 |
@@ -828,7 +827,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | mattermost/mattermost-test-management | TypeScript | [Display Errors and Files name in which they occurr](https://github.com/mattermost/mattermost-test-management/issues/20) | 1 | 2022-11-23 | 2022-11-24 |
 | mattermost/mattermost-plugin-google-calendar | TypeScript | [Improve error handling in `completeCalendar` to avoid panic](https://github.com/mattermost/mattermost-plugin-google-calendar/issues/8) | 1 | 2020-04-23 | 2021-10-02 |
 | freeCodeCamp/chapter | TypeScript | [Updating Different Users section in contribution guide](https://github.com/freeCodeCamp/chapter/issues/1914) | 1 | 2022-11-17 | 2022-11-20 |
-| cncf/techdocs | TypeScript | [CNCF sites that potentially should be removed from Netlify](https://github.com/cncf/techdocs/issues/169) | 1 | 2023-02-10 | 2026-12-17 |
+| cncf/techdocs | TypeScript | [CNCF sites that potentially should be removed from Netlify](https://github.com/cncf/techdocs/issues/169) | 1 | 2023-02-10 | 2026-12-29 |
 | decentraland/builder | TypeScript | [Add a search bar to NAMEs list](https://github.com/decentraland/builder/issues/3330) | 1 | 2025-12-26 | 2025-12-27 |
 | decentraland/auth | TypeScript | [Migrate getAnalytics to useAnalytics Hook](https://github.com/decentraland/auth/issues/198) | 1 | 2025-10-02 | 2026-09-16 |
 | decentraland/marketplace | TypeScript | [Capitalize land filter words](https://github.com/decentraland/marketplace/issues/1395) | 1 | 2023-02-07 | 2023-05-23 |
@@ -859,7 +858,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/beachball | TypeScript | [Feature: show a nice summary of the bumped state after `bumpInPlace`](https://github.com/microsoft/beachball/issues/238) | 2 | 2020-01-15 | 2020-01-15 |
 | microsoft/SandDance | TypeScript | [Feature request : import/export configuration from/to json](https://github.com/microsoft/SandDance/issues/115) | 2 | 2019-10-14 | 2023-01-04 |
 | hashicorp/terraform-cdk | TypeScript | [Typo in Tokenizer code?](https://github.com/hashicorp/terraform-cdk/issues/2709) | 2 | 2023-03-09 | 2023-06-02 |
-| cncf/techdocs | TypeScript | [GDPR](https://github.com/cncf/techdocs/issues/134) | 2 | 2022-08-19 | 2026-12-16 |
+| cncf/techdocs | TypeScript | [GDPR](https://github.com/cncf/techdocs/issues/134) | 2 | 2022-08-19 | 2026-12-29 |
 | decentraland/marketplace | TypeScript | [It's hard to detect when the kebab menu of the ListCard is clickable](https://github.com/decentraland/marketplace/issues/1866) | 2 | 2023-06-22 | 2023-07-31 |
 | decentraland/marketplace | TypeScript | [Show full name when hovering over Lands and Wearables](https://github.com/decentraland/marketplace/issues/590) | 2 | 2022-02-07 | 2024-08-23 |
 | microsoft/vscode-containers | TypeScript | [Add presentation options to Docker extension's compose commands](https://github.com/microsoft/vscode-containers/issues/350) | 3 | 2026-01-22 | 2026-08-12 |
@@ -871,17 +870,19 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/chat-ui | TypeScript | [Add option for users to customize search engines in settings page](https://github.com/huggingface/chat-ui/issues/1756) | 4 | 2025-03-15 | 2026-05-09 |
 | huggingface/chat-ui | TypeScript | [Chrome app icon on macOS](https://github.com/huggingface/chat-ui/issues/1439) | 4 | 2024-08-27 | 2026-05-07 |
 | huggingface/chat-ui | TypeScript | [Load past conversations using the most recent leaf to determine the visible conversation tree.](https://github.com/huggingface/chat-ui/issues/1208) | 4 | 2024-05-28 | 2026-12-22 |
+| microsoft/typespec | TypeScript | [testing: expectDiagnostics() should provide an option to ignore ordering](https://github.com/microsoft/typespec/issues/5818) | 4 | 2025-01-30 | 2026-12-14 |
+| microsoft/typespec | TypeScript | [JetBrains IDEs Plugin](https://github.com/microsoft/typespec/issues/3304) | 4 | 2024-05-08 | 2025-04-15 |
 | microsoft/azuredatastudio | TypeScript | [Move Add database reference validation error message](https://github.com/microsoft/azuredatastudio/issues/13731) | 4 | 2020-12-08 | 2022-12-08 |
 | microsoft/vscode-js-profile-visualizer | TypeScript | [Provide information on other profiling tools](https://github.com/microsoft/vscode-js-profile-visualizer/issues/22) | 4 | 2020-10-09 | 2021-06-02 |
 | microsoft/SandDance | TypeScript | [Pass Vega specification to Vega Editor for preview and edits](https://github.com/microsoft/SandDance/issues/152) | 4 | 2019-12-15 | 2020-10-15 |
 | microsoft/vscode-containers | TypeScript | [Add "unpause" option to paused containers](https://github.com/microsoft/vscode-containers/issues/128) | 4 | 2019-08-08 | 2025-06-03 |
 | hashicorp/terraform-cdk | TypeScript | [Rename the help file when running `cdk init` to markdown and/or have a .txt extension to the help file](https://github.com/hashicorp/terraform-cdk/issues/1315) | 4 | 2021-11-17 | 2023-06-02 |
 | freeCodeCamp/chapter | TypeScript | [Consolidate email templates](https://github.com/freeCodeCamp/chapter/issues/2071) | 4 | 2022-12-08 | 2023-04-30 |
-| cncf/techdocs | TypeScript | [Record account owners for websites: Google analytics & CSE, Netlify, DNS](https://github.com/cncf/techdocs/issues/110) | 4 | 2022-05-23 | 2026-12-16 |
+| cncf/techdocs | TypeScript | [Record account owners for websites: Google analytics & CSE, Netlify, DNS](https://github.com/cncf/techdocs/issues/110) | 4 | 2022-05-23 | 2026-12-29 |
 | microsoft/SandDance | TypeScript | [Ability to choose easing curve](https://github.com/microsoft/SandDance/issues/130) | 5 | 2019-10-29 | 2020-04-20 |
 | microsoft/SandDance | TypeScript | [VsCode Feature request : Add a "reload data" button](https://github.com/microsoft/SandDance/issues/114) | 5 | 2019-10-14 | 2020-05-21 |
 | hashicorp/terraform-cdk | TypeScript | [Provide Common Temporary Directory ](https://github.com/hashicorp/terraform-cdk/issues/824) | 5 | 2021-07-08 | 2023-02-28 |
-| cncf/techdocs | TypeScript | [Complete gRPC.io domain ownership transfer to LF](https://github.com/cncf/techdocs/issues/151) | 5 | 2022-11-01 | 2026-12-16 |
+| cncf/techdocs | TypeScript | [Complete gRPC.io domain ownership transfer to LF](https://github.com/cncf/techdocs/issues/151) | 5 | 2022-11-01 | 2026-12-29 |
 | huggingface/chat-ui | TypeScript | [System prompt not taken into account when web browsing.](https://github.com/huggingface/chat-ui/issues/1159) | 6 | 2024-05-22 | 2026-12-14 |
 | microsoft/devicescript | TypeScript | [string.toFixed](https://github.com/microsoft/devicescript/issues/273) | 6 | 2023-03-25 | 2023-11-01 |
 | microsoft/SandDance | TypeScript | [Limit zoom level](https://github.com/microsoft/SandDance/issues/268) | 6 | 2020-08-07 | 2020-08-14 |
