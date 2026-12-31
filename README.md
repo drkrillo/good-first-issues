@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-30</sub></sub>
+## Good First Issues <sub><sub>Last run: 2026-12-31</sub></sub>
 
 > [!NOTE]
 > **Don't want your project listed?** [Open an issue](https://github.com/drkrillo/good-first-issues/issues/new/choose) and I'll remove it, no questions asked.
@@ -285,7 +285,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | mattermost/mattermost-plugin-demo | Go | [Make an example of using the Custom Status plugin API methods](https://github.com/mattermost/mattermost-plugin-demo/issues/146) | 0 | 2021-08-17 | 2021-10-02 |
 | mattermost/mattermost-plugin-mscalendar | Go | [Any user-facing error messages should be user-friendly](https://github.com/mattermost/mattermost-plugin-mscalendar/issues/189) | 0 | 2020-09-07 | 2021-10-02 |
 | mattermost/mattermost-plugin-github | Go | [Investigate proper parsing of API errors on webapp side](https://github.com/mattermost/mattermost-plugin-github/issues/337) | 0 | 2020-07-28 | 2021-10-02 |
-| mattermost/mattermost-plugin-github | Go | [Render markdown in tooltip with post-utils, instead of ReactMarkdown](https://github.com/mattermost/mattermost-plugin-github/issues/327) | 0 | 2020-07-12 | 2021-10-02 |
 | mattermost/mattermost-plugin-community | Go | [Add slash command autocomplete functionality](https://github.com/mattermost/mattermost-plugin-community/issues/16) | 0 | 2020-06-10 | 2021-10-02 |
 | mattermost/mattermost-plugin-confluence | Go | [Support notifications to users "watching" in Confluence](https://github.com/mattermost/mattermost-plugin-confluence/issues/50) | 0 | 2020-05-05 | 2025-03-26 |
 | mattermost/mattermost-plugin-confluence | Go | [Add per user Authentication for Confluence](https://github.com/mattermost/mattermost-plugin-confluence/issues/49) | 0 | 2020-05-04 | 2025-03-26 |
@@ -443,7 +442,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/DevCookbook | HTML | [List collection in the parser omits sublists](https://github.com/microsoft/DevCookbook/issues/4) | 1 | 2020-12-13 | 2021-02-21 |
 | cncf/tag-contributor-strategy | HTML | [Charter link is 404](https://github.com/cncf/tag-contributor-strategy/issues/762) | 1 | 2025-02-03 | 2025-09-25 |
 | microsoft/DevCookbook | HTML | [Directions subsections cannot be parsed](https://github.com/microsoft/DevCookbook/issues/7) | 2 | 2021-02-21 | 2021-02-21 |
-| kubernetes/website | HTML | [Add decision diagram for debugging slow HPA reconciliation](https://github.com/kubernetes/website/issues/59983) | 3 | 2026-12-03 | 2026-12-29 |
 | cncf/tag-app-delivery | HTML | [Automation of tag-app-delivery repo](https://github.com/cncf/tag-app-delivery/issues/566) | 3 | 2024-02-27 | 2024-06-22 |
 | cncf/tag-security | HTML | [[Suggestion] Working Group Landing Page](https://github.com/cncf/tag-security/issues/1354) | 4 | 2024-08-23 | 2025-07-19 |
 | cncf/tag-observability | HTML | [WG: Create GitHub Pages site for TAG Observability](https://github.com/cncf/tag-observability/issues/39) | 7 | 2021-05-12 | 2023-11-21 |
@@ -476,7 +474,9 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | decentraland/land | JavaScript | [docs needed](https://github.com/decentraland/land/issues/154) | 8 | 2021-04-29 | 2021-04-30 |
 | huggingface/transformers.js | JavaScript | [[Doc request] Add an example guide of how to use it in Svelte (and deploy to HF Spaces)](https://github.com/huggingface/transformers.js/issues/171) | 9 | 2023-06-29 | 2026-11-09 |
 | freeCodeCamp/100DaysOfCode-twitter-bot | JavaScript | [Update docs to the KCD README pattern](https://github.com/freeCodeCamp/100DaysOfCode-twitter-bot/issues/131) | 9 | 2018-03-25 | 2022-08-18 |
+| layer5io/docs | JavaScript | [[Docs] Convert Static Image to Meshery Design - 4](https://github.com/layer5io/docs/issues/794) | 10 | 2025-08-21 | 2026-12-30 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Flagger under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/5331) | 11 | 2024-01-23 | 2026-12-28 |
+| layer5io/docs | JavaScript | [[Docs] Convert Static Image to Meshery Design - 3](https://github.com/layer5io/docs/issues/793) | 13 | 2025-08-21 | 2026-12-30 |
 | mattermost/mattermost-plugin-gitlab | JavaScript | [Support config variable to disable project access check for incoming webhook event](https://github.com/mattermost/mattermost-plugin-gitlab/issues/463) | 13 | 2024-02-17 | 2024-08-23 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Cert Manager Crds under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4865) | 14 | 2023-09-07 | 2026-12-29 |
 | layer5io/layer5 | JavaScript | [[Screenshots] Cloudevents under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4869) | 16 | 2023-09-07 | 2026-12-28 |
@@ -665,7 +665,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | microsoft/TRELLIS | Python | [Can this be used commercially?](https://github.com/microsoft/TRELLIS/issues/41) | 30 | 2024-12-09 | 2025-10-18 |
 | microsoft/autogen | Python | [Get current message thread from a group chat team.](https://github.com/microsoft/autogen/issues/6085) | 32 | 2025-03-24 | 2026-09-01 |
 | microsoft/TRELLIS | Python | [How to generate 3D assets with more number of faces?](https://github.com/microsoft/TRELLIS/issues/58) | 34 | 2024-12-12 | 2025-01-25 |
-| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 52 | 2026-11-02 | 2026-12-29 |
+| microsoft/apm | Python | [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450) | 53 | 2026-11-02 | 2026-12-30 |
 | microsoft/TRELLIS | Python | [Setting Up Trellis on Windows](https://github.com/microsoft/TRELLIS/issues/3) | 53 | 2024-12-06 | 2025-11-02 |
 | huggingface/peft | Python | [Comparison of Different Fine-Tuning Techniques for Conversational AI](https://github.com/huggingface/peft/issues/2310) | 189 | 2025-01-07 | 2026-12-29 |
 | microsoft/QuantumLibraries | Q# | [Constant-depth FANOUT circuit](https://github.com/microsoft/QuantumLibraries/issues/334) | 0 | 2020-09-30 | 2020-10-02 |
