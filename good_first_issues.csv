@@ -597,7 +597,7 @@ huggingface/optimum,Python,Community contribution - `BetterTransformer` integrat
 microsoft/TRELLIS,Python,Can this be used commercially?,https://github.com/microsoft/TRELLIS/issues/41,30,,2024-12-09,2025-10-18
 microsoft/autogen,Python,Get current message thread from a group chat team.,https://github.com/microsoft/autogen/issues/6085,32,help wanted; proj-agentchat,2025-03-24,2026-09-01
 microsoft/TRELLIS,Python,How to generate 3D assets with more number of faces?,https://github.com/microsoft/TRELLIS/issues/58,34,,2024-12-12,2025-01-25
-microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,53,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2026-12-30
+microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,53,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2026-12-31
 microsoft/TRELLIS,Python,Setting Up Trellis on Windows,https://github.com/microsoft/TRELLIS/issues/3,53,,2024-12-06,2025-11-02
 huggingface/peft,Python,Comparison of Different Fine-Tuning Techniques for Conversational AI,https://github.com/huggingface/peft/issues/2310,189,help wanted; contributions-welcome,2025-01-07,2026-12-29
 microsoft/QuantumLibraries,Q#,Constant-depth FANOUT circuit,https://github.com/microsoft/QuantumLibraries/issues/334,0,Kind-Enhancement,2020-09-30,2020-10-02
