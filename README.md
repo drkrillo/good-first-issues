@@ -60,7 +60,7 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 
 ---
 
-## Good First Issues <sub><sub>Last run: 2026-12-31</sub></sub>
+## Good First Issues <sub><sub>Last run: 2027-01-01</sub></sub>
 
 > [!NOTE]
 > **Don't want your project listed?** [Open an issue](https://github.com/drkrillo/good-first-issues/issues/new/choose) and I'll remove it, no questions asked.
@@ -622,7 +622,6 @@ Did the repo helped you finding an issue? learning something? Consider giving it
 | huggingface/lighteval | Python | [[FT] LiteLLM concurrency parameters hard-coded](https://github.com/huggingface/lighteval/issues/567) | 3 | 2025-02-16 | 2026-10-08 |
 | huggingface/optimum-habana | Python | [Add support for max_length in run_generation](https://github.com/huggingface/optimum-habana/issues/472) | 3 | 2023-10-18 | 2023-10-19 |
 | huggingface/transfer-learning-conv-ai | Python | [RuntimeError: shape '[-1, 2, 34]' is invalid for input of size 61710](https://github.com/huggingface/transfer-learning-conv-ai/issues/12) | 3 | 2019-06-04 | 2022-09-02 |
-| microsoft/PyRIT | Python | [FIX: Match `NemotronSafetyGuardScorer` harm names in any letter case, and stop scoring hate as `REPRESENTATIONAL`](https://github.com/microsoft/PyRIT/issues/5755) | 3 | 2026-12-29 | 2026-12-29 |
 | microsoft/data-formulator | Python | [Docker Support](https://github.com/microsoft/data-formulator/issues/85) | 3 | 2025-02-13 | 2026-03-14 |
 | microsoft/PyRIT | Python | [Parent: LLM Vulnerability Scanner Feature Parity with Garak, Giskard, CyberSecEval](https://github.com/microsoft/PyRIT/issues/511) | 3 | 2024-10-30 | 2026-10-06 |
 | microsoft/vasim | Python | [Reading in CSVs with glob](https://github.com/microsoft/vasim/issues/18) | 3 | 2024-08-30 | 2026-08-28 |
