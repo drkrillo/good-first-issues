@@ -437,7 +437,7 @@ microsoft/QuantumKatas,Jupyter Notebook,Improve error messaging for the katas th
 cncf/landscape-graph,Jupyter Notebook,Create documentation site (GitHub Pages or Netlify) using Docusaurus,https://github.com/cncf/landscape-graph/issues/97,7,documentation; enhancement; help wanted; p1-high; project-infra,2022-08-20,2025-01-23
 microsoft/lida,Jupyter Notebook,Evaluation of HF Models with LIDA,https://github.com/microsoft/lida/issues/41,9,enhancement,2023-09-18,2024-03-19
 microsoft/Quantum,Jupyter Notebook,Some READMEs are outdated (new samples missing),https://github.com/microsoft/Quantum/issues/432,11,Kind-Enhancement; Hacktoberfest,2020-09-24,2021-09-28
-huggingface/huggingface-gemma-recipes,Jupyter Notebook,📣 Call for contributions!,https://github.com/huggingface/huggingface-gemma-recipes/issues/4,12,help wanted,2025-06-30,2026-12-17
+huggingface/huggingface-gemma-recipes,Jupyter Notebook,📣 Call for contributions!,https://github.com/huggingface/huggingface-gemma-recipes/issues/4,13,help wanted,2025-06-30,2027-01-01
 huggingface/huggingface-llama-recipes,Jupyter Notebook,Call for contributions,https://github.com/huggingface/huggingface-llama-recipes/issues/43,20,help wanted,2024-09-30,2025-01-30
 microsoft/surface-duo-sdk-samples-kotlin,Kotlin,[Picture-in-Picture] Create new sample that highlights this feature,https://github.com/microsoft/surface-duo-sdk-samples-kotlin/issues/55,2,enhancement,2021-10-12,2023-01-13
 microsoft/surface-duo-sdk-samples-kotlin,Kotlin,[Hinge-angle] Update Hinge-sensor sample to new hinge sensor type from Android 11,https://github.com/microsoft/surface-duo-sdk-samples-kotlin/issues/54,4,enhancement,2021-10-12,2023-01-13
@@ -576,10 +576,10 @@ microsoft/pvscbot,Python,"When an issue is closed, remove ""info needed""",https
 huggingface/lighteval,Python,[FT] Manage script and language in the Language enum,https://github.com/huggingface/lighteval/issues/745,5,feature,2025-05-19,2026-12-22
 huggingface/nanotron,Python,[Unit Test] Add unit tests for DistributedTrainer,https://github.com/huggingface/nanotron/issues/90,5,help wanted; High Priority,2024-03-02,2024-03-03
 huggingface/nanotron,Python,[Feature] Use CUDA event for measuring elasped time,https://github.com/huggingface/nanotron/issues/88,5,enhancement; help wanted,2024-03-02,2026-11-17
-microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,5,,2026-09-04,2026-12-25
 huggingface/lighteval,Python,[FT] showing count in Markdown summary table,https://github.com/huggingface/lighteval/issues/804,6,feature,2025-06-09,2026-11-05
 huggingface/lighteval,Python,[BUG] custom model docs don't run: missing imports,https://github.com/huggingface/lighteval/issues/760,6,bug; documentation,2025-05-21,2026-10-14
 huggingface/lighteval,Python,Append revision to filepath in `--output_dir`?,https://github.com/huggingface/lighteval/issues/56,6,feature; science-team,2024-02-26,2026-08-30
+microsoft/markitdown,Python,"Autonomous Agents, Unite!",https://github.com/microsoft/markitdown/issues/2386,6,,2026-09-04,2027-01-01
 microsoft/data-formulator,Python,Expand chart type supports,https://github.com/microsoft/data-formulator/issues/193,6,help wanted,2025-11-07,2025-12-05
 microsoft/0xDeCA10B,Python,[demo] Add way to search for added data,https://github.com/microsoft/0xDeCA10B/issues/100,6,enhancement; demo; Priority: Low,2020-10-21,2026-01-26
 microsoft/markitdown,Python,File support: chm support,https://github.com/microsoft/markitdown/issues/14,7,enhancement,2024-12-13,2026-06-10
@@ -591,13 +591,13 @@ microsoft/restler-fuzzer,Python,restler grammar should support fuzzable elements
 huggingface/lighteval,Python,[EVAL] Add TUMLU benchmark,https://github.com/huggingface/lighteval/issues/577,10,help wanted; new-task,2025-02-19,2025-05-15
 microsoft/markitdown,Python,LLM Integration,https://github.com/microsoft/markitdown/issues/12,17,enhancement,2024-12-13,2026-06-08
 microsoft/markitdown,Python,Support for .doc extensions,https://github.com/microsoft/markitdown/issues/23,18,enhancement; open for contribution,2024-12-14,2026-12-27
-microsoft/data-formulator,Python,Create new data loaders to different resources,https://github.com/microsoft/data-formulator/issues/156,21,help wanted,2025-05-13,2026-12-29
+microsoft/data-formulator,Python,Create new data loaders to different resources,https://github.com/microsoft/data-formulator/issues/156,22,help wanted,2025-05-13,2027-01-01
 huggingface/optimum,Python,Community contribution - `BetterTransformer` integration for more models!,https://github.com/huggingface/optimum/issues/488,27,,2022-11-18,2026-09-09
 microsoft/TRELLIS,Python,Can this be used commercially?,https://github.com/microsoft/TRELLIS/issues/41,30,,2024-12-09,2025-10-18
 microsoft/autogen,Python,Get current message thread from a group chat team.,https://github.com/microsoft/autogen/issues/6085,32,help wanted; proj-agentchat,2025-03-24,2026-09-01
 microsoft/TRELLIS,Python,How to generate 3D assets with more number of faces?,https://github.com/microsoft/TRELLIS/issues/58,34,,2024-12-12,2025-01-25
-microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,53,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2026-12-31
 microsoft/TRELLIS,Python,Setting Up Trellis on Windows,https://github.com/microsoft/TRELLIS/issues/3,53,,2024-12-06,2025-11-02
+microsoft/apm,Python,[TEST] Refactor test smells in unit tests,https://github.com/microsoft/apm/issues/3450,54,help wanted; type/feature; status/accepted; status/in-flight; priority/p3,2026-11-02,2027-01-01
 huggingface/peft,Python,Comparison of Different Fine-Tuning Techniques for Conversational AI,https://github.com/huggingface/peft/issues/2310,189,help wanted; contributions-welcome,2025-01-07,2026-12-29
 microsoft/QuantumLibraries,Q#,Constant-depth FANOUT circuit,https://github.com/microsoft/QuantumLibraries/issues/334,0,Kind-Enhancement,2020-09-30,2020-10-02
 microsoft/QuantumLibraries,Q#,Function to return indexes of one-bits in an integer,https://github.com/microsoft/QuantumLibraries/issues/266,0,Kind-Enhancement,2020-06-13,2020-09-30
@@ -620,10 +620,10 @@ microsoft/windows-drivers-rs,Rust,HID hidport.h headers missing for UMDF build,h
 microsoft/windows-drivers-rs,Rust,Add `WDF_STRUCTURE_SIZE` macro equivalent,https://github.com/microsoft/windows-drivers-rs/issues/242,3,enhancement,2024-11-07,2024-12-11
 microsoft/aici,Rust,JSON output doesn't conform to pattern,https://github.com/microsoft/aici/issues/74,3,bug,2024-03-14,2024-03-25
 microsoft/demikernel,Rust,[inetstack] Rely on `SocketAddr` `enum` Rather Than `SocketAddrV4` `struct`,https://github.com/microsoft/demikernel/issues/204,4,bug; confirmed,2022-03-29,2024-03-27
-godotengine/discourse-theme,SCSS,Change default `green` to our own green for the Solved questions,https://github.com/godotengine/discourse-theme/issues/14,0,enhancement,2024-03-25,2024-04-10
 godotengine/discourse-theme,SCSS,Make tag and tag count more distinct,https://github.com/godotengine/discourse-theme/issues/11,0,enhancement,2023-12-10,2023-12-10
 godotengine/discourse-theme,SCSS,Categories are not rounded on mobile,https://github.com/godotengine/discourse-theme/issues/3,0,enhancement,2023-11-23,2023-12-10
 godotengine/discourse-theme,SCSS,Search bar should not cover full width on mobile,https://github.com/godotengine/discourse-theme/issues/2,0,enhancement,2023-11-23,2023-12-10
+godotengine/discourse-theme,SCSS,Change default `green` to our own green for the Solved questions,https://github.com/godotengine/discourse-theme/issues/14,1,enhancement,2024-03-25,2027-01-01
 godotengine/discourse-theme,SCSS,"Remove the ""Sign Up"" button from navbar",https://github.com/godotengine/discourse-theme/issues/15,2,bug,2024-04-10,2024-04-10
 microsoft/hyperspace,Scala,Throw proper error messages when the previous version's meta-data can no longer be read.,https://github.com/microsoft/hyperspace/issues/262,0,untriaged,2020-11-19,2020-11-23
 microsoft/hyperspace,Scala,[FEATURE REQUEST]: Minor clean ups in IndexLogEntry,https://github.com/microsoft/hyperspace/issues/181,0,enhancement,2020-10-05,2020-10-10
